@@ -1,0 +1,13 @@
+Ultimate Stylized Nature Pack, by Quaternius (https://quaternius.com)
+Pack page: https://quaternius.com/packs/ultimatestylizednature.html
+Downloaded 2026-12-19 from the pack's official Google Drive folder
+(https://drive.google.com/drive/folders/1IV3bXHzkNvuNWFHPi4KPx-G4ghuxIuT-):
+  FBX/       all 63 models, untouched
+  Textures/  the color and leaf textures (PNG from Textures/, bark as the JPG versions shipped in glTF/)
+Not included on purpose (size, mobile build): the 4K bark PNGs and *_Normal.png normal maps
+(15 to 23 MB each). See docs/ASSETS.md for the exact list and how to fetch them.
+
+License: Creative Commons Zero (CC0 1.0), as stated on the pack page.
+https://creativecommons.org/publicdomain/zero/1.0/
+No attribution required. Credit given anyway: "Ultimate Stylized Nature Pack by Quaternius".
+The Drive folder does not ship a license file; this note was written by Letta Corporation.

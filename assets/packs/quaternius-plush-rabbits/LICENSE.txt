@@ -1,0 +1,12 @@
+Quaternius Plush Rabbits (5 variants), by Quaternius (https://quaternius.com)
+Downloaded 2026-12-19 from Poly Pizza, one GLB per model, file names chosen by us:
+  Rabbit_Blond.glb     https://poly.pizza/m/cMsI6FDhNx  (Poly Pizza title "Rabbit Blond")
+  Rabbit_Pigtails.glb  https://poly.pizza/m/SwKX8OIlw8  ("Rabbit With pigtails")
+  Rabbit_Grey.glb      https://poly.pizza/m/KRnXIKJbqp  ("Rabbit Grey")
+  Rabbit_CyanHair.glb  https://poly.pizza/m/RPZ9gxcFL3  ("Rabbit Cyan Hair")
+  Rabbit.glb           https://poly.pizza/m/mKev485XTR  ("Rabbit", no hair)
+
+License: Creative Commons Zero (CC0 1.0), as stated on each Poly Pizza model page.
+https://creativecommons.org/publicdomain/zero/1.0/
+No attribution required. Credit given anyway: "Plush Rabbits by Quaternius".
+The download did not ship a license file; this note was written by Letta Corporation.
