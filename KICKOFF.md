@@ -2,7 +2,9 @@
 
 Two prompts, pasted by Marco on the Mac, in this order. Prompt A prepares the Mac (Claude Code, no build). Prompt B is the recorded build.
 
-> **BUILDER MODEL: TBD (Marco decides).** Replace every `<BUILDER MODEL>` below with the exact model and effort (and the app it runs in) before pasting Prompt B, and write the same line in `docs/records/MEASUREMENT_LOG.md` at the start of the build.
+> **Builder model:** it is named only in the line Marco pastes (`You are the <Model> build.`). Write that model in `docs/records/MEASUREMENT_LOG.md` at the start of the build.
+>
+> **Prompt A is already done on Marco's Mac (2026-12-21).** Go straight to Prompt B.
 
 ## Prompt A: Claude Code on the Mac (setup only)
 
@@ -22,10 +24,10 @@ Set up the Foldable Flight project on this Mac for a Xogot for Mac build. Do not
 
 ## Prompt B: the build (recorded, no stop)
 
-Builder: `<BUILDER MODEL>` (Marco fills it in), inside or alongside Xogot for Mac 4.8 open on `~/Games/Xogot/xogot---foldable-flight`. Attach a screenshot of the plan limits (five hour and weekly) when the app allows it.
+Paste in a new Claude Code session opened in `~/Games/Xogot/xogot---foldable-flight`, permissions on bypass:
 
 ```text
-Let's build Foldable Flight, our Xogot Jam 5 game, in Xogot for Mac: follow docs/GDD.md and build the whole game end to end without stopping. Read AGENTS.md first, then skills/game-dev/SKILL.md, docs/GDD.md, KICKOFF.md, docs/ASSETS.md, the Xogot skill file in .agents/skills/xogot/SKILL.md, and look at the twelve concepts in docs/concept/ at full size. Use only Xogot's own tools (xo and the xogot skill), use only the assets already in assets/ plus what you author (no Kenney, no Meshy), commit and tag step-1 to step-5 as the GDD says with plain messages, verify everything yourself by playing, keep the measurement log from your first action, and give me one report at the end. You are the <BUILDER MODEL> build; my plan limits at the start are in the attached screenshot.
+Read AGENTS.md, skills/game-dev/SKILL.md and docs/GDD.md. Then build the full game, no stop, without asking me anything. You are the <Model> build.
 ```
 
 ## Run order (for the builder)

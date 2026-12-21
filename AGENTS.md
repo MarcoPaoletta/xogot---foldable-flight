@@ -30,6 +30,17 @@ Foldable Flight, a cute pastel 3D mobile game for Xogot Jam 5 (theme Foldable): 
 8. **No exports** other than the Web export of GDD Section 22.
 9. **Never stop until the definition of done** (GDD Section 24). Verifying is something you do, not something you ask.
 
+## Mac setup and no stop rules (2026-12-21)
+
+- **xo is not on the PATH.** Use `/Applications/Xogot.app/Contents/MacOS/xo` (Xogot for Mac 1.8.2, Godot 4.8.0). `xo --version` does not exist: use `xo doctor` and `xo list`. If no editor shows this project, run `xo launch --editor <this folder>` yourself and poll `xo list`.
+- **This is a Xogot project:** the bundled `xo` is the tool. Skip the skill's steps about downloading the xo addon or CLI from the Godot Asset Store. Read `skills/game-dev/references/xogot-xo/xogot-xo.md` before the first edit.
+- **Xogot skill file:** `.agents/skills/xogot/` is version 1.10.2, copied from the installed app. An older global copy (`xogot-game-design`, 1.7.4) may also be offered to you: ignore it. If the folder is missing, copy it again from `/Applications/Xogot.app/Contents/Resources/XogotUI_AITools.bundle/Contents/Resources/Skills/xogot-game-design`.
+- **Editor noise:** Xogot prints `Error loading resource: res://materials/*.tres` when it opens the project. Those files are not referenced by this project. Do not create them.
+- **Keep the Mac awake:** start `caffeinate -dims` in the background at the beginning and end it when you finish.
+- **Usage log:** `python3 -E -P tools/usage_snapshot.py "start" --since <build start>`, then once per checkpoint and at the end. Missing plan limits never stop the build.
+- **What only Marco can do, and never blocks you:** the run on a physical iPhone, real iOS Safari and haptics checks, and uploading to itch.io or games.xogot.com. Do everything up to that point (local Web export served and played in a browser, every screen at the iPhone and iPad sizes, touch emulation) and list the rest in the report as `Waiting for Marco`. Do not publish the game or create accounts. Pushing commits and `step-N` tags to this repo is expected.
+- **No stop:** a finished step, test, commit or tag is the start of the next one. Do not end your turn with a plan, a summary or a question while anything in GDD Section 24 is still open. After a context compaction or an interruption, read `docs/BUILD_STATUS.md` and `git log` and continue from there, so keep that file current.
+
 ## What is already in the project (setup, tag `setup-finished`)
 
 - `project.godot`: 4.8, GL Compatibility, 1920 x 1080 landscape, Jolt Physics, no main scene yet. Validated with a headless import on Godot 4.8 stable (log in `docs/evidence/`).
