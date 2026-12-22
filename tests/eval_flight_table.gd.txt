@@ -1,0 +1,6 @@
+# xo game eval --file tests/eval_flight_table.gd.txt  (with the game running)
+var test = load("res://tests/test_flight_table.gd").new()
+tree.root.add_child(test)
+var out = test.run()
+test.queue_free()
+return "\n".join(out["lines"])

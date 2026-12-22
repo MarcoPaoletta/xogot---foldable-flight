@@ -14,6 +14,14 @@ Done:
 
 Already wired beyond step 1 and still to be verified in their own steps: fan launch, flight, coin trails, splash and result card, shop pads, specialists, opening cinematic, title screen.
 
+## Step 2: launch and flight (tag `step-2`)
+
+Done:
+* Fan with spin and blast, launch cradle, forgiving glider sim.
+* Distance gate table passing, all 16 distances within 5 percent, fan L2 never crosses, Long Wing with fan L3 does (`tests/test_flight_table.tscn`).
+* Touch and keyboard steering with bank and soft walls, coin trails in three bands, bird flocks and floating rocks with stumbles.
+* Splash, result card, Fly again and Back to the island.
+
 ## Could not complete
 
 Nothing so far. Open items carried forward:

@@ -10,5 +10,6 @@ Measured with Godot's monitors on the Mac that builds the game (Apple A18 Pro), 
 | step-1 | fold screen | 60 | 656 | 209k | 244 MB |
 | step-1 | loaded | 60 | 496 | 279k | 246 MB |
 | step-1 | flight | 54 | 664 | 174k | 254 MB |
+| step-2 | full 240 m flight, peak | 50 (low) | 753 | 278k | |
 
 At step 1 the draw call budget is not met (island, fold screen and flight). It is fixed in the performance pass of step 5.
