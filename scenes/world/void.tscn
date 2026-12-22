@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://d17osicggvuns" path="res://scenes/props/flock_blue.tscn" id="16_uvjxq"]
 [ext_resource type="PackedScene" uid="uid://bmdw2ggjxue0f" path="res://scenes/props/floating_rock_b.tscn" id="17_3qkuj"]
 [ext_resource type="PackedScene" uid="uid://cpb1264eh6m5s" path="res://scenes/props/flock_yellow.tscn" id="18_oqk58"]
+[ext_resource type="Script" uid="uid://bevxgd1pwyi8u" path="res://scripts/world/static_batch.gd" id="19_37605"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_wl0vl"]
 size = Vector2(1500, 1500)
@@ -35,403 +36,403 @@ mesh = SubResource("PlaneMesh_wl0vl")
 [node name="Cloud00" parent="Clouds" unique_id=301410185 instance=ExtResource("2_37605")]
 transform = Transform3D(3.3020298, 0, 1.3939002, 0, 3.5841815, 0, -1.3939002, 0, 3.3020298, -36.27017, -11.025988, 30.235064)
 
-[node name="Puff" parent="Clouds/Cloud00" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud00" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud01" parent="Clouds" unique_id=803645217 instance=ExtResource("3_sytue")]
 transform = Transform3D(2.3312209, 0, -1.3900763, 0, 2.7142038, 0, 1.3900763, 0, 2.3312209, 30.99627, -19.4442, 27.087786)
 
-[node name="Puff" parent="Clouds/Cloud01" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud01" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud02" parent="Clouds" unique_id=666266562 instance=ExtResource("2_37605")]
 transform = Transform3D(-1.5820017, 0, -0.27478832, 0, 1.6056893, 0, 0.27478832, 0, -1.5820017, -41.5502, -26.767288, 16.115337)
 
-[node name="Puff" parent="Clouds/Cloud02" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud02" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud03" parent="Clouds" unique_id=2100814005 instance=ExtResource("3_sytue")]
 transform = Transform3D(1.7961898, 0, 2.9027896, 0, 3.4135735, 0, -2.9027896, 0, 1.7961898, 67.31096, -22.232279, 13.4453)
 
-[node name="Puff" parent="Clouds/Cloud03" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud03" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud04" parent="Clouds" unique_id=904427773 instance=ExtResource("2_37605")]
 transform = Transform3D(-1.2077401, 0, 3.1157124, 0, 3.3416014, 0, -3.1157124, 0, -1.2077401, -67.08073, -14.771912, 6.895027)
 
-[node name="Puff" parent="Clouds/Cloud04" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud04" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud05" parent="Clouds" unique_id=890227054 instance=ExtResource("3_sytue")]
 transform = Transform3D(-0.66922295, 0, 1.8265064, 0, 1.9452467, 0, -1.8265064, 0, -0.66922295, 58.03552, -28.817146, -6.4455695)
 
-[node name="Puff" parent="Clouds/Cloud05" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud05" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud06" parent="Clouds" unique_id=189963924 instance=ExtResource("2_37605")]
 transform = Transform3D(1.6125531, 0, 0.34528297, 0, 1.6491052, 0, -0.34528297, 0, 1.6125531, -48.26178, -23.727425, -10.501503)
 
-[node name="Puff" parent="Clouds/Cloud06" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud06" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud07" parent="Clouds" unique_id=359806619 instance=ExtResource("3_sytue")]
 transform = Transform3D(2.21585, 0, 2.4092817, 0, 3.273321, 0, -2.4092817, 0, 2.21585, 72.66641, -22.351816, -14.459585)
 
-[node name="Puff" parent="Clouds/Cloud07" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud07" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud08" parent="Clouds" unique_id=1149559875 instance=ExtResource("2_37605")]
 transform = Transform3D(0.4422633, 0, -1.7027845, 0, 1.7592816, 0, 1.7027845, 0, 0.4422633, -64.890045, -28.171234, -27.270908)
 
-[node name="Puff" parent="Clouds/Cloud08" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud08" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud09" parent="Clouds" unique_id=925358731 instance=ExtResource("3_sytue")]
 transform = Transform3D(-0.48782855, 0, -1.7111483, 0, 1.7793272, 0, 1.7111483, 0, -0.48782855, 53.82851, -12.663879, -29.29335)
 
-[node name="Puff" parent="Clouds/Cloud09" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud09" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud10" parent="Clouds" unique_id=306167679 instance=ExtResource("2_37605")]
 transform = Transform3D(2.1146512, 0, -2.0617046, 0, 2.953367, 0, 2.0617046, 0, 2.1146512, -36.328064, -22.91175, -51.55815)
 
-[node name="Puff" parent="Clouds/Cloud10" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud10" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud11" parent="Clouds" unique_id=1847969108 instance=ExtResource("3_sytue")]
 transform = Transform3D(-3.531572, 0, -0.19846016, 0, 3.5371442, 0, 0.19846016, 0, -3.531572, 36.31913, -22.915012, -40.429447)
 
-[node name="Puff" parent="Clouds/Cloud11" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud11" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud12" parent="Clouds" unique_id=779241953 instance=ExtResource("2_37605")]
 transform = Transform3D(-1.937132, 0, 0.30551916, 0, 1.9610769, 0, -0.30551916, 0, -1.937132, -58.0579, -25.26757, -63.141136)
 
-[node name="Puff" parent="Clouds/Cloud12" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud12" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud13" parent="Clouds" unique_id=1021470983 instance=ExtResource("3_sytue")]
 transform = Transform3D(-1.6142926, 0, -2.4011307, 0, 2.8933318, 0, 2.4011307, 0, -1.6142926, 63.02488, -22.23424, -65.0316)
 
-[node name="Puff" parent="Clouds/Cloud13" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud13" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud14" parent="Clouds" unique_id=1924120140 instance=ExtResource("2_37605")]
 transform = Transform3D(2.7303445, 0, 2.1113913, 0, 3.4514856, 0, -2.1113913, 0, 2.7303445, -70.01677, -20.216764, -68.28262)
 
-[node name="Puff" parent="Clouds/Cloud14" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud14" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud15" parent="Clouds" unique_id=945328557 instance=ExtResource("3_sytue")]
 transform = Transform3D(-1.554805, 0, 1.5915908, 0, 2.22499, 0, -1.5915908, 0, -1.554805, 51.527298, -21.86344, -79.13684)
 
-[node name="Puff" parent="Clouds/Cloud15" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud15" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud16" parent="Clouds" unique_id=2028963655 instance=ExtResource("2_37605")]
 transform = Transform3D(3.0130475, 0, 0.43266076, 0, 3.0439532, 0, -0.43266076, 0, 3.0130475, -40.324127, -13.05994, -93.54732)
 
-[node name="Puff" parent="Clouds/Cloud16" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud16" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud17" parent="Clouds" unique_id=343421169 instance=ExtResource("3_sytue")]
 transform = Transform3D(-3.5501194, 0, 0.38861462, 0, 3.571326, 0, -0.38861462, 0, -3.5501194, 59.794952, -21.116264, -86.06734)
 
-[node name="Puff" parent="Clouds/Cloud17" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud17" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud18" parent="Clouds" unique_id=775127834 instance=ExtResource("2_37605")]
 transform = Transform3D(1.6063808, 0, 2.1774013, 0, 2.7058337, 0, -2.1774013, 0, 1.6063808, -61.687683, -22.968275, -111.8933)
 
-[node name="Puff" parent="Clouds/Cloud18" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud18" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud19" parent="Clouds" unique_id=1930852935 instance=ExtResource("3_sytue")]
 transform = Transform3D(1.7213874, 0, 1.1030295, 0, 2.0444677, 0, -1.1030295, 0, 1.7213874, 59.140106, -14.116477, -106.33384)
 
-[node name="Puff" parent="Clouds/Cloud19" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud19" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud20" parent="Clouds" unique_id=1099747598 instance=ExtResource("2_37605")]
 transform = Transform3D(1.6414918, 0, -0.63314724, 0, 1.7593665, 0, 0.63314724, 0, 1.6414918, -39.199898, -18.196815, -125.876686)
 
-[node name="Puff" parent="Clouds/Cloud20" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud20" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud21" parent="Clouds" unique_id=80131257 instance=ExtResource("3_sytue")]
 transform = Transform3D(2.4844651, 0, -0.09999712, 0, 2.4864767, 0, 0.09999712, 0, 2.4844651, 62.586464, -11.53499, -122.62773)
 
-[node name="Puff" parent="Clouds/Cloud21" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud21" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud22" parent="Clouds" unique_id=1714515915 instance=ExtResource("2_37605")]
 transform = Transform3D(-2.4668, 0, -0.6520927, 0, 2.5515342, 0, 0.6520927, 0, -2.4668, -67.23677, -13.782333, -128.67128)
 
-[node name="Puff" parent="Clouds/Cloud22" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud22" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud23" parent="Clouds" unique_id=390324956 instance=ExtResource("3_sytue")]
 transform = Transform3D(-3.3611908, 0, -0.3701231, 0, 3.3815079, 0, 0.3701231, 0, -3.3611908, 36.067364, -27.87305, -131.40343)
 
-[node name="Puff" parent="Clouds/Cloud23" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud23" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud24" parent="Clouds" unique_id=747279330 instance=ExtResource("2_37605")]
 transform = Transform3D(2.122001, 0, 1.0601763, 0, 2.3721008, 0, -1.0601763, 0, 2.122001, -52.53847, -23.707582, -153.49321)
 
-[node name="Puff" parent="Clouds/Cloud24" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud24" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud25" parent="Clouds" unique_id=148032674 instance=ExtResource("3_sytue")]
 transform = Transform3D(2.395151, 0, -0.65088314, 0, 2.4820147, 0, 0.65088314, 0, 2.395151, 38.924995, -18.307625, -147.85318)
 
-[node name="Puff" parent="Clouds/Cloud25" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud25" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud26" parent="Clouds" unique_id=1798831703 instance=ExtResource("2_37605")]
 transform = Transform3D(0.7756634, 0, -1.7052822, 0, 1.8734037, 0, 1.7052822, 0, 0.7756634, -39.01316, -17.248646, -162.2825)
 
-[node name="Puff" parent="Clouds/Cloud26" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud26" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud27" parent="Clouds" unique_id=2041155566 instance=ExtResource("3_sytue")]
 transform = Transform3D(1.1861662, 0, 2.0400133, 0, 2.3597975, 0, -2.0400133, 0, 1.1861662, 63.624, -25.03291, -171.20691)
 
-[node name="Puff" parent="Clouds/Cloud27" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud27" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud28" parent="Clouds" unique_id=986674425 instance=ExtResource("2_37605")]
 transform = Transform3D(-0.5415457, 0, -2.4160674, 0, 2.4760156, 0, 2.4160674, 0, -0.5415457, -27.189997, -20.229527, -176.79707)
 
-[node name="Puff" parent="Clouds/Cloud28" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud28" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud29" parent="Clouds" unique_id=847581850 instance=ExtResource("3_sytue")]
 transform = Transform3D(-1.0150172, 0, -3.0017989, 0, 3.1687627, 0, 3.0017989, 0, -1.0150172, 43.875973, -21.336086, -173.09612)
 
-[node name="Puff" parent="Clouds/Cloud29" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud29" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud30" parent="Clouds" unique_id=627114549 instance=ExtResource("2_37605")]
 transform = Transform3D(1.5535188, 0, 1.6193945, 0, 2.244072, 0, -1.6193945, 0, 1.5535188, -56.940758, -12.398272, -192.76405)
 
-[node name="Puff" parent="Clouds/Cloud30" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud30" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud31" parent="Clouds" unique_id=1981319576 instance=ExtResource("3_sytue")]
 transform = Transform3D(-1.6630824, 0, -0.31442136, 0, 1.6925435, 0, 0.31442136, 0, -1.6630824, 54.46279, -29.793661, -198.24394)
 
-[node name="Puff" parent="Clouds/Cloud31" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud31" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud32" parent="Clouds" unique_id=712641290 instance=ExtResource("2_37605")]
 transform = Transform3D(-2.1105125, 0, -1.3189297, 0, 2.4887424, 0, 1.3189297, 0, -2.1105125, -62.836334, -11.290457, -207.65504)
 
-[node name="Puff" parent="Clouds/Cloud32" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud32" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud33" parent="Clouds" unique_id=955235042 instance=ExtResource("3_sytue")]
 transform = Transform3D(1.220011, 0, -1.9848355, 0, 2.3298066, 0, 1.9848355, 0, 1.220011, 75.190544, -19.731058, -211.1995)
 
-[node name="Puff" parent="Clouds/Cloud33" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud33" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud34" parent="Clouds" unique_id=2064533109 instance=ExtResource("2_37605")]
 transform = Transform3D(0.41525245, 0, 3.1421156, 0, 3.169436, 0, -3.1421156, 0, 0.41525245, -57.46887, -25.378265, -229.03746)
 
-[node name="Puff" parent="Clouds/Cloud34" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud34" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud35" parent="Clouds" unique_id=759178036 instance=ExtResource("3_sytue")]
 transform = Transform3D(0.25055674, 0, 2.9580564, 0, 2.968649, 0, -2.9580564, 0, 0.25055674, 67.36284, -26.859806, -219.87251)
 
-[node name="Puff" parent="Clouds/Cloud35" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud35" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud36" parent="Clouds" unique_id=1524505327 instance=ExtResource("2_37605")]
 transform = Transform3D(0.04655608, 0, -3.600843, 0, 3.6011438, 0, 3.600843, 0, 0.04655608, -42.97037, -18.65249, -244.56624)
 
-[node name="Puff" parent="Clouds/Cloud36" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud36" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud37" parent="Clouds" unique_id=1182112023 instance=ExtResource("3_sytue")]
 transform = Transform3D(-1.5360558, 0, -3.134514, 0, 3.4906511, 0, 3.134514, 0, -1.5360558, 45.217598, -16.400602, -233.70572)
 
-[node name="Puff" parent="Clouds/Cloud37" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud37" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud38" parent="Clouds" unique_id=1238833096 instance=ExtResource("2_37605")]
 transform = Transform3D(-0.015091057, 0, 2.9179811, 0, 2.91802, 0, -2.9179811, 0, -0.015091057, -55.36649, -23.539629, -250.21169)
 
-[node name="Puff" parent="Clouds/Cloud38" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud38" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud39" parent="Clouds" unique_id=1108462264 instance=ExtResource("3_sytue")]
 transform = Transform3D(1.9121555, 0, 2.1137214, 0, 2.8502908, 0, -2.1137214, 0, 1.9121555, 31.184206, -23.44711, -251.29396)
 
-[node name="Puff" parent="Clouds/Cloud39" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud39" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud40" parent="Clouds" unique_id=345618416 instance=ExtResource("2_37605")]
 transform = Transform3D(-2.4288833, 0, -1.6940752, 0, 2.9613113, 0, 1.6940752, 0, -2.4288833, -27.526382, -21.419275, -269.8573)
 
-[node name="Puff" parent="Clouds/Cloud40" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud40" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud41" parent="Clouds" unique_id=2086338127 instance=ExtResource("3_sytue")]
 transform = Transform3D(-0.8232417, 0, 3.6062074, 0, 3.6989808, 0, -3.6062074, 0, -0.8232417, 30.166296, -21.609148, -272.45093)
 
-[node name="Puff" parent="Clouds/Cloud41" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud41" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud42" parent="Clouds" unique_id=704070492 instance=ExtResource("2_37605")]
 transform = Transform3D(-3.5620332, 0, 0.60950124, 0, 3.613803, 0, -0.60950124, 0, -3.5620332, -38.315556, -23.6925, -279.3938)
 
-[node name="Puff" parent="Clouds/Cloud42" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud42" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud43" parent="Clouds" unique_id=1459813079 instance=ExtResource("3_sytue")]
 transform = Transform3D(-1.8232108, 0, 1.15601, 0, 2.1588092, 0, -1.15601, 0, -1.8232108, 76.47827, -26.160206, -281.21643)
 
-[node name="Puff" parent="Clouds/Cloud43" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud43" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Cloud44" parent="Clouds" unique_id=1682919450 instance=ExtResource("2_37605")]
 transform = Transform3D(0.09496807, 0, 2.4150457, 0, 2.4169123, 0, -2.4150457, 0, 0.09496807, -25.105011, -19.089222, -299.7709)
 
-[node name="Puff" parent="Clouds/Cloud44" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Cloud44" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Cloud45" parent="Clouds" unique_id=29539555 instance=ExtResource("3_sytue")]
 transform = Transform3D(-1.6895137, 0, 0.58079153, 0, 1.7865541, 0, -0.58079153, 0, -1.6895137, 72.369995, -11.237139, -294.79303)
 
-[node name="Puff" parent="Clouds/Cloud45" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Cloud45" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Under00" parent="Clouds" unique_id=656257068 instance=ExtResource("2_37605")]
 transform = Transform3D(-2.5665576, 0, 1.221047, 0, 2.842213, 0, -1.221047, 0, -2.5665576, 6.1392784, -30.035381, 4)
 
-[node name="Puff" parent="Clouds/Under00" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Under00" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Under01" parent="Clouds" unique_id=885710566 instance=ExtResource("3_sytue")]
 transform = Transform3D(-1.0544399, 0, 2.7186477, 0, 2.9159713, 0, -2.7186477, 0, -1.0544399, -15.474245, -24.33371, -15)
 
-[node name="Puff" parent="Clouds/Under01" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Under01" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Under02" parent="Clouds" unique_id=1231791173 instance=ExtResource("2_37605")]
 transform = Transform3D(2.749012, 0, -2.426035, 0, 3.6664305, 0, 2.426035, 0, 2.749012, -1.4899817, -34.83046, -34)
 
-[node name="Puff" parent="Clouds/Under02" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Under02" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Under03" parent="Clouds" unique_id=668113535 instance=ExtResource("3_sytue")]
 transform = Transform3D(-3.1253757, 0, -2.5095215, 0, 4.0082006, 0, 2.5095215, 0, -3.1253757, -11.675949, -25.343084, -53)
 
-[node name="Puff" parent="Clouds/Under03" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Under03" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Under04" parent="Clouds" unique_id=557314583 instance=ExtResource("2_37605")]
 transform = Transform3D(2.6854038, 0, -2.2240975, 0, 3.4868329, 0, 2.2240975, 0, 2.6854038, -11.730959, -28.460632, -72)
 
-[node name="Puff" parent="Clouds/Under04" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Under04" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Under05" parent="Clouds" unique_id=1345511557 instance=ExtResource("3_sytue")]
 transform = Transform3D(2.78507, 0, -2.9842126, 0, 4.0819283, 0, 2.9842126, 0, 2.78507, 10.189323, -28.348019, -91)
 
-[node name="Puff" parent="Clouds/Under05" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Under05" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Under06" parent="Clouds" unique_id=1270832446 instance=ExtResource("2_37605")]
 transform = Transform3D(-3.1889973, 0, -1.8869706, 0, 3.7054503, 0, 1.8869706, 0, -3.1889973, 13.64835, -30.242596, -110)
 
-[node name="Puff" parent="Clouds/Under06" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Under06" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Under07" parent="Clouds" unique_id=303914832 instance=ExtResource("3_sytue")]
 transform = Transform3D(-2.632857, 0, 0.6334768, 0, 2.7079935, 0, -0.6334768, 0, -2.632857, -2.6805248, -26.71872, -129)
 
-[node name="Puff" parent="Clouds/Under07" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Under07" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Under08" parent="Clouds" unique_id=357661562 instance=ExtResource("2_37605")]
 transform = Transform3D(2.0112202, 0, 1.5741643, 0, 2.5540164, 0, -1.5741643, 0, 2.0112202, 15.75355, -32.840816, -148)
 
-[node name="Puff" parent="Clouds/Under08" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Under08" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Under09" parent="Clouds" unique_id=49177610 instance=ExtResource("3_sytue")]
 transform = Transform3D(-2.8627942, 0, 2.6667821, 0, 3.9124568, 0, -2.6667821, 0, -2.8627942, 21.540558, -29.433586, -167)
 
-[node name="Puff" parent="Clouds/Under09" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Under09" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Under10" parent="Clouds" unique_id=1074710109 instance=ExtResource("2_37605")]
 transform = Transform3D(3.0661998, 0, -0.29372236, 0, 3.0802362, 0, 0.29372236, 0, 3.0661998, 12.996426, -31.475067, -186)
 
-[node name="Puff" parent="Clouds/Under10" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Under10" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Under11" parent="Clouds" unique_id=326558054 instance=ExtResource("3_sytue")]
 transform = Transform3D(2.5392292, 0, -0.5410982, 0, 2.596242, 0, 0.5410982, 0, 2.5392292, 3.4663563, -33.75921, -205)
 
-[node name="Puff" parent="Clouds/Under11" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Under11" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Under12" parent="Clouds" unique_id=333429825 instance=ExtResource("2_37605")]
 transform = Transform3D(1.955057, 0, -3.831073, 0, 4.3010893, 0, 3.831073, 0, 1.955057, 10.248468, -28.810305, -224)
 
-[node name="Puff" parent="Clouds/Under12" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Under12" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Under13" parent="Clouds" unique_id=1330067003 instance=ExtResource("3_sytue")]
 transform = Transform3D(2.6736047, 0, 1.9950703, 0, 3.3359358, 0, -1.9950703, 0, 2.6736047, 12.529013, -35.87163, -243)
 
-[node name="Puff" parent="Clouds/Under13" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Under13" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Horizon00" parent="Clouds" unique_id=1000469961 instance=ExtResource("2_37605")]
 transform = Transform3D(13.535314, 0, -2.7903085, 0, 13.819933, 0, 2.7903085, 0, 13.535314, -192.06175, 5.994297, -464.61032)
 
-[node name="Puff" parent="Clouds/Horizon00" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Horizon00" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Horizon01" parent="Clouds" unique_id=1594636078 instance=ExtResource("3_sytue")]
 transform = Transform3D(-8.49209, 0, -8.418625, 0, 11.957794, 0, 8.418625, 0, -8.49209, -129.53275, -5.712737, -475.62448)
 
-[node name="Puff" parent="Clouds/Horizon01" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Horizon01" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Horizon02" parent="Clouds" unique_id=560607213 instance=ExtResource("2_37605")]
 transform = Transform3D(-5.309618, 0, -8.015072, 0, 9.61423, 0, 8.015072, 0, -5.309618, -53.35281, 9.935619, -465.74213)
 
-[node name="Puff" parent="Clouds/Horizon02" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Horizon02" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Horizon03" parent="Clouds" unique_id=1537381314 instance=ExtResource("3_sytue")]
 transform = Transform3D(9.991873, 0, -5.5558486, 0, 11.432628, 0, 5.5558486, 0, 9.991873, -11.775694, 3.7863522, -455.63916)
 
-[node name="Puff" parent="Clouds/Horizon03" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Horizon03" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Horizon04" parent="Clouds" unique_id=453930283 instance=ExtResource("2_37605")]
 transform = Transform3D(8.559731, 0, -8.3009205, 0, 11.923685, 0, 8.3009205, 0, 8.559731, 57.88881, 13.323288, -431.0429)
 
-[node name="Puff" parent="Clouds/Horizon04" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Horizon04" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Horizon05" parent="Clouds" unique_id=1573035061 instance=ExtResource("3_sytue")]
 transform = Transform3D(-9.715053, 0, -0.23680776, 0, 9.717938, 0, 0.23680776, 0, -9.715053, 118.43577, -9.202021, -479.41565)
 
-[node name="Puff" parent="Clouds/Horizon05" index="0" unique_id=959926078]
+[node name="Puff" parent="Clouds/Horizon05" index="0" unique_id=1343028727]
 cast_shadow = 0
 
 [node name="Horizon06" parent="Clouds" unique_id=1985605363 instance=ExtResource("2_37605")]
 transform = Transform3D(-6.9000487, 0, 12.370517, 0, 14.164758, 0, -12.370517, 0, -6.9000487, 203.4802, 11.188984, -472.17914)
 
-[node name="Puff" parent="Clouds/Horizon06" index="0" unique_id=874554840]
+[node name="Puff" parent="Clouds/Horizon06" index="0" unique_id=303198529]
 cast_shadow = 0
 
 [node name="Islets" type="Node3D" parent="." unique_id=1480618408]
@@ -690,21 +691,32 @@ cast_shadow = 0
 
 [node name="O0" parent="Obstacles" unique_id=1160637295 instance=ExtResource("14_4m30s")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.184727, 9.785338, -96.2)
+sweep = 0.0
 
 [node name="O1" parent="Obstacles" unique_id=1557170733 instance=ExtResource("15_2rg3n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9904635, 7.698925, -123.2)
 
 [node name="O2" parent="Obstacles" unique_id=1989737786 instance=ExtResource("16_uvjxq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.42353, 5.4175715, -151.2)
+sweep = 0.0
 
 [node name="O3" parent="Obstacles" unique_id=2049858890 instance=ExtResource("17_3qkuj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.336361, 3.4634347, -177.2)
 
 [node name="O4" parent="Obstacles" unique_id=286006008 instance=ExtResource("18_oqk58")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7945693, 1.7865206, -206.2)
+sweep = 0.0
 
 [node name="O5" parent="Obstacles" unique_id=1687535716 instance=ExtResource("15_2rg3n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9349121, 1.1364294, -225.2)
+
+[node name="Batch" type="Node3D" parent="." unique_id=103182595]
+script = ExtResource("19_37605")
+groups = Array[NodePath]([NodePath("Clouds"), NodePath("Islets")])
+no_shadow = Array[String](["Clouds", "Islets"])
+cell_size = 60.0
+lods = true
+lod_bias = 0.3
 
 [editable path="Clouds/Cloud00"]
 [editable path="Clouds/Cloud01"]

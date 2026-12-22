@@ -98,12 +98,14 @@ func open() -> void:
 	view.show_sheet(sheet)
 	_refresh(true)
 	root.open()
+	get_tree().call_group("speaker_badge", "step_aside", true)
 
 
 func close() -> void:
 	active = false
 	_finger = -1
 	root.close()
+	get_tree().call_group("speaker_badge", "step_aside", false)
 	visible = false
 	layer.visible = false
 

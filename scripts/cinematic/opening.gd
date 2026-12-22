@@ -123,6 +123,9 @@ func play() -> void:
 		n.visible = false
 	var shot1 := _view("CineShot_1")
 	camera.to_marker(shot1, 0.0)
+	var fill := views.get_node("HeroFill") as OmniLight3D
+	fill.visible = true
+	_expose(shot1)
 	create_tween().tween_property(letterbox, "modulate:a", 1.0, 0.4)
 	letterbox.call("show_bars", true)
 	skip_button.visible = true
@@ -144,6 +147,8 @@ func play() -> void:
 	for n in hide_in_close_up:
 		n.visible = true
 	var shot2 := _view("CineShot_2")
+	fill.visible = false
+	_expose(shot2)
 	biscuit.rabbit.play("Idle", 0.6)
 	Audio.play("whoosh", 0.0, -8.0)
 	await _orbit(shot1, shot2, biscuit_spot + Vector3.UP * 1.0, 2.6)
@@ -151,6 +156,7 @@ func play() -> void:
 
 	# shot 3: over the void to her forest
 	var shot4 := _view("CineShot_4")
+	_expose(shot4)
 	if not skipped:
 		Audio.wind(0.5)
 	await _fly(shot2, shot4, 14.0, 5.0)
@@ -170,6 +176,7 @@ func play() -> void:
 
 	# shot 5: back to him, determined
 	var shot5 := _view("CineShot_5")
+	_expose(shot5)
 	if not skipped:
 		Audio.play("whoosh", 0.05, -6.0)
 	await _orbit(shot4, shot5, (biscuit_spot + mochi_spot) * 0.5 + Vector3(-16, 1, 0), 1.2, true)
@@ -182,6 +189,7 @@ func play() -> void:
 
 	# shot 6: the island and everything on it
 	var shot6 := _view("CineShot_6")
+	_expose(shot6)
 	if not skipped:
 		camera.to_marker(shot6, 1.8)
 		# move him once the camera has left, never in front of it
@@ -226,6 +234,8 @@ func _pop_rings() -> void:
 
 
 func _end() -> void:
+	_expose(null)
+	(views.get_node("HeroFill") as OmniLight3D).visible = false
 	for n in hide_in_close_up:
 		n.visible = true
 	bubble.dismiss()
@@ -239,3 +249,9 @@ func _end() -> void:
 	camera.follow(biscuit, 1.0)
 	running = false
 	finished.emit()
+
+
+## Close ups under the trees are metered brighter: each view says by how much.
+func _expose(view: Node) -> void:
+	var env := (get_parent().get_node("World") as WorldEnvironment).environment
+	env.tonemap_exposure = float(view.get_meta("exposure", 1.0)) if view else 1.0

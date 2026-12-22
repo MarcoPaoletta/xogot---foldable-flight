@@ -108,3 +108,30 @@ RESULT: ALL PASS
 * **An unaffordable pad never takes coins.** Its border previews how far the wallet would reach, then shakes red.
 * **Sound starts muted in the editor and debug builds** (the skill asks for it, with `M` and the speaker button to toggle). The release Web export starts with sound on, as the GDD says.
 * **The portrait on the fold screen** uses frames baked from the game's own render of Biscuit, not a live second viewport. It is cheaper on a phone.
+
+## Step 5: polish
+
+### Performance
+* `scripts/world/static_batch.gd` merges still scenery by material at load, with distance detail levels. The scene files keep every tree, rock and cloud as its own node, so the editor view and Inspector edits are unchanged.
+* Each coin kind draws through one MultiMesh (`coin_trail.gd`). Bird flocks cast no shadow and appear within 70 m.
+* Tree trunks cast no shadow, pads cast none, the sun shadow reaches 36 m, and the shop is hidden during the reunion.
+* Pack textures are capped at 512 px through their import settings. The source files are untouched. This took the Web package from 91 MB to 31 MB.
+
+### Look
+* The reunion warms the sun, sky and haze into a golden hour and returns to day afterwards.
+* The two close cinematic shots set their own exposure (meta `exposure` on the view) and the first one adds a small fill light on Biscuit.
+* The shop pads view was tilted to include sky, as its concept does.
+
+### Mobile
+* `scripts/ui/safe_area.gd` steps corner controls in from the notch and the home indicator on native iOS. In Safari the page is already laid out inside the safe area.
+* The speaker badge steps aside on the fold screen so it does not sit on the portrait. It exists only in debug builds.
+
+### Web export
+* Preset `Web` in `export_presets.cfg`, threads off, desktop and mobile texture formats. Docs, tests, tools, source files and the private skill are excluded.
+* `https://wasm.xogot.com/godot/4.8.0/index.js` answered 200 on 2026-12-21, so the share player should be able to start a 4.8 export (the GDD recorded a 404 on 2026-12-10).
+
+### Run length
+* The route test (a first time player: 60% of coins, 55% efficiency before any plan) gives 27 flights and 16.5 minutes.
+* The touch bot (`evidence/full-run.log`) crossed in 17 flights and 9.2 minutes, because it collects nearly every coin and never pauses. Prices were left as the route test sets them. If real players on the phone finish under 15 minutes, raise the prices in `data/economy.tres`.
+* The paper table opens folding by itself only the first time. Later visits show the FOLD button, so walking past it never interrupts.
+

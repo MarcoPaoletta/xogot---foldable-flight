@@ -10,11 +10,62 @@ signal picked(value: int, at: Vector3)
 var coins: Array[Node3D] = []
 var _flying: Array = []
 var _time := 0.0
+## One MultiMesh per coin kind draws every coin of that kind in a few calls.
+var _kinds: Array = []
 
 
 func _ready() -> void:
 	for c in get_node("Coins").get_children():
 		coins.append(c as Node3D)
+	_instance_coins()
+
+
+func _instance_coins() -> void:
+	var groups := {}
+	for c in coins:
+		if not groups.has(c.scene_file_path):
+			groups[c.scene_file_path] = []
+		(groups[c.scene_file_path] as Array).append(c)
+	for path in groups:
+		var group: Array = groups[path]
+		var first := group[0] as Node3D
+		var tools := {}
+		for node in first.find_children("*", "MeshInstance3D", true, false):
+			var part := node as MeshInstance3D
+			var xform := first.global_transform.affine_inverse() * part.global_transform
+			for surface in part.mesh.get_surface_count():
+				var material := part.get_active_material(surface)
+				if not tools.has(material):
+					tools[material] = SurfaceTool.new()
+				(tools[material] as SurfaceTool).append_from(part.mesh, surface, xform)
+		var mesh := ArrayMesh.new()
+		for material in tools:
+			(tools[material] as SurfaceTool).commit(mesh)
+			mesh.surface_set_material(mesh.get_surface_count() - 1, material)
+		var multi := MultiMesh.new()
+		multi.transform_format = MultiMesh.TRANSFORM_3D
+		multi.mesh = mesh
+		multi.instance_count = group.size()
+		var drawer := MultiMeshInstance3D.new()
+		drawer.multimesh = multi
+		drawer.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(drawer)
+		for c in group:
+			for node in (c as Node3D).find_children("*", "MeshInstance3D", true, false):
+				(node as MeshInstance3D).layers = 0
+				(node as MeshInstance3D).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		_kinds.append({"drawer": drawer, "coins": group})
+
+
+func _draw_coins() -> void:
+	for kind in _kinds:
+		var drawer := kind["drawer"] as MultiMeshInstance3D
+		var inverse := drawer.global_transform.affine_inverse()
+		var group: Array = kind["coins"]
+		for i in group.size():
+			var c := group[i] as Node3D
+			var xform := inverse * c.global_transform if c.visible else Transform3D(Basis.from_scale(Vector3.ZERO), Vector3.ZERO)
+			drawer.multimesh.set_instance_transform(i, xform)
 
 
 ## Coins sit on the altitude curve of the plane that is about to fly, and respawn.
@@ -41,6 +92,7 @@ func _process(delta: float) -> void:
 	for i in coins.size():
 		if coins[i].visible:
 			coins[i].rotation.y = _time * spin_speed + i * 0.5
+	_draw_coins()
 
 
 ## Magnetises any coin within radius of the plane.

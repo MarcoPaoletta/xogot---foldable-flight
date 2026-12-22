@@ -12,6 +12,13 @@ Build start: **2026-12-21 20:25 (ART, UTC-3)**.
 | step-2 | 22:00 | 22:03 | 3 min |
 | step-3 | 22:03 | 22:09 | 6 min |
 | step-4 | 22:09 | 22:33 | 24 min |
+| step-5 | 22:33 | 23:58 | 1 h 25 min |
+
+Total wall clock: **3 h 33 min** (20:25 to 23:58).
+
+### Tokens (from `tools/usage_snapshot.py`, at 23:54)
+One lead session, 515 messages: input 1,050, cache write 1,861,953, cache read 130,899,031, output 640,916.
+Share of the weekly quota: **not measured**. No reading of the plan limits was given at the end, so none is estimated here.
 
 ### Plan limits
 Start (from Marco's screenshot of the Claude app, taken just before the build prompt, Max plan):
@@ -26,3 +33,10 @@ These windows are account wide, so the change from start to end is an upper boun
 | about 20:40 | Interrupted the run, updated the CLI, then sent "COntinue no stop, just updated the CLI" |
 
 Token counts per session are in `USAGE_LOG.md` (read from the local transcripts).
+
+## 2. Flat subscriptions
+Claude Max 5x (USD 100 per month) ran this build, and ChatGPT for Codex (USD 20 per month) is also active. Both run every project Marco has, so no amount is assigned to this game.
+
+## 3. API pricing equivalent
+About USD 27 at Claude Sonnet 5.6 list prices (input 2, one hour cache write 4, cache read 0.10, output 10, per million tokens, read from the Anthropic pricing page on 2026-12-21). Nobody paid this figure.
+

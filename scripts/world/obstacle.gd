@@ -17,6 +17,11 @@ var _time := 0.0
 
 func _ready() -> void:
 	_home = position
+	# a flock is two dozen small parts: no shadows, and nothing drawn until it is close enough to read
+	for node in find_children("*", "GeometryInstance3D", true, false):
+		var part := node as GeometryInstance3D
+		part.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		part.visibility_range_end = 70.0
 	_time = position.z * 0.31
 
 

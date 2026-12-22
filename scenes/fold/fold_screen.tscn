@@ -26,6 +26,7 @@
 [ext_resource type="Material" uid="uid://byydgm5vgvqhl" path="res://assets/own/materials/portrait_mask.tres" id="24_l0f3a"]
 [ext_resource type="Shader" uid="uid://df5tyi2dtxfo8" path="res://shaders/circle_mask.gdshader" id="25_q5cac"]
 [ext_resource type="Texture2D" uid="uid://bwx0ulr4cwoio" path="res://assets/own/ui/face_rivet.png" id="26_1r2ja"]
+[ext_resource type="Script" uid="uid://c07tleiqfchnt" path="res://scripts/ui/safe_area.gd" id="27_1r2ja"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_2l8pr"]
 size = Vector2(2.5, 2.3)
@@ -820,3 +821,7 @@ theme_override_font_sizes/font_size = 52
 text = "Rivet approves!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="SafeArea" type="Node" parent="." unique_id=2112182914]
+script = ExtResource("27_1r2ja")
+targets = Array[NodePath]([NodePath("../UI/Root/Rail"), NodePath("../UI/Root/Shapes"), NodePath("../UI/Root/Stepper"), NodePath("../UI/Root/Drawer"), NodePath("../UI/Root/Bars"), NodePath("../UI/Root/PortraitFrame"), NodePath("../UI/Root/Tools"), NodePath("../UI/Root/Folds"), NodePath("../UI/Root/Close"), NodePath("../UI/Root/Done"), NodePath("../UI/Root/Toast"), NodePath("../UI/Root/Hint"), NodePath("../UI/Root/Sticker"), NodePath("../UI/Root/Stamp")])

@@ -4,6 +4,7 @@
 [ext_resource type="ArrayMesh" uid="uid://car3h7emhb60p" path="res://assets/own/fx/meshes/sheet_preview.res" id="2_qkq5o"]
 [ext_resource type="PackedScene" uid="uid://bformic78hek4" path="res://scenes/flight/paper_plane.tscn" id="3_tmks1"]
 [ext_resource type="Material" uid="uid://xysm8t3hlfi7" path="res://assets/own/materials/cutting_mat.tres" id="4_1niox"]
+[ext_resource type="Script" uid="uid://bevxgd1pwyi8u" path="res://scripts/world/static_batch.gd" id="5_qkq5o"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_6x3qa"]
 size = Vector2(1.9, 1.6)
@@ -41,3 +42,7 @@ collision_mask = 0
 [node name="Shape" type="CollisionShape3D" parent="Block" unique_id=1926848072]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
 shape = SubResource("BoxShape3D_eweht")
+
+[node name="Batch" type="Node3D" parent="." unique_id=2116946795]
+script = ExtResource("5_qkq5o")
+groups = Array[NodePath]([NodePath("Model"), NodePath("Sheet"), NodePath("Sheet2"), NodePath("Mat")])

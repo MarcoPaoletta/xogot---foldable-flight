@@ -24,6 +24,7 @@
 [ext_resource type="MultiMesh" uid="uid://rqas00ld6m3w" path="res://assets/own/fx/meshes/mm_flowersa.res" id="22_hulfb"]
 [ext_resource type="MultiMesh" uid="uid://bdcrtnlmvms5j" path="res://assets/own/fx/meshes/mm_flowersb.res" id="23_o2wcx"]
 [ext_resource type="MultiMesh" uid="uid://bxjscm2ge1l3k" path="res://assets/own/fx/meshes/mm_flowersc.res" id="24_uxivb"]
+[ext_resource type="Script" uid="uid://bevxgd1pwyi8u" path="res://scripts/world/static_batch.gd" id="25_40kr4"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5ksne"]
 size = Vector3(34, 1, 30)
@@ -252,6 +253,12 @@ multimesh = ExtResource("23_o2wcx")
 [node name="FlowersC" type="MultiMeshInstance3D" parent="." unique_id=2010995027]
 cast_shadow = 0
 multimesh = ExtResource("24_uxivb")
+
+[node name="Batch" type="Node3D" parent="." unique_id=146943022]
+script = ExtResource("25_40kr4")
+groups = Array[NodePath]([NodePath("Trees"), NodePath("Bushes"), NodePath("Rocks"), NodePath("Mushrooms")])
+cell_size = 16.0
+lods = true
 
 [editable path="Trees/Tree01"]
 [editable path="Trees/Tree05"]

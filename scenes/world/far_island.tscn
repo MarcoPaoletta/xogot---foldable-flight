@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://bt1kb0dg8k722" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Grass_Large_Extruded.fbx" id="21_2wlc0"]
 [ext_resource type="PackedScene" uid="uid://crpwifm8wao68" path="res://assets/own/props/mushroom.glb" id="22_jyb0g"]
 [ext_resource type="MultiMesh" uid="uid://bsy66brb1gw7d" path="res://assets/own/fx/meshes/mm_far_grass.res" id="23_voptx"]
+[ext_resource type="Script" uid="uid://bevxgd1pwyi8u" path="res://scripts/world/static_batch.gd" id="24_4ni66"]
 
 [node name="FarIsland" type="Node3D" unique_id=1449036458]
 
@@ -378,6 +379,13 @@ cast_shadow = 0
 [node name="Grass" type="MultiMeshInstance3D" parent="." unique_id=1185639890]
 cast_shadow = 0
 multimesh = ExtResource("23_voptx")
+
+[node name="Batch" type="Node3D" parent="." unique_id=218444539]
+script = ExtResource("24_4ni66")
+groups = Array[NodePath]([NodePath("Island"), NodePath("Tree00"), NodePath("Tree01"), NodePath("Tree02"), NodePath("Tree03"), NodePath("Tree04"), NodePath("Tree05"), NodePath("Tree06"), NodePath("Tree07"), NodePath("Tree08"), NodePath("Tree09"), NodePath("Tree10"), NodePath("Tree11"), NodePath("Tree12"), NodePath("Tree13"), NodePath("Tree14"), NodePath("Tree15"), NodePath("Tree16"), NodePath("Tree17"), NodePath("Deco00"), NodePath("Deco01"), NodePath("Deco02"), NodePath("Deco03"), NodePath("Deco04"), NodePath("Deco05"), NodePath("Deco06"), NodePath("Deco07"), NodePath("Deco08"), NodePath("Deco09"), NodePath("Deco10"), NodePath("Deco11"), NodePath("Deco12"), NodePath("Deco13"), NodePath("Deco14"), NodePath("Deco15"), NodePath("Deco16"), NodePath("Deco17"), NodePath("Deco18"), NodePath("Deco19"), NodePath("Deco20"), NodePath("Deco21"), NodePath("Deco22"), NodePath("Deco23"), NodePath("Deco24"), NodePath("Deco25"), NodePath("Deco26"), NodePath("Mushroom0"), NodePath("Mushroom1"), NodePath("Mushroom2")])
+no_shadow = Array[String](["Island", "Deco00", "Deco01", "Deco02", "Deco03", "Deco04", "Deco05", "Deco06", "Deco07", "Deco08", "Deco09", "Deco10", "Deco11", "Deco12", "Deco13", "Deco14", "Deco15", "Deco16", "Deco17", "Deco18", "Deco19", "Deco20", "Deco21", "Deco22", "Deco23", "Deco24", "Deco25", "Deco26", "Mushroom0", "Mushroom1", "Mushroom2"])
+lods = true
+lod_bias = 0.3
 
 [editable path="Tree00"]
 [editable path="Tree01"]

@@ -41,8 +41,33 @@ Bugs found and fixed while filming:
 * Biscuit walked backwards (a rotated node in the scene offset every facing).
 * Every purchase raised a script error after spawning its confetti, so the fan never grew.
 
+## Step 5: polish (tag `step-5`)
+
+Done:
+* Concept match for all twelve concepts: `evidence/comparison-final.png`, every pair within 10 points of mean brightness.
+* Original music (three seamless loops of 51 to 53 s), wind and 20 effects, synthesised for this game (`AUDIO_LICENSES.md`), with buses, ducking and pitch variation.
+* Haptics with a setting to turn them off, F1 presenter panel, F2 viewpoints, F3 clean frames.
+* Performance pass: every screen at or under 250 draw calls and 300k triangles (`records/PERFORMANCE.md`).
+* Safe areas, the portrait card and the two finger checks (`evidence/mobile/`).
+* Web export, 31.7 MB zipped, played with touch input at iPhone size in Chrome.
+* A full run from Play to the reunion by a bot that only sends touch events (`evidence/full-run.log`).
+
+## Definition of done (GDD Section 24)
+
+| # | Requirement | State | Evidence |
+| --: | :-- | :-- | :-- |
+| 1 | Concept comparison for all twelve | Done | `evidence/comparison-final.png` |
+| 2 | Reference planes, flight table and route tests | Done | `evidence/tests.log` |
+| 3 | Full run on an iPhone, 15 to 25 minutes | **Waiting for Marco** | Bot run on the Mac took 9.2 minutes, the route test 16.5: `evidence/full-run.log` |
+| 4 | Pads drain exactly, rows and fan levels show feedback | Done | `evidence/purchase-contact-sheet.png`, `evidence/fan-and-paper-levels.png` |
+| 5 | Cinematic and ending, Skip works | Done | `evidence/cinematic-contact-sheet.png`, `evidence/ending-contact-sheet.png` |
+| 6 | Mobile checklist | Partly: items 6, 7 and 9 need a real iPhone | `evidence/mobile/CHECKLIST.md` |
+| 7 | Main scene shows the whole world, element scenes open | Done | `scenes/` |
+| 8 | Clean diagnostics and console | Done | `evidence/full-run.log` |
+| 9 | Web export uploaded and playable, tags pushed | Export played locally, tags pushed. **Upload is Marco's** | `BUILD_NOTES.md` |
+| 10 | Playtest in words, iPhone play requested | Done in the final report | |
+
 ## Could not complete
 
-Nothing so far. Open items carried forward:
-* Draw calls are over budget (see `records/PERFORMANCE.md`).
-* The look is brighter than the concepts (see `BUILD_NOTES.md`).
+* The run on a physical iPhone, real iOS Safari (audio unlock, app switching, rotation) and feeling the haptics. These need the device.
+* Uploading to itch.io and games.xogot.com.

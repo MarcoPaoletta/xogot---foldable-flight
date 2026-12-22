@@ -11,6 +11,7 @@ The game's code, scenes and documents are MIT (see `LICENSE`). The assets below 
 | `assets/own/fan/` | Letta Corporation | MIT, with the game | made by us in Blender (`source/build_fan.py`) | none needed |
 | `assets/own/` (all other folders) | Letta Corporation | MIT, with the game | made for this game (`source/build_assets.py` and the Xogot editor) | none needed |
 | `assets/fonts/Fredoka.ttf` | The Fredoka Project Authors | SIL OFL 1.1 | https://github.com/google/fonts/tree/main/ofl/fredoka | `Fredoka-OFL.txt` |
+| `assets/audio/` | Letta Corporation | MIT, with the game | synthesized by `tools/make_audio.py`, no third party samples | none needed |
 
 No Kenney assets and no Meshy generated assets are used anywhere in this project.
 

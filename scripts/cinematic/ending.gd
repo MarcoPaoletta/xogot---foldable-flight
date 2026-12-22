@@ -9,6 +9,12 @@ signal finished
 @export var confetti_scene: PackedScene
 @export var poof_scene: PackedScene
 
+const DUSK := {
+	"top_color": Color(0.55, 0.52, 0.86), "mid_color": Color(0.90, 0.62, 0.70), "horizon_color": Color(1.0, 0.72, 0.46),
+	"cloud_light": Color(1.0, 0.80, 0.54), "cloud_shade": Color(0.82, 0.50, 0.62),
+}
+
+var _day := {}
 var running := false
 var camera: CameraDirector
 var views: Node3D
@@ -52,6 +58,7 @@ func _say(id: String, hold: float) -> void:
 
 func play() -> void:
 	running = true
+	_golden_hour(true, 3.0)
 	letterbox.call("show_bars", true)
 	mochi.global_position = mochi_spot
 	mochi.rotation.y = 0.0
@@ -135,7 +142,29 @@ func play() -> void:
 	finished.emit()
 
 
+## The concept's reunion happens at sunset: warm the sun, the sky and the haze while they meet.
+func _golden_hour(on: bool, time: float) -> void:
+	var sun := get_parent().get_node("Sun") as DirectionalLight3D
+	var env := (get_parent().get_node("World") as WorldEnvironment).environment
+	var sky := env.sky.sky_material as ShaderMaterial
+	if _day.is_empty():
+		_day = {"sun": sun.light_color, "ambient": env.ambient_light_color, "fog": env.fog_light_color}
+		for key in DUSK:
+			var value: Variant = sky.get_shader_parameter(key)
+			_day[key] = value if value != null else RenderingServer.shader_get_parameter_default(sky.shader.get_rid(), key)
+	var tween := create_tween().set_parallel()
+	tween.tween_property(sun, "light_color", Color("#ffb968") if on else _day["sun"], time)
+	tween.tween_property(env, "ambient_light_color", Color(0.80, 0.58, 0.68) if on else _day["ambient"], time)
+	tween.tween_property(env, "fog_light_color", Color(0.93, 0.64, 0.54) if on else _day["fog"], time)
+	for key in DUSK:
+		var from: Color = sky.get_shader_parameter(key) if sky.get_shader_parameter(key) != null else _day[key]
+		var to: Color = DUSK[key] if on else _day[key]
+		tween.tween_method(func(c: Color) -> void: sky.set_shader_parameter(key, c), from, to, time)
+
+
 func clear() -> void:
+	if not _day.is_empty():
+		_golden_hour(false, 0.05)
 	hearts.emitting = false
 	petals.emitting = false
 	rays.visible = false

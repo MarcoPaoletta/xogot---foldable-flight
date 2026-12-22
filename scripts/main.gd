@@ -71,7 +71,7 @@ func _ready() -> void:
 	opening.letterbox = letterbox
 	opening.skip_button = skip_button
 	opening.fader = fader
-	opening.hide_in_close_up = [fan, table, pads, specialists, cradle]
+	opening.hide_in_close_up = [fan, table, pads, specialists, cradle, $Items]
 	opening.rings = $Rings
 	opening.mochi_hearts = $Mochi/Hearts
 	ending.camera = camera
@@ -112,6 +112,7 @@ func _ready() -> void:
 
 
 func _enter_title() -> void:
+	_show_shop(true)
 	state = State.TITLE
 	get_tree().paused = false
 	_reset_run()
@@ -169,6 +170,7 @@ func _on_play() -> void:
 
 
 func _enter_island(blend: float = 0.8) -> void:
+	_show_shop(true)
 	state = State.ISLAND
 	biscuit.visible = true
 	biscuit.control_enabled = true
@@ -191,9 +193,16 @@ func _flat_distance(node: Node3D) -> float:
 	var d := (zone if zone else node).global_position - biscuit.global_position
 	d.y = 0.0
 	return d.length()
+var _chirp_in := 2.0
 
 
 func _process(delta: float) -> void:
+	# birds now and then, wherever there is open sky
+	_chirp_in -= delta
+	if _chirp_in <= 0.0:
+		_chirp_in = randf_range(3.5, 9.0)
+		if state == State.TITLE or state == State.ISLAND or state == State.FLIGHT or state == State.LOADED:
+			Audio.play("chirp", 0.12, -9.0)
 	match state:
 		State.ISLAND:
 			biscuit.camera_yaw = deg_to_rad(camera.follow_yaw_deg)
@@ -218,7 +227,8 @@ func _check_zones() -> void:
 	if at_cradle > cradle_radius + 0.4:
 		_armed_cradle = true
 	if at_table < table_radius:
-		if _armed_table:
+		# the first visit opens by itself; later ones wait for FOLD, so walking past never interrupts
+		if _armed_table and not _designed:
 			_open_fold()
 		else:
 			hud.set_context("fold")
@@ -385,9 +395,16 @@ func _on_landed() -> void:
 	Game.clock_running = false
 	coins_box.visible = false
 	Audio.wind(0.0)
+	_show_shop(false)
 	await ending.play()
 	state = State.END_CARD
 	end_card.show_stats()
+
+
+## The shop and its people are invisible specks from her island: skip drawing them there.
+func _show_shop(on: bool) -> void:
+	for node in [pads, specialists, $Items]:
+		(node as Node3D).visible = on
 
 
 ## Only the pads: coins and confetti are spawned beside them under the same node.
@@ -501,15 +518,17 @@ func _unhandled_input(event: InputEvent) -> void:
 
 ## F2 or Tab: walk through every authored viewpoint.
 func _next_view() -> void:
-	_view_index = (_view_index + 1) % (views.get_child_count() + 1)
-	if _view_index == views.get_child_count():
+	# the folder also holds a fill light: only the cameras are viewpoints
+	var cams := views.find_children("*", "Camera3D", false, false)
+	_view_index = (_view_index + 1) % (cams.size() + 1)
+	if _view_index == cams.size():
 		_view_index = -1
 		if state == State.TITLE:
 			camera.to_marker(views.get_node("ConceptCam_KeyArt") as Camera3D, 0.4)
 		else:
 			camera.follow(biscuit, 0.4)
 		return
-	var view := views.get_child(_view_index) as Camera3D
+	var view := cams[_view_index] as Camera3D
 	keyart.visible = view.name == &"ConceptCam_KeyArt"
 	camera.to_marker(view, 0.4)
 

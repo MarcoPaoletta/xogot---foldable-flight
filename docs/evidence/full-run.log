@@ -1,0 +1,45 @@
+Full run on the final rules, played by a bot that sends only touch events (joystick, folds, buttons,
+steering). No F1, no granted coins, time scale 1x, on the Mac that builds the game. Times are minutes from Play.
+The bot is an upper bound on skill: it takes every coin it can reach, buys at once and never hesitates.
+Console: no script errors. Seven "invalid UID" warnings at load came from a stale editor cache; after
+restarting the editor the same scenes load with no warnings.
+The last flight is the crossing, so it shows no result line.
+
+[   0.0 min game] Play
+[   0.6 min game] cinematic done, control given
+[   0.7 min game] folded dart, 2 folds, efficiency 0.488, paper level 0
+[   1.0 min game] flight 1: best 44 m, wallet 13, fan 0 size 0
+[   1.2 min game] flight 2: best 44 m, wallet 26, fan 0 size 0
+[   1.4 min game] flight 3: best 45 m, wallet 39, fan 0 size 0
+[   1.5 min game] pad bp0 L1 price 30: bought (coins 39 to 9)
+[   1.7 min game] folded dart, 2 folds, efficiency 0.737, paper level 0
+[   2.0 min game] flight 4: best 66 m, wallet 29, fan 0 size 0
+[   2.2 min game] flight 5: best 66 m, wallet 49, fan 0 size 0
+[   2.2 min game] pad fan L1 price 45: bought (coins 49 to 4)
+[   2.6 min game] flight 6: best 102 m, wallet 47, fan 1 size 0
+[   2.6 min game] pad size L1 price 35: bought (coins 47 to 12)
+[   2.8 min game] folded dart, 2 folds, efficiency 0.737, paper level 1
+[   3.1 min game] flight 7: best 104 m, wallet 58, fan 1 size 1
+[   3.2 min game] pad hard L1 price 55: bought (coins 58 to 3)
+[   3.4 min game] folded dart, 2 folds, efficiency 0.737, paper level 1
+[   3.7 min game] flight 8: best 106 m, wallet 49, fan 1 size 1
+[   4.0 min game] flight 9: best 106 m, wallet 95, fan 1 size 1
+[   4.1 min game] pad size L2 price 60: bought (coins 95 to 35)
+[   4.2 min game] folded dart, 2 folds, efficiency 0.737, paper level 2
+[   4.6 min game] flight 10: best 109 m, wallet 84, fan 1 size 2
+[   4.7 min game] pad bp1 L1 price 80: bought (coins 84 to 4)
+[   4.9 min game] folded glider, 3 folds, efficiency 0.865, paper level 2
+[   5.3 min game] flight 11: best 129 m, wallet 70, fan 1 size 2
+[   5.6 min game] flight 12: best 129 m, wallet 136, fan 1 size 2
+[   5.7 min game] pad fan L2 price 120: bought (coins 136 to 16)
+[   6.2 min game] flight 13: best 183 m, wallet 142, fan 2 size 2
+[   6.3 min game] pad hard L2 price 120: bought (coins 142 to 22)
+[   6.5 min game] folded glider, 3 folds, efficiency 0.865, paper level 2
+[   7.0 min game] flight 14: best 188 m, wallet 153, fan 2 size 2
+[   7.1 min game] pad size L3 price 130: bought (coins 153 to 23)
+[   7.3 min game] folded glider, 3 folds, efficiency 0.865, paper level 3
+[   7.8 min game] flight 15: best 195 m, wallet 165, fan 2 size 3
+[   8.3 min game] flight 16: best 195 m, wallet 307, fan 2 size 3
+[   8.4 min game] pad fan L3 price 300: bought (coins 307 to 7)
+[   9.2 min game] END CARD: flights 17, coins collected 1115, run clock 8.7 min
+[   9.2 min game] bot finished, state 9

@@ -47,6 +47,9 @@ var _time := 0.0
 
 
 func _ready() -> void:
+	# flat things on the ground: their shadows cost draw calls and show nothing
+	for mesh in find_children("*", "MeshInstance3D", true, false):
+		(mesh as MeshInstance3D).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	kind = data.kind
 	level = data.level
 	color = data.color

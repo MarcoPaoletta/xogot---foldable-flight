@@ -1,0 +1,55 @@
+== test_fold_reference
+Godot Instance initialization
+GodotInstance::start()
+PASS flat square: efficiency 0.510 (expected 0.53)
+PASS Dart (rect, 2 folds) G 43 S 68 Sp 82: efficiency 0.737 (expected 0.73)
+PASS Glider (square, 3 folds) G 86 S 81 Sp 61: efficiency 0.865 (expected 0.87)
+PASS Long Wing (rect, 4 folds) G 100 S 96 Sp 85: efficiency 0.971 (expected 0.97)
+PASS crumpled, 6 random folds, mean of 60: 0.512 (0.45 to 0.55)
+PASS 200 random sheets up to 10 folds: 0 invalid meshes, lowest efficiency 0.480
+RESULT: ALL PASS
+== test_flight_table
+Godot Instance initialization
+GodotInstance::start()
+L0:  bad 40.5/41  dart 65.5/66  glider 78.1/78  long_wing 87.1/87
+L1:  bad 62.9/63  dart 101.9/102  glider 121.4/122  long_wing 135.3/136
+L2:  bad 89.8/90  dart 145.6/146  glider 173.5/174  long_wing 193.3/194
+L3:  bad 112.1/113  dart 181.9/183  glider 216.8/218  long_wing 240.0/243
+PASS fan L2, everything else maxed, efficiency 1.0: 229.1 m (must stay under 240)
+PASS fan L3 with the Long Wing alone: 240.0 m (must cross 240)
+RESULT: ALL PASS
+== sim_route
+Godot Instance initialization
+GodotInstance::start()
+flight  1:  49.5 m, + 10 coins, wallet  10, 1:34
+flight  2:  49.5 m, + 10 coins, wallet  20, 1:48
+flight  3:  49.5 m, + 10 coins, wallet   0, 2:51, bought bp0 1 (30)
+flight  4:  66.3 m, + 14 coins, wallet  14, 3:08
+flight  5:  66.3 m, + 14 coins, wallet  28, 3:24
+flight  6:  66.3 m, + 14 coins, wallet   7, 3:54, bought size 1 (35)
+flight  7:  68.3 m, + 15 coins, wallet  22, 4:11
+flight  8:  68.3 m, + 15 coins, wallet  37, 4:27
+flight  9:  68.3 m, + 15 coins, wallet   7, 4:57, bought fan 1 (45)
+flight 10: 106.3 m, + 32 coins, wallet  39, 5:19
+flight 11: 106.3 m, + 32 coins, wallet  16, 5:54, bought hard 1 (55)
+flight 12: 108.4 m, + 33 coins, wallet  49, 6:15
+flight 13: 108.4 m, + 33 coins, wallet  22, 6:50, bought size 2 (60)
+flight 14: 111.4 m, + 34 coins, wallet  56, 7:13
+flight 15: 111.4 m, + 34 coins, wallet  10, 8:23, bought bp1 1 (80)
+flight 16: 130.8 m, + 45 coins, wallet  55, 8:47
+flight 17: 130.8 m, + 45 coins, wallet 100, 9:12
+flight 18: 130.8 m, + 45 coins, wallet  25, 9:50, bought fan 2 (120)
+flight 19: 186.9 m, + 83 coins, wallet 108, 10:22
+flight 20: 186.9 m, + 83 coins, wallet  71, 11:06, bought hard 2 (120)
+flight 21: 192.1 m, + 90 coins, wallet  31, 11:52, bought size 3 (130)
+flight 22: 199.0 m, + 93 coins, wallet 124, 12:25
+flight 23: 199.0 m, + 93 coins, wallet  27, 13:46, bought bp2 1 (190)
+flight 24: 223.4 m, +114 coins, wallet 141, 14:23
+flight 25: 223.4 m, +114 coins, wallet 255, 14:59
+flight 26: 223.4 m, +114 coins, wallet  69, 15:48, bought fan 3 (300)
+flight 27: 240.0 m, +128 coins, wallet 197, 16:27
+PASS flights to cross: 27 (22 to 30)
+PASS play time: 16.5 minutes (15 to 25)
+PASS first purchase at 2:01 (about 2 minutes or sooner)
+earned 1362, spent 1165 of 1165
+RESULT: ALL PASS

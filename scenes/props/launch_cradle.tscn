@@ -1,7 +1,12 @@
 [gd_scene format=3 uid="uid://cadkr8k0clc8e"]
 
 [ext_resource type="PackedScene" uid="uid://cceauwy8ivh0i" path="res://assets/own/props/launch_cradle.glb" id="1_dptwe"]
+[ext_resource type="Script" uid="uid://bevxgd1pwyi8u" path="res://scripts/world/static_batch.gd" id="2_dmbi3"]
 
 [node name="Cradle" type="Node3D" unique_id=591051119]
 
 [node name="Model" parent="." unique_id=1128670860 instance=ExtResource("1_dptwe")]
+
+[node name="Batch" type="Node3D" parent="." unique_id=200225751]
+script = ExtResource("2_dmbi3")
+groups = Array[NodePath]([NodePath("Model")])
