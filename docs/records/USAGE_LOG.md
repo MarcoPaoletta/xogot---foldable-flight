@@ -68,3 +68,14 @@ PLAN LIMITS NOT READABLE by this tool and no reading given: log it as not provid
 | :-- | --: | --: | --: | --: | --: | :-- | :-- |
 | lead session 130781bc | 515 | 1,050 | 1,861,953 | 130,899,031 | 640,916 | 2026-12-21T23:26 | 2026-12-22T02:54 |
 | **All agents** | 515 | 1,050 | 1,861,953 | 130,899,031 | 640,916 | | |
+
+## end
+Snapshot at 2026-12-22 02:55 UTC (23:55 -0300 local). Sessions counted from 2026-12-21T20:20.
+
+PLAN LIMITS NOT READABLE by this tool and no reading given: log it as not provided and keep building. Never stop for this.
+
+| Agent | Messages | Input | Cache write | Cache read | Output | First | Last |
+| :-- | --: | --: | --: | --: | --: | :-- | :-- |
+| lead session 130781bc | 523 | 1,070 | 1,872,657 | 133,651,929 | 645,174 | 2026-12-21T23:26 | 2026-12-22T02:55 |
+| Look up Sonnet 5.6 API price (af4353) | 2 | 4 | 29,194 | 5,212 | 481 | 2026-12-22T02:54 | 2026-12-22T02:55 |
+| **All agents** | 525 | 1,074 | 1,901,851 | 133,657,141 | 645,655 | | |
