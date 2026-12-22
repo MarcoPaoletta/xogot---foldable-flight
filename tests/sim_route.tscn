@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://rnypu4nmwuwx"]
+
+[ext_resource type="Script" uid="uid://i5t6yhpsnrko" path="res://tests/sim_route.gd" id="1_uiw45"]
+
+[node name="SimRoute" type="Node" unique_id=1001031961]
+script = ExtResource("1_uiw45")

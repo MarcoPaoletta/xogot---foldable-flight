@@ -5,7 +5,8 @@ signal coins_changed(total: int)
 signal upgrade_bought(kind: String, level: int)
 signal plane_changed
 
-const ECONOMY := preload("res://data/economy.tres")
+## A variable, not a const, so prices are read from the resource when used.
+var ECONOMY := preload("res://data/economy.tres")
 const BLUEPRINTS: Array[String] = ["res://data/blueprints/dart.tres", "res://data/blueprints/glider.tres", "res://data/blueprints/long_wing.tres"]
 
 var coins: int = 0

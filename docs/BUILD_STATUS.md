@@ -22,6 +22,13 @@ Done:
 * Touch and keyboard steering with bank and soft walls, coin trails in three bands, bird flocks and floating rocks with stumbles.
 * Splash, result card, Fly again and Back to the island.
 
+## Step 3: economy (tag `step-3`)
+
+Done:
+* Wallet, coin juice on pickup and on spending, every pad row of Section 11, prices from `data/economy.tres`.
+* Route test passing: 27 flights, 16.5 minutes, first purchase at 2:01 (`tests/sim_route.tscn`).
+* Purchase contact sheet: `evidence/purchase-contact-sheet.png`.
+
 ## Could not complete
 
 Nothing so far. Open items carried forward:

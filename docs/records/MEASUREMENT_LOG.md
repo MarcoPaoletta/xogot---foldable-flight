@@ -9,7 +9,8 @@ Build start: **2026-12-21 20:25 (ART, UTC-3)**.
 | Checkpoint | Start | End | Wall clock |
 | :-- | :-- | :-- | --: |
 | step-1 | 20:25 | 22:00 | 1 h 35 min |
-| step-2 | 22:00 | 22:03 | |
+| step-2 | 22:00 | 22:03 | 3 min |
+| step-3 | 22:03 | 22:09 | |
 
 ### Plan limits
 Start (from Marco's screenshot of the Claude app, taken just before the build prompt, Max plan):

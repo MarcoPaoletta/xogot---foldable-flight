@@ -26,6 +26,7 @@ var _rate := 0.0
 var _carry := 0.0
 var _coin_clock := 0.0
 var _denied := false
+var _preview := 0.0
 var player: Node3D
 
 @onready var body: Node3D = $Body
@@ -111,6 +112,7 @@ func _on_enter(b: Node3D) -> void:
 		_rate = 0.0
 		_carry = 0.0
 		_denied = false
+		_preview = float(paid) / float(maxi(1, price))
 		if not done:
 			create_tween().tween_property(body, "position:y", -0.06, 0.1)
 
@@ -132,9 +134,16 @@ func _process(delta: float) -> void:
 	_wait -= delta
 	if _wait > 0.0:
 		return
-	if Game.coins <= 0 or paid >= price:
+	if paid >= price:
+		return
+	if Game.coins < price - paid:
+		# not enough: the bar shows how far the wallet would reach, takes nothing, then says no
 		if not _denied:
-			_deny()
+			var reach := float(paid + Game.coins) / price
+			_preview = minf(reach, _preview + delta * 1.4)
+			_ring_mat.set_shader_parameter("fill", _preview)
+			if _preview >= reach:
+				_deny()
 		return
 	# the drain accelerates: a cheap pad in 1.2 s, the dearest in 2 s
 	var total := lerpf(1.2, 2.0, clampf((price - 35) / 485.0, 0.0, 1.0))
@@ -165,7 +174,7 @@ func force_buy() -> void:
 func _fly_coin() -> void:
 	var coin := coin_scene.instantiate() as Node3D
 	get_parent().add_child(coin)
-	coin.scale = Vector3.ONE * 0.6
+	coin.scale = Vector3.ONE * 1.15
 	var from := player.global_position + Vector3.UP * 1.0
 	var to := global_position + Vector3.UP * 0.25
 	var t := coin.create_tween()
@@ -183,7 +192,10 @@ func _deny() -> void:
 	var t := create_tween()
 	for x in [0.12, -0.1, 0.07, -0.04, 0.0]:
 		t.tween_property(body, "position:x", x, 0.05)
-	t.tween_callback(func() -> void: _ring_mat.set_shader_parameter("tint", Color.WHITE))
+	t.tween_interval(0.35)
+	t.tween_callback(func() -> void:
+		_ring_mat.set_shader_parameter("tint", Color.WHITE)
+		_refresh())
 	var p := create_tween()
 	p.tween_property(price_label, "scale", Vector3.ONE * 1.35, 0.12)
 	p.tween_property(price_label, "scale", Vector3.ONE, 0.25).set_trans(Tween.TRANS_BACK)
