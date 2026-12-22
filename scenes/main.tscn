@@ -43,7 +43,7 @@
 [ext_resource type="ArrayMesh" uid="uid://iynw1dvplnfo" path="res://assets/own/fx/meshes/petal.res" id="41_sgvw8"]
 [ext_resource type="Material" uid="uid://cngscrg84rati" path="res://assets/own/materials/god_ray.tres" id="42_6nfnn"]
 [ext_resource type="PackedScene" uid="uid://c5r1ibo46d6r7" path="res://scenes/flight/flight_director.tscn" id="43_4ue30"]
-[ext_resource type="PackedScene" uid="uid://cme8u4lhyg03d" path="res://scenes/fold/fold_screen.tscn" id="44_k42av"]
+[ext_resource type="PackedScene" uid="uid://bkk5y803s3usb" path="res://scenes/fold/fold_screen.tscn" id="44_k42av"]
 [ext_resource type="Material" uid="uid://ql2s8bokkpgn" path="res://assets/own/materials/highlight.tres" id="45_gr8w0"]
 [ext_resource type="TorusMesh" uid="uid://dnkauqm8unl8i" path="res://assets/own/fx/meshes/highlight_ring.res" id="46_673bd"]
 [ext_resource type="Script" uid="uid://cgekskx7foyjy" path="res://scripts/cinematic/opening.gd" id="47_akjxb"]
@@ -76,7 +76,8 @@ environment = ExtResource("3_0loja")
 
 [node name="Sun" type="DirectionalLight3D" parent="." unique_id=487150387]
 transform = Transform3D(0.7880108, -0.4428698, 0.42767444, 0, 0.6946584, 0.7193398, -0.6156615, -0.5668475, 0.5473983, 0, 0, 0)
-light_color = Color(1, 0.9333, 0.8588, 1)
+light_color = Color(1, 0.9019608, 0.78431374, 1)
+light_energy = 0.82
 shadow_enabled = true
 shadow_opacity = 0.6
 shadow_blur = 1.6
@@ -86,7 +87,7 @@ directional_shadow_max_distance = 45.0
 [node name="Fill" type="DirectionalLight3D" parent="." unique_id=735771987]
 transform = Transform3D(-0.64278764, 0.26200262, -0.7198463, 0, 0.9396926, 0.34202012, 0.76604444, 0.21984631, -0.6040228, 0, 0, 0)
 light_color = Color(0.8118, 0.7686, 1, 1)
-light_energy = 0.28
+light_energy = 0.2
 
 [node name="HeroIsland" parent="." unique_id=1514511697 instance=ExtResource("4_ids8r")]
 
@@ -113,7 +114,7 @@ fov = 40.0
 far = 1400.0
 
 [node name="CineShot_1" type="Camera3D" parent="Views" unique_id=228043173]
-transform = Transform3D(-1, -5.458865e-09, 8.725218e-08, 0, 0.9980486, 0.062442135, -8.742278e-08, 0.062442135, -0.9980486, -13.2, 1.2, -7.3)
+transform = Transform3D(-1, -1.3271599e-08, 1.5041142e-07, 0, 0.9961299, 0.08789383, -1.509958e-07, 0.08789383, -0.9961299, -13.2, 1.2, -8.3)
 fov = 36.0
 far = 1400.0
 
@@ -123,12 +124,12 @@ fov = 46.0
 far = 1400.0
 
 [node name="CineShot_4" type="Camera3D" parent="Views" unique_id=9460411]
-transform = Transform3D(-0.47408816, 0.08316621, -0.8765408, 0, 0.99552906, 0.09445582, 0.88047737, 0.04478039, -0.47196853, 1, 1.3, -243.4)
+transform = Transform3D(-0.47409824, 0.13264325, -0.8704232, 0, 0.98858714, 0.15065016, 0.88047194, 0.07142298, -0.4686874, 1, 1.3, -243.4)
 fov = 42.0
 far = 1400.0
 
 [node name="CineShot_5" type="Camera3D" parent="Views" unique_id=1803873863]
-transform = Transform3D(0.719461, -0.2131232, 0.6610252, 0, 0.9517552, 0.30685836, -0.6945328, -0.22077262, 0.6847508, -10.4, 2.3, -2)
+transform = Transform3D(0.7194014, -0.2897165, 0.63128906, 0, 0.90885985, 0.41710165, -0.6945945, -0.30006352, 0.65383506, -10.4, 2.3, -2)
 fov = 46.0
 far = 1400.0
 
@@ -168,7 +169,7 @@ fov = 50.0
 far = 1400.0
 
 [node name="CineShot_End" type="Camera3D" parent="Views" unique_id=1872257867]
-transform = Transform3D(0.9984212, 0.0031550715, -0.056081343, 0, 0.9984212, 0.056170024, 0.056170024, -0.056081343, 0.9968449, 5.55, 1.25, -251.9)
+transform = Transform3D(0.9984167, 0.006443346, -0.055878464, 0, 0.9934173, 0.114550956, 0.05624873, -0.11436959, 0.99184453, 5.55, 1.25, -251.9)
 fov = 40.0
 far = 1400.0
 

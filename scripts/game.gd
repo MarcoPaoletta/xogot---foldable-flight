@@ -133,8 +133,17 @@ func set_plane(data: Dictionary) -> void:
 	var sheet := FoldSheet.deserialize(plane)
 	plane_stats = evaluate(sheet)
 	if best_plane.is_empty() or plane_stats["efficiency"] > best_plane["efficiency"] + 0.001:
-		best_plane = {"efficiency": plane_stats["efficiency"], "shape": sheet.shape, "sides": sheet.sides, "data": plane.duplicate(true)}
+		best_plane = {"efficiency": plane_stats["efficiency"], "name": design_name(sheet), "shape": sheet.shape, "sides": sheet.sides, "data": plane.duplicate(true)}
 	plane_changed.emit()
+
+
+## The blueprint a sheet reproduces, or an empty string for an invention.
+func design_name(sheet: FoldSheet) -> String:
+	var cells := FoldStats.raster(sheet)
+	for i in refs.size():
+		if FoldStats.match_raster(cells, refs[i]["raster"]) > 0.95:
+			return blueprints[i].title
+	return ""
 
 
 func distance_for(efficiency: float) -> float:

@@ -2,10 +2,10 @@ shader_type spatial;
 render_mode unshaded, cull_disabled, fog_disabled;
 
 // The soft floor of the void, far below the islands.
-uniform vec3 light_color : source_color = vec3(1.0, 0.95, 0.95);
-uniform vec3 shade_color : source_color = vec3(0.80, 0.72, 0.90);
-uniform vec3 deep_color : source_color = vec3(0.70, 0.66, 0.90);
-uniform vec3 far_color : source_color = vec3(0.95, 0.80, 0.86);
+uniform vec3 light_color : source_color = vec3(0.99, 0.82, 0.78);
+uniform vec3 shade_color : source_color = vec3(0.66, 0.60, 0.85);
+uniform vec3 deep_color : source_color = vec3(0.47, 0.54, 0.85);
+uniform vec3 far_color : source_color = vec3(0.86, 0.71, 0.84);
 uniform float scale = 0.032;
 
 varying vec3 world;

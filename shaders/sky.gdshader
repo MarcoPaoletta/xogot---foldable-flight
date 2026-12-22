@@ -2,12 +2,12 @@ shader_type sky;
 render_mode use_debanding;
 
 // Pastel afternoon sky measured from the concepts: blue above, lilac haze, peach clouds.
-uniform vec3 top_color : source_color = vec3(0.47, 0.66, 0.98);
-uniform vec3 mid_color : source_color = vec3(0.75, 0.73, 0.94);
-uniform vec3 horizon_color : source_color = vec3(0.97, 0.80, 0.86);
-uniform vec3 below_color : source_color = vec3(0.86, 0.80, 0.94);
-uniform vec3 cloud_light : source_color = vec3(1.0, 0.91, 0.88);
-uniform vec3 cloud_shade : source_color = vec3(0.90, 0.72, 0.82);
+uniform vec3 top_color : source_color = vec3(0.36, 0.62, 0.97);
+uniform vec3 mid_color : source_color = vec3(0.68, 0.68, 0.91);
+uniform vec3 horizon_color : source_color = vec3(0.91, 0.73, 0.85);
+uniform vec3 below_color : source_color = vec3(0.80, 0.72, 0.89);
+uniform vec3 cloud_light : source_color = vec3(1.0, 0.82, 0.68);
+uniform vec3 cloud_shade : source_color = vec3(0.85, 0.62, 0.76);
 uniform vec3 sun_color : source_color = vec3(1.0, 0.93, 0.80);
 uniform float cloud_amount = 0.55;
 

@@ -26,7 +26,7 @@ void fragment() {
 	ALBEDO = tex.rgb;
 	ALPHA = tex.a;
 	ALPHA_SCISSOR_THRESHOLD = 0.4;
-	EMISSION = tex.rgb * 0.16;
+	EMISSION = tex.rgb * 0.05;
 	ROUGHNESS = 1.0;
 	SPECULAR = 0.0;
 }

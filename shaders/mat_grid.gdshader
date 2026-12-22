@@ -19,7 +19,7 @@ void fragment() {
 	float inside = step(box(p, size * 0.5 - 0.09, 0.08), 0.0);
 	vec3 col = mix(base_color.rgb, line_color.rgb, max(line * inside * 0.75, border));
 	ALBEDO = col;
-	EMISSION = col * 0.12;
+	EMISSION = col * 0.0;
 	ROUGHNESS = 1.0;
 	SPECULAR = 0.0;
 }

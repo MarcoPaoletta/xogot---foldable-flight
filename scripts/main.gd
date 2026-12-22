@@ -60,7 +60,7 @@ func _ready() -> void:
 	trail.picked.connect(flight.on_coin)
 	for s in specialists.get_children():
 		(s as Specialist).player = biscuit
-	for p in pads.get_children():
+	for p in _pads():
 		(p as ShopPad).bought.connect(_on_bought)
 
 	opening.camera = camera
@@ -142,11 +142,11 @@ func _reset_run() -> void:
 	fold.close()
 	ending.clear()
 	arrow.stop()
-	for p in pads.get_children():
+	for p in _pads():
 		(p as ShopPad).reset()
 	trail.clear_taken()
 	biscuit.visible = true
-	biscuit.teleport(spawn_point, PI - 0.5)
+	biscuit.teleport(spawn_point, 0.5)
 	mochi.global_position = mochi_home
 	mochi.rotation.y = 0.0
 	mochi.play("Idle", 0.1)
@@ -237,7 +237,7 @@ func _point_arrow() -> void:
 		arrow.point_at(table.global_position, 2.4)
 		return
 	var best: ShopPad = null
-	for node in pads.get_children():
+	for node in _pads():
 		var p := node as ShopPad
 		if p.available and not p.done and p.price - p.paid <= Game.coins:
 			if best == null or p.price < best.price:
@@ -285,7 +285,7 @@ func _load_plane(instant: bool = false) -> void:
 	hud.joystick.set_active(false)
 	arrow.stop()
 	coins_box.visible = true
-	camera.to_marker(views.get_node("LaunchCam") as Camera3D, 0.0 if instant else 0.9)
+	_aim_launch_cam(0.0 if instant else 0.9)
 	biscuit.visible = false
 	flight.load_plane()
 	hud.context = "none"
@@ -293,6 +293,15 @@ func _load_plane(instant: bool = false) -> void:
 	hud.open()
 	hud.set_context("fan")
 	Audio.play("pop", 0.04)
+
+
+## The fan grows with every level, so the launch view steps back and to its open side with it.
+func _aim_launch_cam(time: float) -> void:
+	var marker := views.get_node("LaunchCam") as Camera3D
+	var grown: float = Game.ECONOMY.fan_scale[Game.fan_level] - 1.0
+	var xform := marker.global_transform
+	xform.origin += (xform.basis.z * 6.5 + xform.basis.x * 2.6 + Vector3.UP * 1.8) * grown
+	camera.to_view(xform, marker.fov, time)
 
 
 func _on_context() -> void:
@@ -358,7 +367,7 @@ func _on_back() -> void:
 	result.close()
 	flight.unload()
 	fan.calm()
-	biscuit.teleport(cradle.global_position + Vector3(-2.6, -cradle.global_position.y, 2.4), -0.6)
+	biscuit.teleport(cradle.global_position + Vector3(-2.6, -cradle.global_position.y, 2.4), 2.3)
 	_enter_island(0.0)
 	_busy = false
 	fader.reveal(0.4)
@@ -381,12 +390,20 @@ func _on_landed() -> void:
 	end_card.show_stats()
 
 
+## Only the pads: coins and confetti are spawned beside them under the same node.
+func _pads() -> Array[Node]:
+	return pads.get_children().filter(func(n: Node) -> bool: return n is ShopPad)
+
+
 func _on_bought(pad: ShopPad) -> void:
 	camera.shake(0.35)
-	for node in pads.get_children():
+	for node in _pads():
 		var other := node as ShopPad
 		if other.get_node_or_null(other.requires) == pad:
 			get_tree().create_timer(0.45).timeout.connect(other.rise)
+	if state == State.LOADED:
+		flight.load_plane()
+		_aim_launch_cam(0.9)
 	match pad.kind:
 		"fan":
 			fan.set_level(pad.level)
@@ -462,7 +479,7 @@ func _on_menu(action: String) -> void:
 			flight.unload()
 			fan.calm()
 			mochi.global_position = mochi_home
-			biscuit.teleport(spawn_point, PI - 0.5)
+			biscuit.teleport(spawn_point, 0.5)
 			_enter_island(0.0)
 			fader.reveal(0.5)
 
@@ -513,12 +530,12 @@ func _on_debug(action: String) -> void:
 			var level := int(action.right(1))
 			Game.fan_level = level
 			fan.set_level(level)
-			for p in pads.get_children():
+			for p in _pads():
 				(p as ShopPad).reset()
 		"Blueprints":
 			for i in 3:
 				Game.blueprints_owned[i] = true
-			for p in pads.get_children():
+			for p in _pads():
 				(p as ShopPad).reset()
 		"AutoFold":
 			var i := 2
@@ -567,7 +584,7 @@ func _on_debug(action: String) -> void:
 
 
 func _buy_next(kinds: Array) -> void:
-	for node in pads.get_children():
+	for node in _pads():
 		var p := node as ShopPad
 		if kinds.has(p.kind) and p.available and not p.done:
 			p.force_buy()

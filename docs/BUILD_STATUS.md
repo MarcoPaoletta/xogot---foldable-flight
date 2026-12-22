@@ -29,6 +29,18 @@ Done:
 * Route test passing: 27 flights, 16.5 minutes, first purchase at 2:01 (`tests/sim_route.tscn`).
 * Purchase contact sheet: `evidence/purchase-contact-sheet.png`.
 
+## Step 4: progression and story (tag `step-4`)
+
+Done:
+* Fan levels grow on the island (extra ring at L2, gold rim and sparkles at L3), and the launch view steps back with them.
+* Paper size and hardness change the plane on the cradle and in flight.
+* Specialists, blueprint drawer, ghost, match percentage and 100% stamp with the specialist's face. By touch, all three plans reach 100%: `evidence/blueprints-contact-sheet.png`.
+* Opening cinematic and ending, filmed at 2532x1170: `evidence/cinematic-contact-sheet.png`, `evidence/ending-contact-sheet.png`, `evidence/fan-and-paper-levels.png`.
+
+Bugs found and fixed while filming:
+* Biscuit walked backwards (a rotated node in the scene offset every facing).
+* Every purchase raised a script error after spawning its confetti, so the fan never grew.
+
 ## Could not complete
 
 Nothing so far. Open items carried forward:

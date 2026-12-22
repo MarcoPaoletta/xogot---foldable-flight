@@ -7,7 +7,7 @@ enum Mode { FIXED, FOLLOW, FLIGHT, FOLD }
 @export var follow_offset: Vector3 = Vector3(0, 8.2, 10.5)
 @export var follow_yaw_deg: float = 27.0
 @export var follow_fov: float = 44.0
-@export var chase_offset: Vector3 = Vector3(0, 2.6, 6.6)
+@export var chase_offset: Vector3 = Vector3(0, 2.0, 4.7)
 
 var mode: int = Mode.FIXED
 var target: Node3D
@@ -89,9 +89,9 @@ func _process(delta: float) -> void:
 			var pos := target.global_position
 			var lane: float = pos.x * 0.82 + target.get_parent().global_position.x * 0.18
 			var eye := Vector3(lane, pos.y + chase_offset.y, pos.z + chase_offset.z)
-			goal = Transform3D(Basis.IDENTITY, eye).looking_at(pos + Vector3(0, 0.2, -5.0), Vector3.UP)
+			goal = Transform3D(Basis.IDENTITY, eye).looking_at(pos + Vector3(0, 0.35, -4.2), Vector3.UP)
 			var director := target.get_parent() as FlightDirector
-			goal_fov = 60.0 + clampf((director.speed_now() - 8.0) / 10.0, 0.0, 1.0) * 12.0 if director.flying else 60.0
+			goal_fov = 56.0 + clampf((director.speed_now() - 8.0) / 10.0, 0.0, 1.0) * 12.0 if director.flying else 56.0
 	if _blend < 1.0:
 		global_transform = _from.interpolate_with(goal, _blend)
 		fov = lerpf(_from_fov, goal_fov, _blend)

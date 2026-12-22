@@ -200,7 +200,8 @@ func on_coin(value: int, at: Vector3) -> void:
 	FxOnce.spawn(sparkle_scene, self, at)
 	var pop := pop_scene.instantiate() as PopNumber
 	add_child(pop)
-	pop.global_position = at + Vector3(randf_range(-0.7, 0.7), 0.7, -1.5)
+	# off to one side, so the number never covers the rider
+	pop.global_position = at + Vector3((1.0 if _chain % 2 == 0 else -1.0) * randf_range(1.0, 1.6), 1.0, -2.4)
 	pop.show_value("+%d" % value, Color("#ffd23f") if value == 5 else (Color("#e6eeff") if value == 3 else Color("#ffb27a")))
 	coin_picked.emit(value, at)
 

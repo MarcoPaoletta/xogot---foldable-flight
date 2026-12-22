@@ -209,7 +209,7 @@ def island(folder, name, outline, depth, seed, paths=(), step=1.6):
     def grass(px, pz):
         n = noise.noise(Vector((px * 0.16, pz * 0.16, seed)))
         n2 = noise.noise(Vector((px * 0.55, pz * 0.55, seed + 3)))
-        c = lerp_hex("#8fc24a", "#c3dc5c", max(0, min(1, 0.5 + n * 1.1 + n2 * 0.35)))
+        c = lerp_hex("#77994a", "#b3b84e", max(0, min(1, 0.5 + n * 1.1 + n2 * 0.35)))
         pd = 99
         for path in paths:
             for i in range(len(path) - 1):
@@ -232,7 +232,7 @@ def island(folder, name, outline, depth, seed, paths=(), step=1.6):
 
     # skirt: grass lip then faceted rock rings shrinking to a tip
     n = len(rim)
-    levels = [(0.0, 1.0, "#9fce4c"), (-0.35, 1.025, "#7fae3c"), (-0.9, 0.99, "#c3a1a8"), (-depth * 0.28, 0.90, "#ad94a4"),
+    levels = [(0.0, 1.0, "#83a84a"), (-0.35, 1.025, "#67883c"), (-0.9, 0.99, "#c3a1a8"), (-depth * 0.28, 0.90, "#ad94a4"),
               (-depth * 0.55, 0.70, "#958299"), (-depth * 0.8, 0.45, "#83748f"), (-depth, 0.16, "#776a88")]
     sv = []
     for li, (y, s, _) in enumerate(levels):
@@ -250,7 +250,7 @@ def island(folder, name, outline, depth, seed, paths=(), step=1.6):
             for tri in ((a, b, c), (a, c, d)):
                 sf.append(tri)
                 base = levels[li + 1][2]
-                sc.append(lerp_hex(base, "#e2c6c4" if li > 0 else "#b7d957", rnd.uniform(0, .28)))
+                sc.append(lerp_hex(base, "#e2c6c4" if li > 0 else "#a2b24e", rnd.uniform(0, .28)))
     tip = len(sv)
     sv.append((cx, -depth * 1.12, cz))
     for i in range(n):
@@ -402,7 +402,7 @@ export("props", "launch_cradle")
 
 # ------------------------------------------------------------------ fan mound
 reset()
-m = mat("Mound", "#8fc24a", rough=0.95)
+m = mat("Mound", "#83a84a", rough=0.95)
 m2 = mat("MoundRock", "#b7a0ad", rough=0.95)
 ellipsoid("Hill", (0, -0.05, 0), (2.1, 0.75, 1.5), m, 20, 6, y_from=0.0, smooth=True)
 rnd = random.Random(4)
@@ -438,7 +438,7 @@ for ci, seed in enumerate((3, 9)):
             col = []
             for i in idx:
                 t = max(0, min(1, (vs[i][1] + 1.2) / 3.2))
-                col.append(lerp_hex("#c9b6ee", lerp_hex("#ffd9e0", "#fff6ef", max(0, t - .5) * 2), min(1, t * 1.6)))
+                col.append(lerp_hex("#bba2e0", lerp_hex("#fac3c0", "#ffe0cc", max(0, t - .5) * 2), min(1, t * 1.6)))
             cols.append(col)
         tmp.free()
     bm.free()

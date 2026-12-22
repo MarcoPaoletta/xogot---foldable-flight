@@ -3,13 +3,13 @@ extends RefCounted
 ## Turns sheet facets into meshes. Behaviour over data: the planes are shapes the player invented.
 
 const EDGE := Color(0.62, 0.60, 0.72, 1.0)
-const FRONT := Color(1.0, 0.99, 0.965)
-const BACK := Color(0.93, 0.915, 0.945)
+const FRONT := Color(0.99, 0.975, 0.95)
+const BACK := Color(0.84, 0.82, 0.90)
 
 
 static func _tone(xf: Transform2D, layer: int) -> Color:
 	var c := FRONT if xf.determinant() > 0.0 else BACK
-	return c.darkened(0.012 * (layer % 3))
+	return c.darkened(0.045 * (layer % 3))
 
 
 static func _poly(st: SurfaceTool, pts: PackedVector3Array, uvs: PackedVector2Array, color: Color, normal: Vector3) -> void:

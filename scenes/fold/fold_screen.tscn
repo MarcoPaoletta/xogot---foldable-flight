@@ -24,6 +24,8 @@
 [ext_resource type="PackedScene" uid="uid://db5n2ufxeqgj7" path="res://scenes/ui/stat_bar.tscn" id="23_lvh1w"]
 [ext_resource type="Script" uid="uid://dxjmysjf6sr7t" path="res://scripts/ui/portrait_view.gd" id="24_awu21"]
 [ext_resource type="Material" uid="uid://byydgm5vgvqhl" path="res://assets/own/materials/portrait_mask.tres" id="24_l0f3a"]
+[ext_resource type="Shader" uid="uid://df5tyi2dtxfo8" path="res://shaders/circle_mask.gdshader" id="25_q5cac"]
+[ext_resource type="Texture2D" uid="uid://bwx0ulr4cwoio" path="res://assets/own/ui/face_rivet.png" id="26_1r2ja"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_2l8pr"]
 size = Vector2(2.5, 2.3)
@@ -34,6 +36,11 @@ roughness = 0.9
 
 [sub_resource type="BoxMesh" id="BoxMesh_l0f3a"]
 size = Vector3(2.56, 2.36, 0.08)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_86oeu"]
+shader = ExtResource("25_q5cac")
+shader_parameter/back_color = Color(0.55, 0.9, 0.72, 1)
+shader_parameter/rim_color = Color(1, 0.98, 0.94, 1)
 
 [node name="FoldScreen" type="Node3D" unique_id=914364609]
 script = ExtResource("1_kcwne")
@@ -127,6 +134,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 offset_right = 40.0
 offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
 theme = ExtResource("19_xa5hc")
 script = ExtResource("20_cchj6")
@@ -772,9 +781,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -380.0
-offset_top = -110.0
+offset_top = -240.0
 offset_right = 380.0
-offset_bottom = 110.0
+offset_bottom = 240.0
 grow_horizontal = 2
 grow_vertical = 2
 rotation = -0.12
@@ -786,6 +795,16 @@ layout_mode = 2
 mouse_filter = 2
 theme_override_constants/separation = 0
 alignment = 1
+
+[node name="Face" type="TextureRect" parent="UI/Root/Stamp/Body" unique_id=17652521]
+material = SubResource("ShaderMaterial_86oeu")
+custom_minimum_size = Vector2(220, 220)
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+texture = ExtResource("26_1r2ja")
+expand_mode = 1
+stretch_mode = 6
 
 [node name="Pct" type="Label" parent="UI/Root/Stamp/Body" unique_id=425219668]
 layout_mode = 2

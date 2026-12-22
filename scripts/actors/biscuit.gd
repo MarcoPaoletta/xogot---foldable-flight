@@ -16,6 +16,12 @@ var _step_time := 0.0
 @onready var rabbit: Rabbit = $Rabbit
 
 
+func _ready() -> void:
+	# the scene may turn this node to pose Biscuit; facing lives on the rabbit, so yaw means world yaw
+	rabbit.rotation.y += rotation.y
+	rotation.y = 0.0
+
+
 func _physics_process(delta: float) -> void:
 	var input := Vector2.ZERO
 	if control_enabled:

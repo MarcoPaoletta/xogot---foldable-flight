@@ -68,7 +68,7 @@ The GDD price proposals gave 42 flights in the scripted route (first purchase at
 `tests/sim_route.tscn` (first time player, freestyle efficiency 0.55 until it owns a blueprint, 60% of trail coins):
 
 ```text
-"flight  1:  49.5 m, + 10 coins, wallet  10, 1:34
+flight  1:  49.5 m, + 10 coins, wallet  10, 1:34
 flight  2:  49.5 m, + 10 coins, wallet  20, 1:48
 flight  3:  49.5 m, + 10 coins, wallet   0, 2:51, bought bp0 1 (30)
 flight  4:  66.3 m, + 14 coins, wallet  14, 3:08
@@ -99,11 +99,12 @@ PASS flights to cross: 27 (22 to 30)
 PASS play time: 16.5 minutes (15 to 25)
 PASS first purchase at 2:01 (about 2 minutes or sooner)
 earned 1362, spent 1165 of 1165
-RESULT: ALL PASS"
+RESULT: ALL PASS
 ```
 
 ## Other decisions
 
+* **Lighting was retuned toward the concepts** in `scenes/environment.tres`, the sun, the fill and the materials. Measured luminance of the five capture views against their concepts: 174/182, 165/171, 178/181, 176/177, 185/176.
 * **An unaffordable pad never takes coins.** Its border previews how far the wallet would reach, then shakes red.
 * **Sound starts muted in the editor and debug builds** (the skill asks for it, with `M` and the speaker button to toggle). The release Web export starts with sound on, as the GDD says.
 * **The portrait on the fold screen** uses frames baked from the game's own render of Biscuit, not a live second viewport. It is cheaper on a phone.

@@ -2,6 +2,12 @@ class_name FoldScreen
 extends Node3D
 ## The signature screen: drag to fold, watch the bars, tap the plane.
 
+const FACES: Array[Texture2D] = [
+	preload("res://assets/own/ui/face_rivet.png"),
+	preload("res://assets/own/ui/face_ruler.png"),
+	preload("res://assets/own/ui/face_skye.png"),
+]
+
 signal done
 signal closed
 
@@ -259,6 +265,7 @@ func _refresh_ghost() -> void:
 
 func _show_stamp() -> void:
 	(stamp.get_node("Body/Name") as Label).text = Game.blueprints[blueprint].specialist + " approves!"
+	(stamp.get_node("Body/Face") as TextureRect).texture = FACES[blueprint]
 	stamp.visible = true
 	stamp.pivot_offset = stamp.size * 0.5
 	stamp.scale = Vector2.ONE * 2.4

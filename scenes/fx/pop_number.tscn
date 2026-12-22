@@ -7,7 +7,7 @@
 script = ExtResource("1_d4e8u")
 
 [node name="Label" type="Label3D" parent="." unique_id=1816532960]
-pixel_size = 0.008
+pixel_size = 0.0055
 billboard = 1
 no_depth_test = true
 render_priority = 3

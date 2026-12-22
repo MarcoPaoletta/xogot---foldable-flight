@@ -106,7 +106,7 @@ func _fly(from: Camera3D, to: Camera3D, lift: float, time: float) -> void:
 		var u := clampf(t / time, 0.0, 1.0)
 		var k := u * u * (3.0 - 2.0 * u)
 		var pos := p0.lerp(p1, k).lerp(p1.lerp(p2, k), k)
-		var pitch := deg_to_rad(-6.0) - deg_to_rad(24.0) * sin(k * PI)
+		var pitch := deg_to_rad(-6.0) - deg_to_rad(9.0) * sin(k * PI)
 		var basis := Basis.from_euler(Vector3(pitch, lerp_angle(from.global_rotation.y, to.global_rotation.y, k), 0))
 		camera.to_view(Transform3D(basis, pos), lerpf(from.fov, to.fov, k) + sin(k * PI) * 8.0, 0.0)
 
@@ -117,7 +117,7 @@ func play() -> void:
 	biscuit.control_enabled = false
 	biscuit.teleport(biscuit_spot, PI)
 	mochi.global_position = mochi_spot
-	mochi.rotation.y = -1.3
+	mochi.rotation.y = -1.75
 	mochi.play("Idle", 0.0)
 	for n in hide_in_close_up:
 		n.visible = false
@@ -153,7 +153,7 @@ func play() -> void:
 	var shot4 := _view("CineShot_4")
 	if not skipped:
 		Audio.wind(0.5)
-	await _fly(shot2, shot4, 25.0, 5.0)
+	await _fly(shot2, shot4, 14.0, 5.0)
 	Audio.wind(0.0)
 
 	# shot 4: Mochi
@@ -175,6 +175,7 @@ func play() -> void:
 	await _orbit(shot4, shot5, (biscuit_spot + mochi_spot) * 0.5 + Vector3(-16, 1, 0), 1.2, true)
 	if not skipped:
 		camera.to_marker(shot5, 0.0)
+		biscuit.teleport(biscuit_spot, 0.77)
 		biscuit.rabbit.play("Yes", 0.4)
 		biscuit.rabbit.hop(0.5)
 		await _say("intro_4")
@@ -183,9 +184,11 @@ func play() -> void:
 	var shot6 := _view("CineShot_6")
 	if not skipped:
 		camera.to_marker(shot6, 1.8)
-		biscuit.teleport(Vector3(1.0, 0, 5.8), 2.6)
+		# move him once the camera has left, never in front of it
+		await _wait(1.2)
+		biscuit.teleport(Vector3(1.0, 0, 5.8), 0.6)
 		biscuit.rabbit.play("Idle", 0.3)
-		await _wait(1.6)
+		await _wait(0.4)
 	if not skipped:
 		_pop_rings()
 		var turned := _orbited(shot6, Vector3(-1.0, 0.0, 2.0), deg_to_rad(12.0))
@@ -229,7 +232,7 @@ func _end() -> void:
 	Audio.wind(0.0)
 	mochi_hearts.emitting = false
 	mochi.play("Idle", 0.3)
-	biscuit.teleport(Vector3(1.0, 0, 5.8), PI - 0.5)
+	biscuit.teleport(Vector3(1.0, 0, 5.8), 0.5)
 	biscuit.rabbit.play("Idle", 0.2)
 	skip_button.visible = false
 	letterbox.call("show_bars", false)
