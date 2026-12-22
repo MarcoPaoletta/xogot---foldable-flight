@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://cvwicqha7v4sj"]
+
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="1_pqmjv"]
+[ext_resource type="Script" uid="uid://dgepw4cridyac" path="res://scripts/ui/options_panel.gd" id="2_e5ls7"]
+[ext_resource type="Script" uid="uid://c4r6uhhstex0a" path="res://scripts/ui/juice_button.gd" id="3_y0bee"]
+
+[node name="Credits" type="Control" unique_id=549330986]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_pqmjv")
+script = ExtResource("2_e5ls7")
+slide = Vector2(0, 90)
+
+[node name="Dim" type="ColorRect" parent="." unique_id=352186173]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.1647, 0.1216, 0.2902, 0.45)
+
+[node name="Card" type="PanelContainer" parent="." unique_id=417240475]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -750.0
+offset_top = -490.0
+offset_right = 750.0
+offset_bottom = 490.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Body" type="VBoxContainer" parent="Card" unique_id=1973818538]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="Heading" type="Label" parent="Card/Body" unique_id=1400428883]
+layout_mode = 2
+theme_type_variation = &"Heading"
+theme_override_font_sizes/font_size = 70
+text = "Credits"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Text" type="Label" parent="Card/Body" unique_id=554064989]
+custom_minimum_size = Vector2(1380, 560)
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "A Letta Corporation game for Xogot Jam 5, outside the competition.
+Built in Xogot for Mac by Claude Sonnet 5.6. Design written with Claude.
+
+Rabbits: Quaternius Plush Rabbits (CC0)
+Workers: Gobkit Character Pack Vol.20 (CC0)
+Nature: Quaternius Ultimate Stylized Nature (CC0)
+Pads: KayKit Platformer Pack (CC0)
+Fan, coins, islands, clouds, birds, props: our own models
+Font: Fredoka (SIL OFL)
+Music and sound effects: generated for this game"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Close" type="Button" parent="Card/Body" unique_id=1558536726]
+custom_minimum_size = Vector2(620, 130)
+layout_mode = 2
+theme_type_variation = &"Button"
+theme_override_font_sizes/font_size = 50
+text = "Close"
+script = ExtResource("3_y0bee")

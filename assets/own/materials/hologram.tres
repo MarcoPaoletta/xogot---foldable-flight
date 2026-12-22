@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bf2g42bls634t"]
+
+[ext_resource type="Shader" uid="uid://gjj71eh5yxga" path="res://shaders/hologram.gdshader" id="1_f8scq"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_f8scq")
+shader_parameter/tint = Color(0.35, 0.75, 1, 1)
+shader_parameter/strength = 0.55

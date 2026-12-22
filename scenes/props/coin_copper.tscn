@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://daji24pu0hmhg"]
+
+[ext_resource type="PackedScene" uid="uid://k0m10jublhwe" path="res://assets/own/coin/coin_copper.glb" id="1_bwwwg"]
+
+[node name="CoinCopper" type="Node3D" unique_id=55844319]
+
+[node name="Model" parent="." unique_id=1327161997 instance=ExtResource("1_bwwwg")]

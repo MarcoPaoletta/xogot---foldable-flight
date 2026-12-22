@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bmdw2ggjxue0f"]
+
+[ext_resource type="Script" uid="uid://cpovsvefefgoe" path="res://scripts/world/obstacle.gd" id="1_ar6ih"]
+[ext_resource type="PackedScene" uid="uid://dg6oa7ok1g7cc" path="res://scenes/fx/petals_burst.tscn" id="2_1o0dt"]
+[ext_resource type="PackedScene" uid="uid://48hjr5ewjymm" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Rock_5.fbx" id="3_n8ngj"]
+[ext_resource type="PackedScene" uid="uid://bjukt86aybpye" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Flower_1_Clump.fbx" id="4_x8bvj"]
+[ext_resource type="PackedScene" uid="uid://blfjqecox7rhg" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Bush_Small_Flowers.fbx" id="5_3f5q1"]
+
+[node name="Rock" type="Node3D" unique_id=2049858890]
+script = ExtResource("1_ar6ih")
+radius = 1.4
+bob = 0.45
+burst = ExtResource("2_1o0dt")
+
+[node name="Stone" parent="." unique_id=181240420 instance=ExtResource("3_n8ngj")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 0, -1, 0)
+
+[node name="Flowers" parent="." unique_id=1570333059 instance=ExtResource("4_x8bvj")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0.1, 0.95, 0)
+
+[node name="Bush" parent="." unique_id=1969407380 instance=ExtResource("5_3f5q1")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.3, 0.85, 0.2)

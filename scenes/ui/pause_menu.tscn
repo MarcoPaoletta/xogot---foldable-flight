@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://ds1fxqqnom7aj"]
+
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="1_f6eus"]
+[ext_resource type="Script" uid="uid://dgepw4cridyac" path="res://scripts/ui/options_panel.gd" id="2_8uki6"]
+[ext_resource type="Script" uid="uid://c4r6uhhstex0a" path="res://scripts/ui/juice_button.gd" id="3_0bnpd"]
+
+[node name="Pause" type="Control" unique_id=602834481]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_f6eus")
+script = ExtResource("2_8uki6")
+slide = Vector2(0, 90)
+
+[node name="Dim" type="ColorRect" parent="." unique_id=2092558967]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.1647, 0.1216, 0.2902, 0.45)
+
+[node name="Card" type="PanelContainer" parent="." unique_id=695360867]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -450.0
+offset_right = 400.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Body" type="VBoxContainer" parent="Card" unique_id=807225245]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="Heading" type="Label" parent="Card/Body" unique_id=354155561]
+layout_mode = 2
+theme_type_variation = &"Heading"
+theme_override_font_sizes/font_size = 70
+text = "Paused"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Resume" type="Button" parent="Card/Body" unique_id=335093748]
+custom_minimum_size = Vector2(620, 130)
+layout_mode = 2
+theme_type_variation = &"Button"
+theme_override_font_sizes/font_size = 50
+text = "Resume"
+script = ExtResource("3_0bnpd")
+
+[node name="sound_on" type="Button" parent="Card/Body" unique_id=2087927092]
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 50
+toggle_mode = true
+text = "Sound: On"
+script = ExtResource("3_0bnpd")
+
+[node name="music_on" type="Button" parent="Card/Body" unique_id=1475216868]
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 50
+toggle_mode = true
+text = "Music: On"
+script = ExtResource("3_0bnpd")
+
+[node name="Restart" type="Button" parent="Card/Body" unique_id=237293890]
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 50
+text = "Restart run"
+script = ExtResource("3_0bnpd")
+
+[node name="Title" type="Button" parent="Card/Body" unique_id=255307773]
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 50
+text = "Title screen"
+script = ExtResource("3_0bnpd")

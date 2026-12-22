@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://chcwasc84x2f1"]
+
+[ext_resource type="Texture2D" uid="uid://cxtjw0yap0cwl" path="res://assets/packs/quaternius-ultimate-stylized-nature/Textures/BirchTree_Bark.jpg" id="1_tmmth"]
+
+[resource]
+resource_name = "BirchTree_Bark"
+albedo_texture = ExtResource("1_tmmth")
+metallic_specular = 0.15

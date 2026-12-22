@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://dyatayaywqmde"]
+
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="1_6vm6e"]
+[ext_resource type="Script" uid="uid://dyi38235tpiso" path="res://scripts/ui/bubble.gd" id="2_bn3r8"]
+[ext_resource type="Script" uid="uid://bhnpym4fi1a6a" path="res://scripts/ui/icon.gd" id="3_h7sru"]
+
+[node name="Bubble" type="Control" unique_id=77586755]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_6vm6e")
+script = ExtResource("2_bn3r8")
+slide = Vector2(0, 60)
+
+[node name="Card" type="PanelContainer" parent="." unique_id=1317186747]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -760.0
+offset_top = -320.0
+offset_right = 760.0
+offset_bottom = -90.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="Text" type="Label" parent="Card" unique_id=375791399]
+layout_mode = 2
+theme_override_font_sizes/font_size = 56
+text = "Hello!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Tab" type="PanelContainer" parent="." unique_id=1840157459]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -700.0
+offset_top = -360.0
+offset_right = -440.0
+offset_bottom = -280.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_type_variation = &"Tab"
+
+[node name="Who" type="Label" parent="Tab" unique_id=1238455279]
+layout_mode = 2
+theme_type_variation = &"OnButton"
+theme_override_font_sizes/font_size = 48
+text = "Biscuit"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Hint" type="Control" parent="." unique_id=786901968]
+anchors_preset = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 680.0
+offset_top = -165.0
+offset_right = 734.0
+offset_bottom = -111.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+script = ExtResource("3_h7sru")
+kind = "play"
+color = Color(0.6627, 0.5647, 0.9098, 1)
+accent = Color(0.2627, 0.2196, 0.4196, 1)

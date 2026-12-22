@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cdsb0yrvbgl23"]
+
+[ext_resource type="Texture2D" uid="uid://nq4la8hx0k1e" path="res://assets/packs/quaternius-ultimate-stylized-nature/Textures/PineTree_Bark.jpg" id="1_838ea"]
+
+[resource]
+resource_name = "PineTree_Bark"
+albedo_texture = ExtResource("1_838ea")
+metallic_specular = 0.15

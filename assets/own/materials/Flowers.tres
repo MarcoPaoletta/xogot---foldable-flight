@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dr6ml40nisuk"]
+
+[ext_resource type="Shader" path="res://shaders/foliage.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" uid="uid://buhcohd4p7s3x" path="res://assets/packs/quaternius-ultimate-stylized-nature/Textures/Flowers.png" id="2_tex"]
+
+[resource]
+resource_name = "Flowers"
+shader = ExtResource("1_shader")
+shader_parameter/albedo_texture = ExtResource("2_tex")
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/sway = 0.05

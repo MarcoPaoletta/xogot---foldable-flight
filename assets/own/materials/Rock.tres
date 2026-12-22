@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cq0yn06nokli5"]
+
+[ext_resource type="Texture2D" uid="uid://cetoq8h76ovj3" path="res://assets/packs/quaternius-ultimate-stylized-nature/Textures/Rocks.png" id="1_ld67x"]
+
+[resource]
+resource_name = "Rock"
+albedo_color = Color(1.12, 1.06, 1.14, 1)
+albedo_texture = ExtResource("1_ld67x")
+metallic_specular = 0.15

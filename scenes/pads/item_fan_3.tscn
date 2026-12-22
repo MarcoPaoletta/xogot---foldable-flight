@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cbfudhhp7qvw6"]
+
+[ext_resource type="PackedScene" uid="uid://dvctpbpjtbpmt" path="res://assets/own/fan/fan.glb" id="1_ytpek"]
+[ext_resource type="TorusMesh" uid="uid://d4hob27y37j7e" path="res://assets/own/fx/meshes/fan_ring.res" id="2_mrk1n"]
+[ext_resource type="TorusMesh" uid="uid://bpj5f6sj5juwf" path="res://assets/own/fx/meshes/fan_gold.res" id="3_bj6gt"]
+[ext_resource type="ArrayMesh" uid="uid://dru2a3243u6ea" path="res://assets/own/fx/meshes/streak.res" id="4_8ygl8"]
+
+[node name="Item" type="Node3D" unique_id=1011900473]
+
+[node name="Fan" parent="." unique_id=1309291504 instance=ExtResource("1_ytpek")]
+transform = Transform3D(0.88, 0, 0, 0, 0.88, 0, 0, 0, 0.88, 0, 0, 0)
+
+[node name="Ring" type="MeshInstance3D" parent="Fan" unique_id=753120805]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+mesh = ExtResource("2_mrk1n")
+
+[node name="Gold" type="MeshInstance3D" parent="Fan" unique_id=1213040615]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0.09)
+mesh = ExtResource("3_bj6gt")
+
+[node name="Lines" type="CPUParticles3D" parent="." unique_id=1567109402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.2)
+amount = 16
+lifetime = 0.6
+mesh = ExtResource("4_8ygl8")
+emission_shape = 1
+emission_sphere_radius = 0.25
+particle_flag_align_y = true
+direction = Vector3(0, 0, 1)
+spread = 6.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 1.2
+initial_velocity_max = 2.2
+scale_amount_min = 0.3
+scale_amount_max = 0.6
+color = Color(1, 1, 1, 0.8)

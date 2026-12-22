@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dmjbkf0tv3rht"]
+
+[ext_resource type="ArrayMesh" uid="uid://car3h7emhb60p" path="res://assets/own/fx/meshes/sheet_preview.res" id="1_gw4mr"]
+
+[node name="Item" type="Node3D" unique_id=448430209]
+
+[node name="Sheet" type="MeshInstance3D" parent="." unique_id=74711218]
+transform = Transform3D(0.7032364, -0.07391312, 0, 0.0731938, 0.6963925, 0.098410696, -0.010286719, -0.09787159, 0.70022845, 0, 0, 0)
+mesh = ExtResource("1_gw4mr")

@@ -1,0 +1,803 @@
+[gd_scene format=3 uid="uid://bkk5y803s3usb"]
+
+[ext_resource type="Script" uid="uid://b6ten5sghfx27" path="res://scripts/fold/fold_screen.gd" id="1_kcwne"]
+[ext_resource type="PackedScene" uid="uid://dnprrtltvfj50" path="res://scenes/fold/paper_sheet.tscn" id="2_l0f3a"]
+[ext_resource type="Material" uid="uid://xysm8t3hlfi7" path="res://assets/own/materials/cutting_mat.tres" id="3_q5cac"]
+[ext_resource type="PackedScene" uid="uid://bformic78hek4" path="res://scenes/flight/paper_plane.tscn" id="4_1r2ja"]
+[ext_resource type="PackedScene" uid="uid://c2a18nkqa6imb" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/MapleTree_1.fbx" id="5_86oeu"]
+[ext_resource type="PackedScene" uid="uid://c34xg8blmm5bo" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Rock_2.fbx" id="6_gfocp"]
+[ext_resource type="PackedScene" uid="uid://ignsa2j1sflf" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Rock_3.fbx" id="7_du2l6"]
+[ext_resource type="PackedScene" uid="uid://bjukt86aybpye" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Flower_1_Clump.fbx" id="8_sh2xl"]
+[ext_resource type="PackedScene" uid="uid://bxtmyfrgatplf" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Flower_3_Clump.fbx" id="9_hhoto"]
+[ext_resource type="PackedScene" uid="uid://ut63fdykv25q" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Flower_2_Clump.fbx" id="10_vmkfo"]
+[ext_resource type="PackedScene" uid="uid://d3so0vt0dhtgb" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Flower_4_Clump.fbx" id="11_1u7pj"]
+[ext_resource type="PackedScene" uid="uid://ld164hnhyekp" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Grass_Large.fbx" id="12_r0vx5"]
+[ext_resource type="PackedScene" uid="uid://p5om8e45lne1" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Bush_Flowers.fbx" id="13_okvk2"]
+[ext_resource type="PackedScene" uid="uid://bim8vp4ot4tmx" path="res://assets/own/island/islet.glb" id="14_sknpm"]
+[ext_resource type="PackedScene" uid="uid://q5fqme0bid40" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/BirchTree_2.fbx" id="15_pp6w8"]
+[ext_resource type="PackedScene" uid="uid://quc7c5xouoy4" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/NormalTree_3.fbx" id="16_7gj0p"]
+[ext_resource type="PackedScene" uid="uid://duriq6bjfq4up" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/MapleTree_3.fbx" id="17_hhr88"]
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="19_xa5hc"]
+[ext_resource type="Script" uid="uid://bvdhnu2em30bl" path="res://scripts/ui/screen.gd" id="20_cchj6"]
+[ext_resource type="Script" uid="uid://c4r6uhhstex0a" path="res://scripts/ui/juice_button.gd" id="21_w3lrt"]
+[ext_resource type="Script" uid="uid://bhnpym4fi1a6a" path="res://scripts/ui/icon.gd" id="22_dlr1i"]
+[ext_resource type="PackedScene" uid="uid://db5n2ufxeqgj7" path="res://scenes/ui/stat_bar.tscn" id="23_lvh1w"]
+[ext_resource type="Script" uid="uid://dxjmysjf6sr7t" path="res://scripts/ui/portrait_view.gd" id="24_awu21"]
+[ext_resource type="Material" uid="uid://byydgm5vgvqhl" path="res://assets/own/materials/portrait_mask.tres" id="24_l0f3a"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_2l8pr"]
+size = Vector2(2.5, 2.3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kcwne"]
+albedo_color = Color(0.6078, 0.5255, 0.8118, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_l0f3a"]
+size = Vector3(2.56, 2.36, 0.08)
+
+[node name="FoldScreen" type="Node3D" unique_id=914364609]
+script = ExtResource("1_kcwne")
+
+[node name="Stage" type="Node3D" parent="." unique_id=1149016320]
+
+[node name="Sheet" parent="Stage" unique_id=704567377 instance=ExtResource("2_l0f3a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.02)
+
+[node name="Mat" type="MeshInstance3D" parent="Stage" unique_id=287566528]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, -0.06)
+material_override = ExtResource("3_q5cac")
+mesh = SubResource("PlaneMesh_2l8pr")
+
+[node name="MatBack" type="MeshInstance3D" parent="Stage" unique_id=127082303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.12)
+material_override = SubResource("StandardMaterial3D_kcwne")
+mesh = SubResource("BoxMesh_l0f3a")
+
+[node name="FoldCam" type="Camera3D" parent="Stage" unique_id=1496578990]
+transform = Transform3D(1, 0, 0, 0, 0.9952274, 0.0975829, 0, -0.0975829, 0.9952274, 0, 0.42, 4.15)
+fov = 40.0
+
+[node name="ShowPlane" parent="Stage" unique_id=284679209 instance=ExtResource("4_1r2ja")]
+transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, 0, 0.1, 0.7)
+visible = false
+
+[node name="Decor" type="Node3D" parent="." unique_id=10594896]
+
+[node name="Maple" parent="Decor" unique_id=1813687371 instance=ExtResource("5_86oeu")]
+transform = Transform3D(0.7329602, 0, 0.2667757, 0, 0.78, 0, -0.2667757, 0, 0.7329602, -4.6, -2.6, -2.6)
+
+[node name="RockA" parent="Decor" unique_id=2029713191 instance=ExtResource("6_gfocp")]
+transform = Transform3D(0.57453334, 0, 0.48209068, 0, 0.75, 0, -0.48209068, 0, 0.57453334, -2.55, -1.95, -0.6)
+
+[node name="RockB" parent="Decor" unique_id=1059526646 instance=ExtResource("7_du2l6")]
+transform = Transform3D(-0.22231308, 0, 0.6108002, 0, 0.65, 0, -0.6108002, 0, -0.22231308, 2.75, -2, -0.9)
+
+[node name="Flower1" parent="Decor" unique_id=1570333059 instance=ExtResource("8_sh2xl")]
+transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, -1.95, -1.72, 0.3)
+
+[node name="Flower2" parent="Decor" unique_id=2004368532 instance=ExtResource("9_hhoto")]
+transform = Transform3D(0.37622216, 0, 1.0336618, 0, 1.1, 0, -1.0336618, 0, 0.37622216, -1.35, -1.82, 0.55)
+
+[node name="Flower3" parent="Decor" unique_id=2067264324 instance=ExtResource("10_vmkfo")]
+transform = Transform3D(1.2310097, 0, 0.21706022, 0, 1.25, 0, -0.21706022, 0, 1.2310097, 1.75, -1.74, 0.35)
+
+[node name="Flower4" parent="Decor" unique_id=1782629164 instance=ExtResource("11_1u7pj")]
+transform = Transform3D(-1.1276312, 0, 0.41042426, 0, 1.2, 0, -0.41042426, 0, -1.1276312, 2.35, -1.7, -0.1)
+
+[node name="Grass1" parent="Decor" unique_id=728634126 instance=ExtResource("12_r0vx5")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, -2.25, -1.75, 0.2)
+
+[node name="Grass2" parent="Decor" unique_id=1620226355 instance=ExtResource("12_r0vx5")]
+transform = Transform3D(0.22574268, 0, 1.28025, 0, 1.3, 0, -1.28025, 0, 0.22574268, 2.05, -1.8, 0.5)
+
+[node name="Bush" parent="Decor" unique_id=576671926 instance=ExtResource("13_okvk2")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 3.3, -1.9, -1.3)
+
+[node name="IsletA" parent="Decor" unique_id=1947057593 instance=ExtResource("14_sknpm")]
+transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, -5.6, 0.4, -16)
+
+[node name="IsletB" parent="Decor" unique_id=142992625 instance=ExtResource("14_sknpm")]
+transform = Transform3D(-3.4969112e-08, 0, 0.8, 0, 0.8, 0, -0.8, 0, -3.4969112e-08, 6.8, 1.5, -20)
+
+[node name="Birch" parent="Decor" unique_id=1228828551 instance=ExtResource("15_pp6w8")]
+transform = Transform3D(0.45, 0, 0, 0, 0.45, 0, 0, 0, 0.45, -5.9, 0.4, -16)
+
+[node name="Normal" parent="Decor" unique_id=1562628137 instance=ExtResource("16_7gj0p")]
+transform = Transform3D(0.55, 0, 0, 0, 0.55, 0, 0, 0, 0.55, 6.2, 1.5, -20)
+
+[node name="Maple2" parent="Decor" unique_id=2049593374 instance=ExtResource("17_hhr88")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 7.6, 1.5, -19.5)
+
+[node name="Ground" parent="Decor" unique_id=1007552001 instance=ExtResource("14_sknpm")]
+transform = Transform3D(0.8227241, 0, 0.475, 0, 0.95, 0, -0.475, 0, 0.8227241, 0, -2.05, -0.4)
+
+[node name="Key" type="OmniLight3D" parent="." unique_id=1077809986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 1.4, 2.4)
+light_color = Color(1, 0.9412, 0.8784, 1)
+light_energy = 0.35
+omni_range = 7.0
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=189992094]
+layer = 2
+
+[node name="Root" type="Control" parent="UI" unique_id=695030452]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+theme = ExtResource("19_xa5hc")
+script = ExtResource("20_cchj6")
+
+[node name="Rail" type="PanelContainer" parent="UI/Root" unique_id=1177699121]
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_top = -866.0
+offset_right = 252.0
+offset_bottom = -28.0
+grow_vertical = 0
+mouse_filter = 2
+theme_type_variation = &"Rail"
+
+[node name="Shapes" type="VBoxContainer" parent="UI/Root" unique_id=358613939]
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 78.0
+offset_top = -850.0
+offset_right = 230.0
+offset_bottom = -44.0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="Square" type="Button" parent="UI/Root/Shapes" unique_id=572319605]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+toggle_mode = true
+script = ExtResource("21_w3lrt")
+press_sound = "paper"
+
+[node name="Icon" type="Control" parent="UI/Root/Shapes/Square" unique_id=2067773546]
+anchors_preset = 0
+offset_left = 29.0
+offset_top = 29.0
+offset_right = 121.0
+offset_bottom = 121.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "square"
+color = Color(0.6078, 0.5255, 0.8314, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Rect" type="Button" parent="UI/Root/Shapes" unique_id=1700619676]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+toggle_mode = true
+script = ExtResource("21_w3lrt")
+press_sound = "paper"
+
+[node name="Icon" type="Control" parent="UI/Root/Shapes/Rect" unique_id=116051821]
+anchors_preset = 0
+offset_left = 29.0
+offset_top = 29.0
+offset_right = 121.0
+offset_bottom = 121.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "rect"
+color = Color(0.6078, 0.5255, 0.8314, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Circle" type="Button" parent="UI/Root/Shapes" unique_id=1074090692]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+toggle_mode = true
+script = ExtResource("21_w3lrt")
+press_sound = "paper"
+
+[node name="Icon" type="Control" parent="UI/Root/Shapes/Circle" unique_id=1163271317]
+anchors_preset = 0
+offset_left = 29.0
+offset_top = 29.0
+offset_right = 121.0
+offset_bottom = 121.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "circle"
+color = Color(0.6078, 0.5255, 0.8314, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Hexagon" type="Button" parent="UI/Root/Shapes" unique_id=281658717]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+toggle_mode = true
+script = ExtResource("21_w3lrt")
+press_sound = "paper"
+
+[node name="Icon" type="Control" parent="UI/Root/Shapes/Hexagon" unique_id=978203716]
+anchors_preset = 0
+offset_left = 29.0
+offset_top = 29.0
+offset_right = 121.0
+offset_bottom = 121.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "hexagon"
+color = Color(0.6078, 0.5255, 0.8314, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Polygon" type="Button" parent="UI/Root/Shapes" unique_id=1569830085]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+toggle_mode = true
+script = ExtResource("21_w3lrt")
+press_sound = "paper"
+
+[node name="Icon" type="Control" parent="UI/Root/Shapes/Polygon" unique_id=375960996]
+anchors_preset = 0
+offset_left = 29.0
+offset_top = 29.0
+offset_right = 121.0
+offset_bottom = 121.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "polygon"
+color = Color(0.6078, 0.5255, 0.8314, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Stepper" type="PanelContainer" parent="UI/Root" unique_id=632602289]
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 266.0
+offset_top = -196.0
+offset_right = 666.0
+offset_bottom = -46.0
+grow_vertical = 0
+mouse_filter = 2
+theme_type_variation = &"Rail"
+
+[node name="Row" type="HBoxContainer" parent="UI/Root/Stepper" unique_id=405057431]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="Minus" type="Button" parent="UI/Root/Stepper/Row" unique_id=1645745197]
+custom_minimum_size = Vector2(122, 122)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 72
+text = "-"
+script = ExtResource("21_w3lrt")
+
+[node name="Sides" type="Label" parent="UI/Root/Stepper/Row" unique_id=324162686]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+theme_type_variation = &"Big"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 76
+text = "7"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Plus" type="Button" parent="UI/Root/Stepper/Row" unique_id=1494569347]
+custom_minimum_size = Vector2(122, 122)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 72
+text = "+"
+script = ExtResource("21_w3lrt")
+
+[node name="Drawer" type="HBoxContainer" parent="UI/Root" unique_id=1409502021]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 28.0
+offset_right = 576.0
+offset_bottom = 204.0
+mouse_filter = 2
+theme_override_constants/separation = 12
+
+[node name="B0" type="Button" parent="UI/Root/Drawer" unique_id=714164000]
+custom_minimum_size = Vector2(164, 172)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+toggle_mode = true
+script = ExtResource("21_w3lrt")
+press_sound = "paper"
+
+[node name="Star0" type="Control" parent="UI/Root/Drawer/B0" unique_id=27390807]
+anchors_preset = 0
+offset_left = 62.0
+offset_top = 10.0
+offset_right = 102.0
+offset_bottom = 50.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "star"
+color = Color(1, 0.7725, 0.2392, 1)
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Icon" type="Control" parent="UI/Root/Drawer/B0" unique_id=1013719659]
+anchors_preset = 0
+offset_left = 52.0
+offset_top = 48.0
+offset_right = 112.0
+offset_bottom = 108.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+color = Color(0.5608, 0.4784, 0.7843, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Title" type="Label" parent="UI/Root/Drawer/B0" unique_id=1623189823]
+layout_mode = 0
+offset_top = 106.0
+offset_right = 164.0
+offset_bottom = 140.0
+theme_override_font_sizes/font_size = 30
+text = "Dart"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Match" type="Label" parent="UI/Root/Drawer/B0" unique_id=564668825]
+layout_mode = 0
+offset_top = 136.0
+offset_right = 164.0
+offset_bottom = 170.0
+theme_override_colors/font_color = Color(0.1843, 0.6196, 0.4314, 1)
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="B1" type="Button" parent="UI/Root/Drawer" unique_id=292085307]
+custom_minimum_size = Vector2(164, 172)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+toggle_mode = true
+script = ExtResource("21_w3lrt")
+press_sound = "paper"
+
+[node name="Star0" type="Control" parent="UI/Root/Drawer/B1" unique_id=1071116740]
+anchors_preset = 0
+offset_left = 42.0
+offset_top = 10.0
+offset_right = 82.0
+offset_bottom = 50.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "star"
+color = Color(1, 0.7725, 0.2392, 1)
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Star1" type="Control" parent="UI/Root/Drawer/B1" unique_id=778989090]
+anchors_preset = 0
+offset_left = 82.0
+offset_top = 10.0
+offset_right = 122.0
+offset_bottom = 50.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "star"
+color = Color(1, 0.7725, 0.2392, 1)
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Icon" type="Control" parent="UI/Root/Drawer/B1" unique_id=181777207]
+anchors_preset = 0
+offset_left = 52.0
+offset_top = 48.0
+offset_right = 112.0
+offset_bottom = 108.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+color = Color(0.5608, 0.4784, 0.7843, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Title" type="Label" parent="UI/Root/Drawer/B1" unique_id=733327397]
+layout_mode = 0
+offset_top = 106.0
+offset_right = 164.0
+offset_bottom = 140.0
+theme_override_font_sizes/font_size = 30
+text = "Glider"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Match" type="Label" parent="UI/Root/Drawer/B1" unique_id=2047090798]
+layout_mode = 0
+offset_top = 136.0
+offset_right = 164.0
+offset_bottom = 170.0
+theme_override_colors/font_color = Color(0.1843, 0.6196, 0.4314, 1)
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="B2" type="Button" parent="UI/Root/Drawer" unique_id=1670668914]
+custom_minimum_size = Vector2(164, 172)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+toggle_mode = true
+script = ExtResource("21_w3lrt")
+press_sound = "paper"
+
+[node name="Star0" type="Control" parent="UI/Root/Drawer/B2" unique_id=1729912587]
+anchors_preset = 0
+offset_left = 22.0
+offset_top = 10.0
+offset_right = 62.0
+offset_bottom = 50.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "star"
+color = Color(1, 0.7725, 0.2392, 1)
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Star1" type="Control" parent="UI/Root/Drawer/B2" unique_id=1458283510]
+anchors_preset = 0
+offset_left = 62.0
+offset_top = 10.0
+offset_right = 102.0
+offset_bottom = 50.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "star"
+color = Color(1, 0.7725, 0.2392, 1)
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Star2" type="Control" parent="UI/Root/Drawer/B2" unique_id=728519199]
+anchors_preset = 0
+offset_left = 102.0
+offset_top = 10.0
+offset_right = 142.0
+offset_bottom = 50.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "star"
+color = Color(1, 0.7725, 0.2392, 1)
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Icon" type="Control" parent="UI/Root/Drawer/B2" unique_id=2127643956]
+anchors_preset = 0
+offset_left = 52.0
+offset_top = 48.0
+offset_right = 112.0
+offset_bottom = 108.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+color = Color(0.5608, 0.4784, 0.7843, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Title" type="Label" parent="UI/Root/Drawer/B2" unique_id=1380889988]
+layout_mode = 0
+offset_top = 106.0
+offset_right = 164.0
+offset_bottom = 140.0
+theme_override_font_sizes/font_size = 30
+text = "Long Wing"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Match" type="Label" parent="UI/Root/Drawer/B2" unique_id=19730974]
+layout_mode = 0
+offset_top = 136.0
+offset_right = 164.0
+offset_bottom = 170.0
+theme_override_colors/font_color = Color(0.1843, 0.6196, 0.4314, 1)
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Bars" type="VBoxContainer" parent="UI/Root" unique_id=1733484956]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -546.0
+offset_top = 370.0
+offset_right = -56.0
+offset_bottom = 710.0
+grow_horizontal = 0
+mouse_filter = 2
+theme_override_constants/separation = 20
+
+[node name="Glide" parent="UI/Root/Bars" unique_id=1990955949 instance=ExtResource("23_lvh1w")]
+layout_mode = 2
+fill_color = Color(0.3725, 0.851, 0.6353, 1)
+
+[node name="Stability" parent="UI/Root/Bars" unique_id=841840547 instance=ExtResource("23_lvh1w")]
+layout_mode = 2
+fill_color = Color(1, 0.7961, 0.2784, 1)
+icon_kind = "balance"
+
+[node name="Speed" parent="UI/Root/Bars" unique_id=756530011 instance=ExtResource("23_lvh1w")]
+layout_mode = 2
+fill_color = Color(1, 0.5412, 0.4588, 1)
+icon_kind = "gauge"
+
+[node name="PortraitFrame" type="TextureRect" parent="UI/Root" unique_id=1227789300]
+material = ExtResource("24_l0f3a")
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -396.0
+offset_top = 36.0
+offset_right = -86.0
+offset_bottom = 346.0
+grow_horizontal = 0
+mouse_filter = 2
+expand_mode = 1
+script = ExtResource("24_awu21")
+
+[node name="Tools" type="HBoxContainer" parent="UI/Root" unique_id=463552382]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -290.0
+offset_top = -166.0
+offset_right = 470.0
+offset_bottom = -36.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Undo" type="Button" parent="UI/Root/Tools" unique_id=193174776]
+custom_minimum_size = Vector2(200, 126)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+script = ExtResource("21_w3lrt")
+
+[node name="Icon" type="Control" parent="UI/Root/Tools/Undo" unique_id=1074338164]
+anchors_preset = 0
+offset_left = 22.0
+offset_top = 30.0
+offset_right = 88.0
+offset_bottom = 96.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "undo"
+color = Color(0.5608, 0.4784, 0.7843, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Label" type="Label" parent="UI/Root/Tools/Undo" unique_id=148209603]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 26.0
+offset_right = 188.0
+offset_bottom = 100.0
+theme_override_font_sizes/font_size = 40
+text = "Undo"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Reset" type="Button" parent="UI/Root/Tools" unique_id=853667430]
+custom_minimum_size = Vector2(200, 126)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+script = ExtResource("21_w3lrt")
+
+[node name="Icon" type="Control" parent="UI/Root/Tools/Reset" unique_id=701246979]
+anchors_preset = 0
+offset_left = 22.0
+offset_top = 30.0
+offset_right = 88.0
+offset_bottom = 96.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "reset"
+color = Color(0.5608, 0.4784, 0.7843, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Label" type="Label" parent="UI/Root/Tools/Reset" unique_id=623339735]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 26.0
+offset_right = 188.0
+offset_bottom = 100.0
+theme_override_font_sizes/font_size = 40
+text = "New"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Mirror" type="Button" parent="UI/Root/Tools" unique_id=1239107326]
+custom_minimum_size = Vector2(320, 126)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+toggle_mode = true
+script = ExtResource("21_w3lrt")
+
+[node name="Icon" type="Control" parent="UI/Root/Tools/Mirror" unique_id=1649747676]
+anchors_preset = 0
+offset_left = 22.0
+offset_top = 30.0
+offset_right = 88.0
+offset_bottom = 96.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "mirror"
+color = Color(0.5608, 0.4784, 0.7843, 1)
+accent = Color(1, 0.9647, 0.9176, 1)
+
+[node name="Label" type="Label" parent="UI/Root/Tools/Mirror" unique_id=1421392681]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 26.0
+offset_right = 308.0
+offset_bottom = 100.0
+theme_override_font_sizes/font_size = 40
+text = "Mirror on"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Folds" type="PanelContainer" parent="UI/Root" unique_id=1775964227]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -170.0
+offset_top = 32.0
+offset_right = 170.0
+offset_bottom = 116.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_type_variation = &"Chip"
+
+[node name="Count" type="Label" parent="UI/Root/Folds" unique_id=728171345]
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = "0 / 10 folds"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Close" type="Button" parent="UI/Root" unique_id=162234004]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 260.0
+offset_top = 26.0
+offset_right = 384.0
+offset_bottom = 150.0
+grow_horizontal = 2
+theme_type_variation = &"CreamButton"
+script = ExtResource("21_w3lrt")
+
+[node name="Icon" type="Control" parent="UI/Root/Close" unique_id=1758653799]
+anchors_preset = 0
+offset_left = 30.0
+offset_top = 30.0
+offset_right = 94.0
+offset_bottom = 94.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+kind = "close"
+color = Color(0.5608, 0.4784, 0.7843, 1)
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Done" type="Button" parent="UI/Root" unique_id=1622382852]
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -396.0
+offset_top = -366.0
+offset_right = -86.0
+offset_bottom = -56.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_type_variation = &"RoundButton"
+script = ExtResource("21_w3lrt")
+press_sound = "pop"
+
+[node name="Icon" type="Control" parent="UI/Root/Done" unique_id=1620755456]
+anchors_preset = 0
+offset_left = 55.0
+offset_top = 55.0
+offset_right = 255.0
+offset_bottom = 255.0
+mouse_filter = 2
+script = ExtResource("22_dlr1i")
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Toast" type="Label" parent="UI/Root" unique_id=522122706]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -600.0
+offset_top = 128.0
+offset_right = 600.0
+offset_bottom = 218.0
+grow_horizontal = 2
+theme_type_variation = &"Float"
+theme_override_font_sizes/font_size = 56
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Hint" type="Label" parent="UI/Root" unique_id=817191132]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -600.0
+offset_top = -252.0
+offset_right = 600.0
+offset_bottom = -182.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_type_variation = &"Float"
+theme_override_font_sizes/font_size = 48
+text = "Drag a corner or an edge inward"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sticker" type="PanelContainer" parent="UI/Root" unique_id=354638127]
+visible = false
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -340.0
+offset_top = 120.0
+offset_right = 340.0
+offset_bottom = 270.0
+grow_horizontal = 2
+rotation = -0.07
+mouse_filter = 2
+theme_type_variation = &"Sticker"
+
+[node name="Text" type="Label" parent="UI/Root/Sticker" unique_id=97982184]
+layout_mode = 2
+theme_type_variation = &"Heading"
+theme_override_font_sizes/font_size = 80
+text = "New best plane!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Stamp" type="PanelContainer" parent="UI/Root" unique_id=1402741869]
+visible = false
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -380.0
+offset_top = -110.0
+offset_right = 380.0
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.12
+mouse_filter = 2
+theme_type_variation = &"Sticker"
+
+[node name="Body" type="VBoxContainer" parent="UI/Root/Stamp" unique_id=31244823]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Pct" type="Label" parent="UI/Root/Stamp/Body" unique_id=425219668]
+layout_mode = 2
+theme_type_variation = &"Heading"
+theme_override_font_sizes/font_size = 84
+text = "100% match!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Name" type="Label" parent="UI/Root/Stamp/Body" unique_id=2087993079]
+layout_mode = 2
+theme_override_font_sizes/font_size = 52
+text = "Rivet approves!"
+horizontal_alignment = 1
+vertical_alignment = 1

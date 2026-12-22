@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cw1qn740o8axk"]
+
+[ext_resource type="Script" uid="uid://b526yyfpf161" path="res://scripts/actors/rabbit.gd" id="1_f02sw"]
+[ext_resource type="PackedScene" uid="uid://dbar85w1rv64h" path="res://assets/packs/quaternius-plush-rabbits/Rabbit_Pigtails.glb" id="2_414s1"]
+[ext_resource type="Material" uid="uid://i5v4gr7r6c5c" path="res://assets/own/materials/mochi_body.tres" id="2_c3k8p"]
+[ext_resource type="PackedScene" uid="uid://cyb4klshb3kpc" path="res://assets/own/wardrobe/bow.glb" id="3_c3k8p"]
+[ext_resource type="PackedScene" uid="uid://bw8yrxpmd184b" path="res://assets/own/wardrobe/skirt.glb" id="4_x1hne"]
+
+[node name="Rabbit" type="Node3D" unique_id=1804315290]
+script = ExtResource("1_f02sw")
+body_material = ExtResource("2_c3k8p")
+
+[node name="Model" parent="." unique_id=278852320 instance=ExtResource("2_414s1")]
+transform = Transform3D(0.407, 0, 0, 0, 0.407, 0, 0, 0, 0.407, 0, 0, 0)
+
+[node name="HeadAnchor" type="BoneAttachment3D" parent="." unique_id=980744840]
+bone_name = "Head"
+bone_idx = 8
+use_external_skeleton = true
+external_skeleton = NodePath("../Model/RootNode/CharacterArmature/Skeleton3D")
+
+[node name="Bow" parent="HeadAnchor" unique_id=1989884972 instance=ExtResource("3_c3k8p")]
+transform = Transform3D(0.014, -2.8e-06, 7e-06, 0, 0.013187, 0.004703, -8.4e-06, -0.004703, 0.013187, 0.0060065, 0.011082, -0.000637)
+
+[node name="HipAnchor" type="BoneAttachment3D" parent="." unique_id=1314533938]
+bone_name = "Hips"
+bone_idx = 4
+use_external_skeleton = true
+external_skeleton = NodePath("../Model/RootNode/CharacterArmature/Skeleton3D")
+
+[node name="Skirt" parent="HipAnchor" unique_id=299031584 instance=ExtResource("4_x1hne")]
+transform = Transform3D(0.013, 0, 0, 0, 0.012932, -0.001318, 0, 0.001318, 0.012932, 7e-06, 0.005616, 0.003047)

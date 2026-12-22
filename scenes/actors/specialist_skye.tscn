@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dkb7kmi02txcm"]
+
+[ext_resource type="Script" uid="uid://dxww6xe8c15u2" path="res://scripts/actors/specialist.gd" id="1_2i8en"]
+[ext_resource type="PackedScene" uid="uid://dfb7ddxj175p0" path="res://assets/packs/gobkit-character-pack-vol20/SiteCarpenter.glb" id="2_5euv3"]
+[ext_resource type="PackedScene" uid="uid://bformic78hek4" path="res://scenes/flight/paper_plane.tscn" id="3_7iavy"]
+
+[node name="Skye" type="Node3D" unique_id=38558115]
+script = ExtResource("1_2i8en")
+index = 2
+
+[node name="Model" parent="." unique_id=1808919276 instance=ExtResource("2_5euv3")]
+transform = Transform3D(13.4, 0, 0, 0, 13.4, 0, 0, 0, 13.4, 0, 0, 0)
+
+[node name="Hologram" parent="." unique_id=284679209 instance=ExtResource("3_7iavy")]
+transform = Transform3D(0.55, 0, 0, 0, 0.55, 0, 0, 0, 0.55, 0, 2.9, 0)
+hologram = true

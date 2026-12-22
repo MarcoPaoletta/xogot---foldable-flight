@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://b4j5ndvqhikin"]
+
+[ext_resource type="Script" uid="uid://c28o3dm1qshf8" path="res://scripts/world/coin_trail.gd" id="1_qv2pi"]
+[ext_resource type="Curve3D" uid="uid://ddadaducdhe0e" path="res://scenes/world/coin_curve.tres" id="2_hexbi"]
+[ext_resource type="PackedScene" uid="uid://daji24pu0hmhg" path="res://scenes/props/coin_copper.tscn" id="3_x0eml"]
+[ext_resource type="PackedScene" uid="uid://dhd211vksg43q" path="res://scenes/props/coin_silver.tscn" id="4_gfqxr"]
+[ext_resource type="PackedScene" uid="uid://36m8s4tnhm8w" path="res://scenes/props/coin_gold.tscn" id="5_qi8jj"]
+
+[node name="CoinTrail" type="Node3D" unique_id=1990319401]
+script = ExtResource("1_qv2pi")
+
+[node name="Path" type="Path3D" parent="." unique_id=1142070012]
+curve = ExtResource("2_hexbi")
+
+[node name="Coins" type="Node3D" parent="." unique_id=1035335951]
+
+[node name="C00" parent="Coins" unique_id=55844319 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7, 9.11332, -13.2)
+
+[node name="C01" parent="Coins" unique_id=205604221 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.23287, 10.76788, -17.2)
+
+[node name="C02" parent="Coins" unique_id=153448821 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.77273, 11.92742, -21.2)
+
+[node name="C03" parent="Coins" unique_id=1769758843 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.14827, 12.52454, -25.2)
+
+[node name="C04" parent="Coins" unique_id=682002157 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.16601, 12.59695, -29.2)
+
+[node name="C05" parent="Coins" unique_id=1955565008 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.08605, 12.57292, -33.2)
+
+[node name="C06" parent="Coins" unique_id=867353850 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.59905, 12.52574, -37.2)
+
+[node name="C07" parent="Coins" unique_id=1312854651 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.67675, 12.45633, -41.2)
+
+[node name="C08" parent="Coins" unique_id=2010963647 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.31486, 12.3656, -45.2)
+
+[node name="C09" parent="Coins" unique_id=1210978653 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.53333, 12.25447, -49.2)
+
+[node name="C10" parent="Coins" unique_id=650217206 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.37523, 12.12385, -53.2)
+
+[node name="C11" parent="Coins" unique_id=352059490 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.90437, 11.97467, -57.2)
+
+[node name="C12" parent="Coins" unique_id=1471781587 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.20182, 11.80784, -61.2)
+
+[node name="C13" parent="Coins" unique_id=735804929 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3614, 11.62427, -65.2)
+
+[node name="C14" parent="Coins" unique_id=1783861051 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.48453, 11.42489, -69.2)
+
+[node name="C15" parent="Coins" unique_id=400305457 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.67464, 11.21061, -73.2)
+
+[node name="C16" parent="Coins" unique_id=1492337268 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.03147, 10.98235, -77.2)
+
+[node name="C17" parent="Coins" unique_id=216132459 instance=ExtResource("3_x0eml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35442, 10.74103, -81.2)
+
+[node name="C18" parent="Coins" unique_id=258101057 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.40666, 10.48755, -85.2)
+
+[node name="C19" parent="Coins" unique_id=21346345 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.06727, 10.22284, -89.2)
+
+[node name="C20" parent="Coins" unique_id=2005247479 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.29983, 9.94782, -93.2)
+
+[node name="C21" parent="Coins" unique_id=553174192 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.09154, 9.6634, -97.2)
+
+[node name="C22" parent="Coins" unique_id=390031001 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.45386, 9.3705, -101.2)
+
+[node name="C23" parent="Coins" unique_id=2136621201 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42195, 9.07004, -105.2)
+
+[node name="C24" parent="Coins" unique_id=1651840745 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.94733, 8.76293, -109.2)
+
+[node name="C25" parent="Coins" unique_id=1566063842 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.57852, 8.45008, -113.2)
+
+[node name="C26" parent="Coins" unique_id=1202791247 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.38173, 8.13243, -117.2)
+
+[node name="C27" parent="Coins" unique_id=1707835956 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25759, 7.81088, -121.2)
+
+[node name="C28" parent="Coins" unique_id=1762402063 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.10273, 7.48634, -125.2)
+
+[node name="C29" parent="Coins" unique_id=1149495521 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.81545, 7.15975, -129.2)
+
+[node name="C30" parent="Coins" unique_id=44045202 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.30138, 6.83201, -133.2)
+
+[node name="C31" parent="Coins" unique_id=766760852 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.47862, 6.50404, -137.2)
+
+[node name="C32" parent="Coins" unique_id=1066390129 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.2823, 6.17675, -141.2)
+
+[node name="C33" parent="Coins" unique_id=1232407012 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.66814, 5.85108, -145.2)
+
+[node name="C34" parent="Coins" unique_id=1769252304 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.61487, 5.52792, -149.2)
+
+[node name="C35" parent="Coins" unique_id=787056463 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.12542, 5.2082, -153.2)
+
+[node name="C36" parent="Coins" unique_id=1810325462 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.22676, 4.89284, -157.2)
+
+[node name="C37" parent="Coins" unique_id=1331727237 instance=ExtResource("4_gfqxr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.96843, 4.58274, -161.2)
+
+[node name="C38" parent="Coins" unique_id=1469306391 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.41977, 4.27884, -165.2)
+
+[node name="C39" parent="Coins" unique_id=810125612 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.66611, 3.98204, -169.2)
+
+[node name="C40" parent="Coins" unique_id=1376193183 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8041, 3.69327, -173.2)
+
+[node name="C41" parent="Coins" unique_id=1043098942 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.93636, 3.41343, -177.2)
+
+[node name="C42" parent="Coins" unique_id=705919622 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.16581, 3.14346, -181.2)
+
+[node name="C43" parent="Coins" unique_id=1104158712 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.59002, 2.88425, -185.2)
+
+[node name="C44" parent="Coins" unique_id=938514699 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.70416, 2.63673, -189.2)
+
+[node name="C45" parent="Coins" unique_id=265933604 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.64543, 2.40183, -193.2)
+
+[node name="C46" parent="Coins" unique_id=589956894 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.18189, 2.18044, -197.2)
+
+[node name="C47" parent="Coins" unique_id=1954021796 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.284, 1.9735, -201.2)
+
+[node name="C48" parent="Coins" unique_id=1055895316 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.94613, 1.78191, -205.2)
+
+[node name="C49" parent="Coins" unique_id=1803173505 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.18689, 1.6066, -209.2)
+
+[node name="C50" parent="Coins" unique_id=81399369 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04812, 1.44848, -213.2)
+
+[node name="C51" parent="Coins" unique_id=880546703 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.40742, 1.30846, -217.2)
+
+[node name="C52" parent="Coins" unique_id=1031373108 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.09951, 1.18748, -221.2)
+
+[node name="C53" parent="Coins" unique_id=1007216102 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.93491, 1.08643, -225.2)
+
+[node name="C54" parent="Coins" unique_id=1337078789 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.81248, 1.00624, -229.2)
+
+[node name="C55" parent="Coins" unique_id=769194328 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.62873, 0.94783, -233.2)
+
+[node name="C56" parent="Coins" unique_id=1879731828 instance=ExtResource("5_qi8jj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.2836, 0.91211, -237.2)

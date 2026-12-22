@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://1bs2kc0rl178"]
+
+[ext_resource type="Texture2D" uid="uid://bnoji7yh1kb34" path="res://assets/packs/quaternius-ultimate-stylized-nature/Textures/PalmTree_Trunk.jpg" id="1_jjsfy"]
+
+[resource]
+resource_name = "PalmTree_Trunk"
+albedo_texture = ExtResource("1_jjsfy")
+metallic_specular = 0.15

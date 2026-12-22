@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://3djog81dvg8v"]
+
+[ext_resource type="PackedScene" uid="uid://duw4gyo8ciyvv" path="res://scenes/ui/letterbox.tscn" id="1_x4d6b"]
+[ext_resource type="PackedScene" uid="uid://bh0qbxyr0nyaq" path="res://scenes/ui/flight_hud.tscn" id="2_quvn2"]
+[ext_resource type="PackedScene" uid="uid://ci4v4jow4lk36" path="res://scenes/ui/hud.tscn" id="3_e4jv6"]
+[ext_resource type="PackedScene" uid="uid://nn3vittte6x8" path="res://scenes/ui/coin_counter.tscn" id="4_3ixit"]
+[ext_resource type="PackedScene" uid="uid://bl8xaeps1imu3" path="res://scenes/ui/title_screen.tscn" id="5_wm03i"]
+[ext_resource type="PackedScene" uid="uid://feqfrnoxwthc" path="res://scenes/ui/result_card.tscn" id="6_e631g"]
+[ext_resource type="PackedScene" uid="uid://dyatayaywqmde" path="res://scenes/ui/bubble.tscn" id="7_a287e"]
+[ext_resource type="PackedScene" uid="uid://bart5j3bjuywd" path="res://scenes/ui/end_card.tscn" id="8_pbd51"]
+[ext_resource type="PackedScene" uid="uid://ds1fxqqnom7aj" path="res://scenes/ui/pause_menu.tscn" id="9_cejf1"]
+[ext_resource type="PackedScene" uid="uid://bgsd7flbm7l8p" path="res://scenes/ui/settings_panel.tscn" id="10_w87gp"]
+[ext_resource type="PackedScene" uid="uid://cvwicqha7v4sj" path="res://scenes/ui/credits.tscn" id="11_76vtf"]
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="12_5u1qb"]
+[ext_resource type="Script" uid="uid://c4r6uhhstex0a" path="res://scripts/ui/juice_button.gd" id="13_efc54"]
+[ext_resource type="Script" uid="uid://b5pgs30kbmgw4" path="res://scripts/ui/speaker_badge.gd" id="14_86fq2"]
+[ext_resource type="Script" uid="uid://bhnpym4fi1a6a" path="res://scripts/ui/icon.gd" id="15_nr3rk"]
+[ext_resource type="PackedScene" uid="uid://doyy4ghi5p884" path="res://scenes/ui/debug_panel.tscn" id="16_rtcky"]
+[ext_resource type="Script" uid="uid://dnhenmrq31x43" path="res://scripts/ui/fader.gd" id="17_4c8ln"]
+[ext_resource type="PackedScene" uid="uid://drx0po1h66cid" path="res://scenes/ui/rotate_card.tscn" id="18_gvjvd"]
+
+[node name="UI" type="CanvasLayer" unique_id=1916209973]
+process_mode = 3
+layer = 5
+
+[node name="Letterbox" parent="." unique_id=1394630709 instance=ExtResource("1_x4d6b")]
+
+[node name="FlightHUD" parent="." unique_id=27799590 instance=ExtResource("2_quvn2")]
+
+[node name="HUD" parent="." unique_id=1310473350 instance=ExtResource("3_e4jv6")]
+
+[node name="Coins" parent="." unique_id=1635150034 instance=ExtResource("4_3ixit")]
+visible = false
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 70.0
+offset_top = 36.0
+offset_right = 400.0
+offset_bottom = 152.0
+
+[node name="Title" parent="." unique_id=1878046212 instance=ExtResource("5_wm03i")]
+
+[node name="Result" parent="." unique_id=664171526 instance=ExtResource("6_e631g")]
+
+[node name="Bubble" parent="." unique_id=77586755 instance=ExtResource("7_a287e")]
+
+[node name="EndCard" parent="." unique_id=2096963598 instance=ExtResource("8_pbd51")]
+
+[node name="Pause" parent="." unique_id=602834481 instance=ExtResource("9_cejf1")]
+
+[node name="Settings" parent="." unique_id=2108220275 instance=ExtResource("10_w87gp")]
+
+[node name="Credits" parent="." unique_id=549330986 instance=ExtResource("11_76vtf")]
+
+[node name="Skip" type="Button" parent="." unique_id=567939885]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -340.0
+offset_top = 110.0
+offset_right = -70.0
+offset_bottom = 240.0
+grow_horizontal = 0
+theme = ExtResource("12_5u1qb")
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 56
+text = "Skip  »"
+script = ExtResource("13_efc54")
+
+[node name="Speaker" type="Button" parent="." unique_id=1145411102]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -340.0
+offset_top = 52.0
+offset_right = -250.0
+offset_bottom = 142.0
+grow_horizontal = 0
+theme = ExtResource("12_5u1qb")
+theme_type_variation = &"SmallButton"
+script = ExtResource("14_86fq2")
+
+[node name="Icon" type="Control" parent="Speaker" unique_id=1371566328]
+anchors_preset = 0
+offset_left = 15.0
+offset_top = 15.0
+offset_right = 75.0
+offset_bottom = 75.0
+mouse_filter = 2
+script = ExtResource("15_nr3rk")
+kind = "speaker_off"
+color = Color(0.5608, 0.4784, 0.7843, 1)
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Debug" parent="." unique_id=549225529 instance=ExtResource("16_rtcky")]
+
+[node name="Fader" type="ColorRect" parent="." unique_id=263506012]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+color = Color(0.9373, 0.8863, 0.9843, 1)
+script = ExtResource("17_4c8ln")
+
+[node name="Rotate" parent="." unique_id=197111576 instance=ExtResource("18_gvjvd")]

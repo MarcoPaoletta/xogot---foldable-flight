@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://bh0qbxyr0nyaq"]
+
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="1_g301s"]
+[ext_resource type="Script" uid="uid://b2gyv02nl7sf6" path="res://scripts/ui/flight_hud.gd" id="2_j5lm8"]
+[ext_resource type="Script" uid="uid://8w3sww75w8ro" path="res://scripts/ui/distance_bar.gd" id="3_f8pq1"]
+[ext_resource type="Script" uid="uid://bhnpym4fi1a6a" path="res://scripts/ui/icon.gd" id="4_psnmt"]
+
+[node name="FlightHUD" type="Control" unique_id=27799590]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_g301s")
+script = ExtResource("2_j5lm8")
+
+[node name="Distance" type="Control" parent="." unique_id=1710690512]
+anchors_preset = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -430.0
+offset_top = 30.0
+offset_right = 510.0
+offset_bottom = 220.0
+grow_horizontal = 2
+mouse_filter = 2
+script = ExtResource("3_f8pq1")
+
+[node name="Meters" type="Label" parent="Distance" unique_id=1230005136]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -250.0
+offset_top = 84.0
+offset_right = 250.0
+offset_bottom = 184.0
+grow_horizontal = 2
+theme_type_variation = &"FloatBig"
+theme_override_font_sizes/font_size = 84
+text = "0 m"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Rabbit" type="Control" parent="Distance" unique_id=1021499352]
+anchors_preset = 0
+offset_left = -52.0
+offset_top = -2.0
+offset_right = 52.0
+offset_bottom = 102.0
+mouse_filter = 2
+script = ExtResource("4_psnmt")
+kind = "rabbit"
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Heart" type="Control" parent="Distance" unique_id=1381716681]
+anchors_preset = 0
+offset_left = 888.0
+offset_top = 8.0
+offset_right = 976.0
+offset_bottom = 96.0
+mouse_filter = 2
+script = ExtResource("4_psnmt")
+kind = "heart"
+color = Color(1, 0.4353, 0.5686, 1)
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="SteerHint" type="Control" parent="." unique_id=1607455707]
+anchors_preset = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -460.0
+offset_top = -170.0
+offset_right = 460.0
+offset_bottom = -60.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="Text" type="Label" parent="SteerHint" unique_id=1768474623]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 40.0
+offset_bottom = 49.0
+theme_type_variation = &"Float"
+theme_override_font_sizes/font_size = 56
+text = "Drag left or right to steer"
+horizontal_alignment = 1
+vertical_alignment = 1

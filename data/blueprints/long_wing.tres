@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BlueprintData" format=4 uid="uid://b3t12bd3dvv7i"]
+
+[ext_resource type="Script" uid="uid://p4jdsu7y5436" path="res://scripts/data/blueprint_data.gd" id="1_2hsas"]
+
+[resource]
+script = ExtResource("1_2hsas")
+id = "long_wing"
+title = "Long Wing"
+specialist = "Skye"
+stars = 3
+folds = PackedVector4Array(0, 0.5946, 0, 0.12, 0, 0.357, 0, 0.05, 0, -0.5946, 0, -0.24, 0.4205, 0.2035, 0.3, 0.03)
+glide = 100.0
+stability = 96.0

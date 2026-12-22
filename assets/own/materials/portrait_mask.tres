@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://byydgm5vgvqhl"]
+
+[ext_resource type="Shader" uid="uid://df5tyi2dtxfo8" path="res://shaders/circle_mask.gdshader" id="1_085mr"]
+
+[resource]
+shader = ExtResource("1_085mr")
+shader_parameter/back_color = Color(0.55, 0.9, 0.72, 1)
+shader_parameter/rim_color = Color(1, 0.98, 0.94, 1)

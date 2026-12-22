@@ -1,0 +1,179 @@
+[gd_scene format=3 uid="uid://bart5j3bjuywd"]
+
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="1_g75bg"]
+[ext_resource type="Script" uid="uid://c0ykaj6tlggm0" path="res://scripts/ui/end_card.gd" id="2_xy2xx"]
+[ext_resource type="Script" uid="uid://djyox324ywq7s" path="res://scripts/ui/logo.gd" id="3_lcarg"]
+[ext_resource type="FontVariation" uid="uid://raqqbsaffoqq" path="res://assets/own/ui/font_heavy.tres" id="4_yhbsq"]
+[ext_resource type="Script" uid="uid://c4r6uhhstex0a" path="res://scripts/ui/juice_button.gd" id="5_b304g"]
+
+[node name="EndCard" type="Control" unique_id=2096963598]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_g75bg")
+script = ExtResource("2_xy2xx")
+slide = Vector2(0, 140)
+
+[node name="Dim" type="ColorRect" parent="." unique_id=1190256432]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.1647, 0.1216, 0.2902, 0.3)
+
+[node name="Card" type="PanelContainer" parent="." unique_id=2111752945]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -720.0
+offset_top = -500.0
+offset_right = 720.0
+offset_bottom = 500.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Body" type="VBoxContainer" parent="Card" unique_id=903394864]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 26
+alignment = 1
+
+[node name="Logo" type="Control" parent="Card/Body" unique_id=1344356142]
+custom_minimum_size = Vector2(920, 430)
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+script = ExtResource("3_lcarg")
+font = ExtResource("4_yhbsq")
+
+[node name="Stats" type="HBoxContainer" parent="Card/Body" unique_id=2079933291]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 56
+alignment = 1
+
+[node name="Flights" type="VBoxContainer" parent="Card/Body/Stats" unique_id=753758225]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Name" type="Label" parent="Card/Body/Stats/Flights" unique_id=150584976]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5412, 0.4824, 0.7216, 1)
+theme_override_font_sizes/font_size = 44
+text = "Flights"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Value" type="Label" parent="Card/Body/Stats/Flights" unique_id=1220852817]
+layout_mode = 2
+theme_type_variation = &"Big"
+theme_override_font_sizes/font_size = 72
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Coins" type="VBoxContainer" parent="Card/Body/Stats" unique_id=1817480639]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Name" type="Label" parent="Card/Body/Stats/Coins" unique_id=785327117]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5412, 0.4824, 0.7216, 1)
+theme_override_font_sizes/font_size = 44
+text = "Coins"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Value" type="Label" parent="Card/Body/Stats/Coins" unique_id=604336612]
+layout_mode = 2
+theme_type_variation = &"Big"
+theme_override_font_sizes/font_size = 72
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Plane" type="VBoxContainer" parent="Card/Body/Stats" unique_id=1799537978]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Name" type="Label" parent="Card/Body/Stats/Plane" unique_id=286133358]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5412, 0.4824, 0.7216, 1)
+theme_override_font_sizes/font_size = 44
+text = "Best plane"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Value" type="Label" parent="Card/Body/Stats/Plane" unique_id=1763447502]
+layout_mode = 2
+theme_type_variation = &"Big"
+theme_override_font_sizes/font_size = 72
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Time" type="VBoxContainer" parent="Card/Body/Stats" unique_id=592472459]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Name" type="Label" parent="Card/Body/Stats/Time" unique_id=404635373]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5412, 0.4824, 0.7216, 1)
+theme_override_font_sizes/font_size = 44
+text = "Time"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Value" type="Label" parent="Card/Body/Stats/Time" unique_id=520149945]
+layout_mode = 2
+theme_type_variation = &"Big"
+theme_override_font_sizes/font_size = 72
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Buttons" type="HBoxContainer" parent="Card/Body" unique_id=998840872]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 34
+alignment = 1
+
+[node name="Credits" type="Button" parent="Card/Body/Buttons" unique_id=1739863227]
+custom_minimum_size = Vector2(360, 140)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 54
+text = "Credits"
+script = ExtResource("5_b304g")
+
+[node name="Keep" type="Button" parent="Card/Body/Buttons" unique_id=521126972]
+custom_minimum_size = Vector2(360, 140)
+layout_mode = 2
+theme_type_variation = &"BigButton"
+theme_override_font_sizes/font_size = 54
+text = "Keep flying"
+script = ExtResource("5_b304g")
+
+[node name="Title" type="Button" parent="Card/Body/Buttons" unique_id=1806028300]
+custom_minimum_size = Vector2(360, 140)
+layout_mode = 2
+theme_type_variation = &"LilacButton"
+theme_override_font_sizes/font_size = 54
+text = "Title"
+script = ExtResource("5_b304g")

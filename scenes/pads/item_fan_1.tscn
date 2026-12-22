@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b2ebu14esvxna"]
+
+[ext_resource type="PackedScene" uid="uid://dvctpbpjtbpmt" path="res://assets/own/fan/fan.glb" id="1_n3vpd"]
+[ext_resource type="ArrayMesh" uid="uid://dru2a3243u6ea" path="res://assets/own/fx/meshes/streak.res" id="2_4efvq"]
+
+[node name="Item" type="Node3D" unique_id=986703728]
+
+[node name="Fan" parent="." unique_id=1309291504 instance=ExtResource("1_n3vpd")]
+transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, 0, 0, 0)
+
+[node name="Lines" type="CPUParticles3D" parent="." unique_id=1153095075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.2)
+lifetime = 0.6
+mesh = ExtResource("2_4efvq")
+emission_shape = 1
+emission_sphere_radius = 0.25
+particle_flag_align_y = true
+direction = Vector3(0, 0, 1)
+spread = 6.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 1.2
+initial_velocity_max = 2.2
+scale_amount_min = 0.3
+scale_amount_max = 0.6
+color = Color(1, 1, 1, 0.8)

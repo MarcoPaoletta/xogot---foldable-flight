@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://c7i4x4p18w7bq"]
+
+[ext_resource type="Script" uid="uid://biym1udwuy06s" path="res://scripts/props/fan.gd" id="1_ajlf0"]
+[ext_resource type="Material" uid="uid://dulm5s0tqa2y0" path="res://assets/own/materials/fan_cage_bright.tres" id="2_tlh03"]
+[ext_resource type="PackedScene" uid="uid://b33flrwr8xoyn" path="res://assets/own/props/fan_mound.glb" id="3_3of5t"]
+[ext_resource type="PackedScene" uid="uid://dvctpbpjtbpmt" path="res://assets/own/fan/fan.glb" id="4_m3mtt"]
+[ext_resource type="CylinderMesh" uid="uid://bhlvqb0njh8n0" path="res://assets/own/fx/meshes/fan_blur.res" id="5_t8l5i"]
+[ext_resource type="TorusMesh" uid="uid://d4hob27y37j7e" path="res://assets/own/fx/meshes/fan_ring.res" id="6_a3ub6"]
+[ext_resource type="TorusMesh" uid="uid://bpj5f6sj5juwf" path="res://assets/own/fx/meshes/fan_gold.res" id="7_xnugg"]
+[ext_resource type="ArrayMesh" uid="uid://dlxa1ppwmjp58" path="res://assets/own/fx/meshes/spark.res" id="8_ai6pk"]
+[ext_resource type="ArrayMesh" uid="uid://dru2a3243u6ea" path="res://assets/own/fx/meshes/streak.res" id="9_3umwc"]
+[ext_resource type="ArrayMesh" uid="uid://iynw1dvplnfo" path="res://assets/own/fx/meshes/petal.res" id="10_lptnn"]
+
+[sub_resource type="Gradient" id="Gradient_xpftv"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.25, 0.5, 0.75)
+colors = PackedColorArray(1, 0.62, 0.753, 1, 1, 0.831, 0.369, 1, 0.624, 0.851, 0.42, 1, 1, 1, 1, 1)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_70m1m"]
+radius = 1.7
+
+[node name="Fan" type="Node3D" unique_id=190779317]
+script = ExtResource("1_ajlf0")
+base_scale = 3.4
+cage_bright = ExtResource("2_tlh03")
+
+[node name="Mound" parent="." unique_id=1465077292 instance=ExtResource("3_3of5t")]
+
+[node name="Head" type="Node3D" parent="." unique_id=1353215476]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 1.6, 0)
+
+[node name="Model" parent="Head" unique_id=1309291504 instance=ExtResource("4_m3mtt")]
+transform = Transform3D(-3.4, 0, -2.9723745e-07, 0, 3.4, 0, 2.9723745e-07, 0, -3.4, 0, 0, 0)
+
+[node name="Blur" type="MeshInstance3D" parent="Head/Model" unique_id=2032692914]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0.02)
+visible = false
+cast_shadow = 0
+mesh = ExtResource("5_t8l5i")
+
+[node name="OuterRing" type="MeshInstance3D" parent="Head/Model" unique_id=402186674]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+visible = false
+mesh = ExtResource("6_a3ub6")
+
+[node name="GoldRim" type="MeshInstance3D" parent="Head/Model" unique_id=817967756]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0.09)
+visible = false
+mesh = ExtResource("7_xnugg")
+
+[node name="Sparkles" type="CPUParticles3D" parent="Head/Model" unique_id=1879378097]
+emitting = false
+amount = 18
+lifetime = 0.9
+mesh = ExtResource("8_ai6pk")
+emission_shape = 1
+emission_sphere_radius = 0.56
+direction = Vector3(0, 1, 0)
+spread = 180.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 0.02
+initial_velocity_max = 0.12
+scale_amount_min = 0.25
+scale_amount_max = 0.55
+color = Color(1, 0.9451, 0.6275, 1)
+
+[node name="Wind" type="CPUParticles3D" parent="Head" unique_id=1244339963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.6)
+emitting = false
+amount = 40
+lifetime = 0.55
+mesh = ExtResource("9_3umwc")
+emission_shape = 1
+emission_sphere_radius = 1.3
+particle_flag_align_y = true
+direction = Vector3(0, 0, -1)
+spread = 8.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 13.0
+initial_velocity_max = 20.0
+scale_amount_min = 0.7
+scale_amount_max = 1.8
+color = Color(1, 1, 1, 0.75)
+
+[node name="Leaves" type="CPUParticles3D" parent="Head" unique_id=1130161810]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4, -0.6)
+emitting = false
+amount = 30
+lifetime = 1.3
+mesh = ExtResource("10_lptnn")
+emission_shape = 1
+emission_sphere_radius = 1.4
+particle_flag_rotate_y = true
+direction = Vector3(0, 0, -1)
+spread = 18.0
+gravity = Vector3(0, -1.5, 0)
+initial_velocity_min = 7.0
+initial_velocity_max = 12.0
+angular_velocity_min = -500.0
+angular_velocity_max = 500.0
+angle_min = -180.0
+angle_max = 180.0
+scale_amount_min = 0.9
+scale_amount_max = 1.6
+color_initial_ramp = SubResource("Gradient_xpftv")
+
+[node name="Block" type="StaticBody3D" parent="." unique_id=1032018699]
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Block" unique_id=519022812]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.1)
+shape = SubResource("CylinderShape3D_70m1m")

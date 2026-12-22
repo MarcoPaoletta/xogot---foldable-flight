@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://vbsvej3bvn0u"]
+
+[ext_resource type="Texture2D" uid="uid://cm48etwnexdio" path="res://assets/packs/quaternius-ultimate-stylized-nature/Textures/MapleTree_Leaves_BW.png" id="1_yvdu7"]
+
+[resource]
+transparency = 2
+alpha_scissor_threshold = 0.4
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_color = Color(0.9754902, 0.79901963, 1.2009804, 1.25)
+albedo_texture = ExtResource("1_yvdu7")
+emission_enabled = true
+emission = Color(0.78039217, 0.6392157, 0.9607843, 1)
+emission_energy_multiplier = 0.12

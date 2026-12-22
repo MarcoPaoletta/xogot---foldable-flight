@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3 uid="uid://bcpp5jgs6klcc"]
+
+[ext_resource type="Script" uid="uid://yeyfe1ax7uqu" path="res://scripts/data/dialogue_data.gd" id="1_c8jj4"]
+
+[resource]
+script = ExtResource("1_c8jj4")
+lines = {
+"end_1": ["Mochi", "You made it! You folded your way to me!"],
+"end_2": ["Biscuit", "I'd fold a thousand planes for you."],
+"intro_1": ["Biscuit", "Oh no... my sweet Mochi is on the other side of the void."],
+"intro_2": ["Mochi", "Biscuit! I miss you, my cutie patootie!"],
+"intro_3": ["Mochi", "Come over here soon? I saved you the best carrot."],
+"intro_4": ["Biscuit", "Yes, my love. I'll find a way!"],
+"intro_5": ["Biscuit", "I have a few things on this island to get back to you."],
+"intro_6": ["Biscuit", "Let me see what I can come up with."],
+"spec_0": ["Rivet", "Pointy nose, fast plane. Classic!"],
+"spec_1": ["Ruler", "Wide wings, long glide. Trust the math."],
+"spec_2": ["Skye", "This one crosses oceans. Or voids."]
+}
+specialist_colors = PackedColorArray(0.9137255, 0.69803923, 0.12156863, 1, 0.9411765, 0.5411765, 0.17254902, 1, 0.24705882, 0.60784316, 0.8784314, 1)

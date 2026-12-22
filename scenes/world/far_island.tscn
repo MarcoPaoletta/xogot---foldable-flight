@@ -1,0 +1,429 @@
+[gd_scene format=3 uid="uid://c76cy8ymxnbf2"]
+
+[ext_resource type="PackedScene" uid="uid://b855ate0mi84r" path="res://assets/own/island/island_far.glb" id="1_1xa2j"]
+[ext_resource type="PackedScene" uid="uid://c2a18nkqa6imb" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/MapleTree_1.fbx" id="2_4ni66"]
+[ext_resource type="Material" uid="uid://c78jlef28js1m" path="res://assets/own/materials/Leaves_Pink.tres" id="3_sic4a"]
+[ext_resource type="PackedScene" uid="uid://pl6gggvfq70r" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/NormalTree_1.fbx" id="4_ktqch"]
+[ext_resource type="PackedScene" uid="uid://q5fqme0bid40" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/BirchTree_2.fbx" id="5_03djt"]
+[ext_resource type="PackedScene" uid="uid://cufanf2vi1hsl" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/PineTree_2.fbx" id="6_nil3e"]
+[ext_resource type="PackedScene" uid="uid://duriq6bjfq4up" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/MapleTree_3.fbx" id="7_wel4m"]
+[ext_resource type="PackedScene" uid="uid://quc7c5xouoy4" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/NormalTree_3.fbx" id="8_s35cc"]
+[ext_resource type="Material" uid="uid://2mrng8en7kqi" path="res://assets/own/materials/Leaves_Peach.tres" id="9_4vofo"]
+[ext_resource type="Material" uid="uid://vbsvej3bvn0u" path="res://assets/own/materials/Leaves_Lilac.tres" id="10_575yq"]
+[ext_resource type="PackedScene" uid="uid://p5om8e45lne1" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Bush_Flowers.fbx" id="11_ng5o1"]
+[ext_resource type="PackedScene" uid="uid://xa31h4f36r64" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Bush_Large_Flowers.fbx" id="12_avjq8"]
+[ext_resource type="PackedScene" uid="uid://cgqyidnrr36x2" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Bush.fbx" id="13_pgjfg"]
+[ext_resource type="PackedScene" uid="uid://cqgx1a5xfqsy7" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Rock_1.fbx" id="14_neg0q"]
+[ext_resource type="PackedScene" uid="uid://ignsa2j1sflf" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Rock_3.fbx" id="15_2qxw6"]
+[ext_resource type="PackedScene" uid="uid://c34xg8blmm5bo" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Rock_2.fbx" id="16_tchms"]
+[ext_resource type="PackedScene" uid="uid://48hjr5ewjymm" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Rock_5.fbx" id="17_nh2dd"]
+[ext_resource type="PackedScene" uid="uid://bjukt86aybpye" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Flower_1_Clump.fbx" id="18_n321k"]
+[ext_resource type="PackedScene" uid="uid://ut63fdykv25q" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Flower_2_Clump.fbx" id="19_m1ynj"]
+[ext_resource type="PackedScene" uid="uid://bxtmyfrgatplf" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Flower_3_Clump.fbx" id="20_j71py"]
+[ext_resource type="PackedScene" uid="uid://bt1kb0dg8k722" path="res://assets/packs/quaternius-ultimate-stylized-nature/FBX/Grass_Large_Extruded.fbx" id="21_2wlc0"]
+[ext_resource type="PackedScene" uid="uid://crpwifm8wao68" path="res://assets/own/props/mushroom.glb" id="22_jyb0g"]
+[ext_resource type="MultiMesh" uid="uid://bsy66brb1gw7d" path="res://assets/own/fx/meshes/mm_far_grass.res" id="23_voptx"]
+
+[node name="FarIsland" type="Node3D" unique_id=1449036458]
+
+[node name="Island" parent="." unique_id=334428634 instance=ExtResource("1_1xa2j")]
+
+[node name="Tree00" parent="." unique_id=1813687371 instance=ExtResource("2_4ni66")]
+transform = Transform3D(0.78477466, 0, -0.15533431, 0, 0.8, 0, 0.15533431, 0, 0.78477466, -14, -0.05, 12)
+
+[node name="MapleTree_1" parent="Tree00" index="0" unique_id=1747611891]
+cast_shadow = 0
+surface_material_override/1 = ExtResource("3_sic4a")
+
+[node name="Tree01" parent="." unique_id=2050336501 instance=ExtResource("4_ktqch")]
+transform = Transform3D(-0.84665096, 0, 0.075380124, 0, 0.85, 0, -0.075380124, 0, -0.84665096, -9, -0.05, 6)
+
+[node name="NormalTree_1" parent="Tree01" index="0" unique_id=147158269]
+cast_shadow = 0
+
+[node name="Tree02" parent="." unique_id=1228828551 instance=ExtResource("5_03djt")]
+transform = Transform3D(-0.537728, 0, -0.59232473, 0, 0.8, 0, 0.59232473, 0, -0.537728, -7, -0.05, -1)
+
+[node name="BirchTree_2" parent="Tree02" index="0" unique_id=1493800703]
+cast_shadow = 0
+
+[node name="Tree03" parent="." unique_id=2090586152 instance=ExtResource("6_nil3e")]
+transform = Transform3D(0.12324194, 0, -0.9419721, 0, 0.95, 0, 0.9419721, 0, 0.12324194, -12, -0.05, -4)
+
+[node name="PineTree_2" parent="Tree03" index="0" unique_id=1108812313]
+cast_shadow = 0
+
+[node name="Tree04" parent="." unique_id=2049593374 instance=ExtResource("7_wel4m")]
+transform = Transform3D(0.6001092, 0, -0.44985437, 0, 0.75, 0, 0.44985437, 0, 0.6001092, -18, -0.05, 2)
+
+[node name="MapleTree_3" parent="Tree04" index="0" unique_id=208617456]
+cast_shadow = 0
+
+[node name="Tree05" parent="." unique_id=1562628137 instance=ExtResource("8_s35cc")]
+transform = Transform3D(-0.8376253, 0, -0.4482006, 0, 0.95, 0, 0.4482006, 0, -0.8376253, -4, -0.05, -8)
+
+[node name="NormalTree_3" parent="Tree05" index="0" unique_id=1951874]
+cast_shadow = 0
+surface_material_override/1 = ExtResource("9_4vofo")
+
+[node name="Tree06" parent="." unique_id=1960235989 instance=ExtResource("2_4ni66")]
+transform = Transform3D(0.6929107, 0, -0.49231583, 0, 0.85, 0, 0.49231583, 0, 0.6929107, 2, -0.05, -12)
+
+[node name="MapleTree_1" parent="Tree06" index="0" unique_id=1747611891]
+cast_shadow = 0
+
+[node name="Tree07" parent="." unique_id=630172383 instance=ExtResource("6_nil3e")]
+transform = Transform3D(0.9775557, 0, 0.21067719, 0, 1, 0, -0.21067719, 0, 0.9775557, 8, -0.05, -9)
+
+[node name="PineTree_2" parent="Tree07" index="0" unique_id=1108812313]
+cast_shadow = 0
+
+[node name="Tree08" parent="." unique_id=569188183 instance=ExtResource("5_03djt")]
+transform = Transform3D(-0.024024876, 0, -0.8496604, 0, 0.85, 0, 0.8496604, 0, -0.024024876, 11, -0.05, -1)
+
+[node name="BirchTree_2" parent="Tree08" index="0" unique_id=1493800703]
+cast_shadow = 0
+
+[node name="Tree09" parent="." unique_id=2037832325 instance=ExtResource("7_wel4m")]
+transform = Transform3D(0.558314, 0, -0.4222386, 0, 0.7, 0, 0.4222386, 0, 0.558314, 14, -0.05, 8)
+
+[node name="MapleTree_3" parent="Tree09" index="0" unique_id=208617456]
+cast_shadow = 0
+surface_material_override/1 = ExtResource("10_575yq")
+
+[node name="Tree10" parent="." unique_id=1012996477 instance=ExtResource("4_ktqch")]
+transform = Transform3D(0.7122114, 0, 0.23506384, 0, 0.75, 0, -0.23506384, 0, 0.7122114, 9, -0.05, 13)
+
+[node name="NormalTree_1" parent="Tree10" index="0" unique_id=147158269]
+cast_shadow = 0
+
+[node name="Tree11" parent="." unique_id=550944900 instance=ExtResource("8_s35cc")]
+transform = Transform3D(-0.31035694, 0, -0.73734564, 0, 0.8, 0, 0.73734564, 0, -0.31035694, 18, -0.05, 14)
+
+[node name="NormalTree_3" parent="Tree11" index="0" unique_id=1951874]
+cast_shadow = 0
+surface_material_override/1 = ExtResource("3_sic4a")
+
+[node name="Tree12" parent="." unique_id=391592343 instance=ExtResource("6_nil3e")]
+transform = Transform3D(-0.50465244, 0, -0.74520195, 0, 0.9, 0, 0.74520195, 0, -0.50465244, -20, -0.05, 14)
+
+[node name="PineTree_2" parent="Tree12" index="0" unique_id=1108812313]
+cast_shadow = 0
+
+[node name="Tree13" parent="." unique_id=422184159 instance=ExtResource("2_4ni66")]
+transform = Transform3D(0.3144212, 0, -0.7356217, 0, 0.8, 0, 0.7356217, 0, 0.3144212, 17, -0.05, -8)
+
+[node name="MapleTree_1" parent="Tree13" index="0" unique_id=1747611891]
+cast_shadow = 0
+
+[node name="Tree14" parent="." unique_id=1371619771 instance=ExtResource("5_03djt")]
+transform = Transform3D(0.65968084, 0, 0.6122263, 0, 0.9, 0, -0.6122263, 0, 0.65968084, -20, -0.05, -9)
+
+[node name="BirchTree_2" parent="Tree14" index="0" unique_id=1493800703]
+cast_shadow = 0
+
+[node name="Tree15" parent="." unique_id=876122982 instance=ExtResource("6_nil3e")]
+transform = Transform3D(0.81324005, 0, -0.5819283, 0, 1, 0, 0.5819283, 0, 0.81324005, 22, -0.05, 3)
+
+[node name="PineTree_2" parent="Tree15" index="0" unique_id=1108812313]
+cast_shadow = 0
+
+[node name="Tree16" parent="." unique_id=1759982563 instance=ExtResource("7_wel4m")]
+transform = Transform3D(-0.5791883, 0, -0.5518522, 0, 0.8, 0, 0.5518522, 0, -0.5791883, -2, -0.05, -18)
+
+[node name="MapleTree_3" parent="Tree16" index="0" unique_id=208617456]
+cast_shadow = 0
+surface_material_override/1 = ExtResource("9_4vofo")
+
+[node name="Tree17" parent="." unique_id=998445842 instance=ExtResource("8_s35cc")]
+transform = Transform3D(0.88440484, 0, 0.16681756, 0, 0.9, 0, -0.16681756, 0, 0.88440484, 12, -0.05, -17)
+
+[node name="NormalTree_3" parent="Tree17" index="0" unique_id=1951874]
+cast_shadow = 0
+
+[node name="Deco00" parent="." unique_id=576671926 instance=ExtResource("11_ng5o1")]
+transform = Transform3D(0.06331711, 0, 0.5966498, 0, 0.6, 0, -0.5966498, 0, 0.06331711, -5.5, -0.08, 17)
+
+[node name="Bush_Flowers" parent="Deco00" index="0" unique_id=1508983737]
+cast_shadow = 0
+
+[node name="Deco01" parent="." unique_id=1525736725 instance=ExtResource("12_avjq8")]
+transform = Transform3D(-0.14500415, 0, -0.6848166, 0, 0.7, 0, 0.6848166, 0, -0.14500415, -8, -0.08, 12)
+
+[node name="Bush_Large_Flowers" parent="Deco01" index="0" unique_id=126084097]
+cast_shadow = 0
+
+[node name="Deco02" parent="." unique_id=1379587654 instance=ExtResource("13_pgjfg")]
+transform = Transform3D(-0.67912954, 0, 0.42282754, 0, 0.8, 0, -0.42282754, 0, -0.67912954, -5, -0.08, 6)
+
+[node name="Bush" parent="Deco02" index="0" unique_id=739106178]
+cast_shadow = 0
+
+[node name="Deco03" parent="." unique_id=1310560874 instance=ExtResource("11_ng5o1")]
+transform = Transform3D(0.5498103, 0, -0.01444486, 0, 0.55, 0, 0.01444486, 0, 0.5498103, 6, -0.08, 17)
+
+[node name="Bush_Flowers" parent="Deco03" index="0" unique_id=1508983737]
+cast_shadow = 0
+
+[node name="Deco04" parent="." unique_id=630329379 instance=ExtResource("12_avjq8")]
+transform = Transform3D(0.38032803, 0, 0.5876654, 0, 0.7, 0, -0.5876654, 0, 0.38032803, 7.5, -0.08, 6)
+
+[node name="Bush_Large_Flowers" parent="Deco04" index="0" unique_id=126084097]
+cast_shadow = 0
+
+[node name="Deco05" parent="." unique_id=1789412516 instance=ExtResource("11_ng5o1")]
+transform = Transform3D(-0.447155, 0, 0.66336447, 0, 0.8, 0, -0.66336447, 0, -0.447155, 4, -0.08, -2)
+
+[node name="Bush_Flowers" parent="Deco05" index="0" unique_id=1508983737]
+cast_shadow = 0
+
+[node name="Deco06" parent="." unique_id=1128250728 instance=ExtResource("13_pgjfg")]
+transform = Transform3D(0.6698427, 0, 0.43739086, 0, 0.8, 0, -0.43739086, 0, 0.6698427, -3.5, -0.08, -1)
+
+[node name="Bush" parent="Deco06" index="0" unique_id=739106178]
+cast_shadow = 0
+
+[node name="Deco07" parent="." unique_id=478037287 instance=ExtResource("11_ng5o1")]
+transform = Transform3D(-0.7258906, 0, -0.33627796, 0, 0.8, 0, 0.33627796, 0, -0.7258906, -11, -0.08, 19)
+
+[node name="Bush_Flowers" parent="Deco07" index="0" unique_id=1508983737]
+cast_shadow = 0
+
+[node name="Deco08" parent="." unique_id=1382743119 instance=ExtResource("11_ng5o1")]
+transform = Transform3D(-0.36211854, 0, 0.59905773, 0, 0.7, 0, -0.59905773, 0, -0.36211854, 12, -0.08, 20)
+
+[node name="Bush_Flowers" parent="Deco08" index="0" unique_id=1508983737]
+cast_shadow = 0
+
+[node name="Deco09" parent="." unique_id=1572426495 instance=ExtResource("14_neg0q")]
+transform = Transform3D(-0.711271, 0, 0.55144674, 0, 0.9, 0, -0.55144674, 0, -0.711271, -6.5, -0.08, 21.5)
+
+[node name="Rock_1" parent="Deco09" index="0" unique_id=742154487]
+cast_shadow = 0
+
+[node name="Deco10" parent="." unique_id=1059526646 instance=ExtResource("15_2qxw6")]
+transform = Transform3D(-0.22466408, 0, -0.767806, 0, 0.8, 0, 0.767806, 0, -0.22466408, 5.5, -0.08, 22)
+
+[node name="Rock_3" parent="Deco10" index="0" unique_id=558926393]
+cast_shadow = 0
+
+[node name="Deco11" parent="." unique_id=2029713191 instance=ExtResource("16_tchms")]
+transform = Transform3D(0.5355555, 0, 1.1845591, 0, 1.3, 0, -1.1845591, 0, 0.5355555, -12, -0.08, 22)
+
+[node name="Rock_2" parent="Deco11" index="0" unique_id=589091227]
+cast_shadow = 0
+
+[node name="Deco12" parent="." unique_id=181240420 instance=ExtResource("17_nh2dd")]
+transform = Transform3D(-1.1066695, 0, -0.4639856, 0, 1.2, 0, 0.4639856, 0, -1.1066695, 14, -0.08, 21)
+
+[node name="Rock_5" parent="Deco12" index="0" unique_id=201732057]
+cast_shadow = 0
+
+[node name="Deco13" parent="." unique_id=1154411851 instance=ExtResource("14_neg0q")]
+transform = Transform3D(0.66777694, 0, -0.87411326, 0, 1.1, 0, 0.87411326, 0, 0.66777694, 8, -0.08, 2)
+
+[node name="Rock_1" parent="Deco13" index="0" unique_id=742154487]
+cast_shadow = 0
+
+[node name="Deco14" parent="." unique_id=230643235 instance=ExtResource("15_2qxw6")]
+transform = Transform3D(0.86373484, 0, -0.5039465, 0, 1, 0, 0.5039465, 0, 0.86373484, -6, -0.08, 3)
+
+[node name="Rock_3" parent="Deco14" index="0" unique_id=558926393]
+cast_shadow = 0
+
+[node name="Deco15" parent="." unique_id=1570333059 instance=ExtResource("18_n321k")]
+transform = Transform3D(-1.1997277, 0, -0.025566561, 0, 1.2, 0, 0.025566561, 0, -1.1997277, -3.2, -0.08, 21.6)
+
+[node name="Flower_1_Clump" parent="Deco15" index="0" unique_id=417077260]
+cast_shadow = 0
+
+[node name="Deco16" parent="." unique_id=2067264324 instance=ExtResource("19_m1ynj")]
+transform = Transform3D(-0.43137628, 0, -1.2263418, 0, 1.3, 0, 1.2263418, 0, -0.43137628, -4.5, -0.08, 19)
+
+[node name="Flower_2_Clump" parent="Deco16" index="0" unique_id=1415797944]
+cast_shadow = 0
+
+[node name="Deco17" parent="." unique_id=2004368532 instance=ExtResource("20_j71py")]
+transform = Transform3D(-0.34459615, 0, 1.149458, 0, 1.2, 0, -1.149458, 0, -0.34459615, 2.8, -0.08, 22.2)
+
+[node name="Flower_3_Clump" parent="Deco17" index="0" unique_id=1454461235]
+cast_shadow = 0
+
+[node name="Deco18" parent="." unique_id=1456535868 instance=ExtResource("18_n321k")]
+transform = Transform3D(-1.0949739, 0, 0.105034135, 0, 1.1, 0, -0.105034135, 0, -1.0949739, 3.8, -0.08, 18.5)
+
+[node name="Flower_1_Clump" parent="Deco18" index="0" unique_id=417077260]
+cast_shadow = 0
+
+[node name="Deco19" parent="." unique_id=1851986910 instance=ExtResource("19_m1ynj")]
+transform = Transform3D(0.058955688, 0, -1.1985509, 0, 1.2, 0, 1.1985509, 0, 0.058955688, -3.8, -0.08, 11)
+
+[node name="Flower_2_Clump" parent="Deco19" index="0" unique_id=1415797944]
+cast_shadow = 0
+
+[node name="Deco20" parent="." unique_id=249556633 instance=ExtResource("20_j71py")]
+transform = Transform3D(0.7239735, 0, 1.079751, 0, 1.3, 0, -1.079751, 0, 0.7239735, 3.4, -0.08, 8)
+
+[node name="Flower_3_Clump" parent="Deco20" index="0" unique_id=1454461235]
+cast_shadow = 0
+
+[node name="Deco21" parent="." unique_id=1124875772 instance=ExtResource("18_n321k")]
+transform = Transform3D(-0.04531175, 0, 1.1991442, 0, 1.2, 0, -1.1991442, 0, -0.04531175, -2.6, -0.08, 5)
+
+[node name="Flower_1_Clump" parent="Deco21" index="0" unique_id=417077260]
+cast_shadow = 0
+
+[node name="Deco22" parent="." unique_id=817350558 instance=ExtResource("19_m1ynj")]
+transform = Transform3D(1.0490516, 0, -0.33089393, 0, 1.1, 0, 0.33089393, 0, 1.0490516, 2.8, -0.08, 4)
+
+[node name="Flower_2_Clump" parent="Deco22" index="0" unique_id=1415797944]
+cast_shadow = 0
+
+[node name="Deco23" parent="." unique_id=1015464500 instance=ExtResource("21_2wlc0")]
+transform = Transform3D(-0.23710121, 0, 0.97148496, 0, 1, 0, -0.97148496, 0, -0.23710121, -5, -0.08, 22)
+
+[node name="Grass_Large_Extruded" parent="Deco23" index="0" unique_id=1601564242]
+cast_shadow = 0
+
+[node name="Deco24" parent="." unique_id=940097208 instance=ExtResource("21_2wlc0")]
+transform = Transform3D(-0.28546095, 0, -0.95839036, 0, 1, 0, 0.95839036, 0, -0.28546095, 4.6, -0.08, 20)
+
+[node name="Grass_Large_Extruded" parent="Deco24" index="0" unique_id=1601564242]
+cast_shadow = 0
+
+[node name="Deco25" parent="." unique_id=334314505 instance=ExtResource("21_2wlc0")]
+transform = Transform3D(-0.89981806, 0, 0.018093098, 0, 0.9, 0, -0.018093098, 0, -0.89981806, -4, -0.08, 15)
+
+[node name="Grass_Large_Extruded" parent="Deco25" index="0" unique_id=1601564242]
+cast_shadow = 0
+
+[node name="Deco26" parent="." unique_id=2089476223 instance=ExtResource("21_2wlc0")]
+transform = Transform3D(-0.16513546, 0, -0.88472044, 0, 0.9, 0, 0.88472044, 0, -0.16513546, 4, -0.08, 12)
+
+[node name="Grass_Large_Extruded" parent="Deco26" index="0" unique_id=1601564242]
+cast_shadow = 0
+
+[node name="Mushroom0" parent="." unique_id=109394547 instance=ExtResource("22_jyb0g")]
+transform = Transform3D(0.98981625, 0, 0.14235085, 0, 1, 0, -0.14235085, 0, 0.98981625, -4.6, 0, 20.5)
+
+[node name="Cap" parent="Mushroom0" index="0" unique_id=146441278]
+cast_shadow = 0
+
+[node name="Dot0" parent="Mushroom0" index="1" unique_id=698928624]
+cast_shadow = 0
+
+[node name="Dot1" parent="Mushroom0" index="2" unique_id=1435151721]
+cast_shadow = 0
+
+[node name="Dot2" parent="Mushroom0" index="3" unique_id=107542450]
+cast_shadow = 0
+
+[node name="Dot3" parent="Mushroom0" index="4" unique_id=816474533]
+cast_shadow = 0
+
+[node name="Dot4" parent="Mushroom0" index="5" unique_id=713209523]
+cast_shadow = 0
+
+[node name="Stem" parent="Mushroom0" index="6" unique_id=416678309]
+cast_shadow = 0
+
+[node name="Mushroom1" parent="." unique_id=65082781 instance=ExtResource("22_jyb0g")]
+transform = Transform3D(0.38491893, 0, -0.460258, 0, 0.6, 0, 0.460258, 0, 0.38491893, -5.4, 0, 19.6)
+
+[node name="Cap" parent="Mushroom1" index="0" unique_id=146441278]
+cast_shadow = 0
+
+[node name="Dot0" parent="Mushroom1" index="1" unique_id=698928624]
+cast_shadow = 0
+
+[node name="Dot1" parent="Mushroom1" index="2" unique_id=1435151721]
+cast_shadow = 0
+
+[node name="Dot2" parent="Mushroom1" index="3" unique_id=107542450]
+cast_shadow = 0
+
+[node name="Dot3" parent="Mushroom1" index="4" unique_id=816474533]
+cast_shadow = 0
+
+[node name="Dot4" parent="Mushroom1" index="5" unique_id=713209523]
+cast_shadow = 0
+
+[node name="Stem" parent="Mushroom1" index="6" unique_id=416678309]
+cast_shadow = 0
+
+[node name="Mushroom2" parent="." unique_id=274311131 instance=ExtResource("22_jyb0g")]
+transform = Transform3D(-0.05860419, 0, 0.79785055, 0, 0.8, 0, -0.79785055, 0, -0.05860419, 5, 0, 15)
+
+[node name="Cap" parent="Mushroom2" index="0" unique_id=146441278]
+cast_shadow = 0
+
+[node name="Dot0" parent="Mushroom2" index="1" unique_id=698928624]
+cast_shadow = 0
+
+[node name="Dot1" parent="Mushroom2" index="2" unique_id=1435151721]
+cast_shadow = 0
+
+[node name="Dot2" parent="Mushroom2" index="3" unique_id=107542450]
+cast_shadow = 0
+
+[node name="Dot3" parent="Mushroom2" index="4" unique_id=816474533]
+cast_shadow = 0
+
+[node name="Dot4" parent="Mushroom2" index="5" unique_id=713209523]
+cast_shadow = 0
+
+[node name="Stem" parent="Mushroom2" index="6" unique_id=416678309]
+cast_shadow = 0
+
+[node name="Grass" type="MultiMeshInstance3D" parent="." unique_id=1185639890]
+cast_shadow = 0
+multimesh = ExtResource("23_voptx")
+
+[editable path="Tree00"]
+[editable path="Tree01"]
+[editable path="Tree02"]
+[editable path="Tree03"]
+[editable path="Tree04"]
+[editable path="Tree05"]
+[editable path="Tree06"]
+[editable path="Tree07"]
+[editable path="Tree08"]
+[editable path="Tree09"]
+[editable path="Tree10"]
+[editable path="Tree11"]
+[editable path="Tree12"]
+[editable path="Tree13"]
+[editable path="Tree14"]
+[editable path="Tree15"]
+[editable path="Tree16"]
+[editable path="Tree17"]
+[editable path="Deco00"]
+[editable path="Deco01"]
+[editable path="Deco02"]
+[editable path="Deco03"]
+[editable path="Deco04"]
+[editable path="Deco05"]
+[editable path="Deco06"]
+[editable path="Deco07"]
+[editable path="Deco08"]
+[editable path="Deco09"]
+[editable path="Deco10"]
+[editable path="Deco11"]
+[editable path="Deco12"]
+[editable path="Deco13"]
+[editable path="Deco14"]
+[editable path="Deco15"]
+[editable path="Deco16"]
+[editable path="Deco17"]
+[editable path="Deco18"]
+[editable path="Deco19"]
+[editable path="Deco20"]
+[editable path="Deco21"]
+[editable path="Deco22"]
+[editable path="Deco23"]
+[editable path="Deco24"]
+[editable path="Deco25"]
+[editable path="Deco26"]
+[editable path="Mushroom0"]
+[editable path="Mushroom1"]
+[editable path="Mushroom2"]

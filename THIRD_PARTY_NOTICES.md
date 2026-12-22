@@ -9,6 +9,8 @@ The game's code, scenes and documents are MIT (see `LICENSE`). The assets below 
 | `assets/packs/quaternius-ultimate-stylized-nature/` | Quaternius | CC0 1.0 | https://quaternius.com/packs/ultimatestylizednature.html | `LICENSE.txt` (note written by us, the download ships none) |
 | `assets/packs/kaykit-platformer-pack-1.0-free/` | Kay Lousberg (KayKit) | CC0 1.0 | https://kaylousberg.itch.io/kaykit-platformer | `License.txt` (from the pack) |
 | `assets/own/fan/` | Letta Corporation | MIT, with the game | made by us in Blender (`source/build_fan.py`) | none needed |
+| `assets/own/` (all other folders) | Letta Corporation | MIT, with the game | made for this game (`source/build_assets.py` and the Xogot editor) | none needed |
+| `assets/fonts/Fredoka.ttf` | The Fredoka Project Authors | SIL OFL 1.1 | https://github.com/google/fonts/tree/main/ofl/fredoka | `Fredoka-OFL.txt` |
 
 No Kenney assets and no Meshy generated assets are used anywhere in this project.
 

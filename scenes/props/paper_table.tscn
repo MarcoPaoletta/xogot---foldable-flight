@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dembrn2llsf65"]
+
+[ext_resource type="PackedScene" uid="uid://2an6r5a8nxu1" path="res://assets/own/props/paper_table.glb" id="1_aryg5"]
+[ext_resource type="ArrayMesh" uid="uid://car3h7emhb60p" path="res://assets/own/fx/meshes/sheet_preview.res" id="2_qkq5o"]
+[ext_resource type="PackedScene" uid="uid://bformic78hek4" path="res://scenes/flight/paper_plane.tscn" id="3_tmks1"]
+[ext_resource type="Material" uid="uid://xysm8t3hlfi7" path="res://assets/own/materials/cutting_mat.tres" id="4_1niox"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_6x3qa"]
+size = Vector2(1.9, 1.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eweht"]
+size = Vector3(2.4, 1.2, 1.8)
+
+[node name="Table" type="Node3D" unique_id=1088954893]
+
+[node name="Model" parent="." unique_id=1667323168 instance=ExtResource("1_aryg5")]
+
+[node name="Sheet" type="MeshInstance3D" parent="." unique_id=598057150]
+transform = Transform3D(0.4401664, -0.09356026, 0, -4.089649e-09, -1.9240286e-08, 0.45, -0.09356026, -0.4401664, -1.9670125e-08, -0.55, 1.015, 0.1)
+mesh = ExtResource("2_qkq5o")
+
+[node name="Sheet2" type="MeshInstance3D" parent="." unique_id=1662238919]
+transform = Transform3D(0.48063084, 0.13781868, 0, 6.024246e-09, -2.1009042e-08, 0.5, 0.13781868, -0.48063084, -2.1855694e-08, -0.62, 1.008, -0.15)
+mesh = ExtResource("2_qkq5o")
+
+[node name="Plane" parent="." unique_id=284679209 instance=ExtResource("3_tmks1")]
+transform = Transform3D(0.29489475, 0, 0.20648754, 0, 0.36, 0, -0.20648754, 0, 0.29489475, 0.6, 1.2, -0.05)
+
+[node name="Mat" type="MeshInstance3D" parent="." unique_id=940851533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 1.85)
+material_override = ExtResource("4_1niox")
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_6x3qa")
+
+[node name="Zone" type="Marker3D" parent="." unique_id=1773406282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.75)
+
+[node name="Block" type="StaticBody3D" parent="." unique_id=848676822]
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Block" unique_id=1926848072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+shape = SubResource("BoxShape3D_eweht")

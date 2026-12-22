@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dueemilloraou"]
+
+[ext_resource type="Script" uid="uid://cv0aydmjiixsm" path="res://scripts/fx/fx_once.gd" id="1_j14pp"]
+[ext_resource type="ArrayMesh" uid="uid://iynw1dvplnfo" path="res://assets/own/fx/meshes/petal.res" id="2_hk5gt"]
+
+[sub_resource type="Gradient" id="Gradient_ps0o8"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.333, 0.667)
+colors = PackedColorArray(1, 0.82, 0.882, 1, 1, 1, 1, 1, 0.749, 0.89, 1, 1)
+
+[node name="Feathers" type="Node3D" unique_id=994318163]
+script = ExtResource("1_j14pp")
+life = 1.6
+
+[node name="Bits" type="CPUParticles3D" parent="." unique_id=1313889855]
+emitting = false
+amount = 24
+lifetime = 1.2
+one_shot = true
+explosiveness = 1.0
+mesh = ExtResource("2_hk5gt")
+particle_flag_rotate_y = true
+direction = Vector3(0, 1, 0)
+spread = 180.0
+gravity = Vector3(0, -2, 0)
+initial_velocity_min = 1.5
+initial_velocity_max = 3.5
+angular_velocity_min = -300.0
+angular_velocity_max = 300.0
+damping_min = 2.0
+damping_max = 2.0
+angle_min = -180.0
+angle_max = 180.0
+scale_amount_max = 1.8
+color_initial_ramp = SubResource("Gradient_ps0o8")

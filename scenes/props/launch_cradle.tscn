@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cadkr8k0clc8e"]
+
+[ext_resource type="PackedScene" uid="uid://cceauwy8ivh0i" path="res://assets/own/props/launch_cradle.glb" id="1_dptwe"]
+
+[node name="Cradle" type="Node3D" unique_id=591051119]
+
+[node name="Model" parent="." unique_id=1128670860 instance=ExtResource("1_dptwe")]

@@ -1,0 +1,5 @@
+# xo game eval --file tests/eval_fold_reference.gd  (with the game running)
+var test = load("res://tests/test_fold_reference.gd").new()
+var out = test.run()
+test.free()
+return "\n".join(out["lines"])

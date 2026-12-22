@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bolatgs68ffuj"]
+
+[ext_resource type="Script" uid="uid://b526yyfpf161" path="res://scripts/actors/rabbit.gd" id="1_yhe0p"]
+[ext_resource type="PackedScene" uid="uid://cf7ldehyd0blk" path="res://assets/packs/quaternius-plush-rabbits/Rabbit_Blond.glb" id="2_iw7gx"]
+[ext_resource type="PackedScene" uid="uid://b2pgl55t03u1i" path="res://assets/own/wardrobe/aviator_cap.glb" id="3_2dai1"]
+
+[node name="Rabbit" type="Node3D" unique_id=388056665]
+script = ExtResource("1_yhe0p")
+
+[node name="Model" parent="." unique_id=95907667 instance=ExtResource("2_iw7gx")]
+transform = Transform3D(0.407, 0, 0, 0, 0.407, 0, 0, 0, 0.407, 0, 0, 0)
+
+[node name="HeadAnchor" type="BoneAttachment3D" parent="." unique_id=1709370512]
+bone_name = "Head"
+bone_idx = 8
+use_external_skeleton = true
+external_skeleton = NodePath("../Model/RootNode/CharacterArmature/Skeleton3D")
+
+[node name="Cap" parent="HeadAnchor" unique_id=809144647 instance=ExtResource("3_2dai1")]
+transform = Transform3D(0.0135, -2.7e-06, 6.8e-06, 0, 0.012716, 0.004535, -8.1e-06, -0.004535, 0.012716, 6.2e-06, 0.005183, -0.001396)

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="BlueprintData" format=4 uid="uid://xics2fo7juvn"]
+
+[ext_resource type="Script" uid="uid://p4jdsu7y5436" path="res://scripts/data/blueprint_data.gd" id="1_wvjp2"]
+
+[resource]
+script = ExtResource("1_wvjp2")
+folds = PackedVector4Array(0.4205, 0.5946, 0.001, 0.175, 0.4205, 0.175, 0.004, 0.004)
+glide = 43.0
+stability = 68.0
+speed = 82.0

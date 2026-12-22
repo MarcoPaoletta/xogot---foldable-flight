@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://nn3vittte6x8"]
+
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="1_s27m3"]
+[ext_resource type="Script" uid="uid://dsebcbmuudxjr" path="res://scripts/ui/coin_counter.gd" id="2_3qcm0"]
+[ext_resource type="Script" uid="uid://bhnpym4fi1a6a" path="res://scripts/ui/icon.gd" id="3_jx0t1"]
+
+[node name="Coins" type="PanelContainer" unique_id=1635150034]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_s27m3")
+theme_type_variation = &"Chip"
+script = ExtResource("2_3qcm0")
+
+[node name="Row" type="HBoxContainer" parent="." unique_id=607307512]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="Icon" type="Control" parent="Row" unique_id=1078025258]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("3_jx0t1")
+kind = "coin"
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Value" type="Label" parent="Row" unique_id=1569845450]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+theme_type_variation = &"Big"
+theme_override_font_sizes/font_size = 80
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1

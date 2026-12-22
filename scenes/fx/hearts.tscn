@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://t4qbtbvwlm3l"]
+
+[ext_resource type="ArrayMesh" uid="uid://bchhsmft5yovd" path="res://assets/own/fx/meshes/heart.res" id="1_2axgu"]
+
+[node name="HeartsHolder" type="Node3D" unique_id=534954003]
+
+[node name="Hearts" type="CPUParticles3D" parent="." unique_id=2051843023]
+emitting = false
+amount = 7
+lifetime = 2.2
+mesh = ExtResource("1_2axgu")
+emission_shape = 3
+emission_box_extents = Vector3(0.6, 0.1, 0.3)
+direction = Vector3(0, 1, 0)
+spread = 25.0
+gravity = Vector3(0, 0.15, 0)
+initial_velocity_min = 0.35
+initial_velocity_max = 0.7
+scale_amount_min = 0.22
+scale_amount_max = 0.4

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BlueprintData" format=4 uid="uid://doywpwlhuo5xb"]
+
+[ext_resource type="Script" uid="uid://p4jdsu7y5436" path="res://scripts/data/blueprint_data.gd" id="1_dss74"]
+
+[resource]
+script = ExtResource("1_dss74")
+id = "glider"
+title = "Glider"
+specialist = "Ruler"
+stars = 2
+shape = "square"
+folds = PackedVector4Array(0, 0.5, 0, 0.18, 0, -0.5, 0, -0.18, 0.5, 0.34, 0.36, 0.2)
+glide = 86.0
+stability = 81.0
+speed = 61.0

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bk6v61hs2uudn"]
+
+[ext_resource type="Script" uid="uid://c45jcx4c850ah" path="res://scripts/fx/objective_arrow.gd" id="1_us0tr"]
+[ext_resource type="PackedScene" uid="uid://bdppy5dixrdyo" path="res://assets/own/fx/arrow.glb" id="2_6g5l5"]
+[ext_resource type="TorusMesh" uid="uid://ds5rqqgxpydmm" path="res://assets/own/fx/meshes/arrow_ring.res" id="3_8y8qe"]
+
+[node name="Arrow" type="Node3D" unique_id=1456916062]
+visible = false
+script = ExtResource("1_us0tr")
+
+[node name="Model" type="Node3D" parent="." unique_id=653701883]
+
+[node name="Arrow" parent="Model" unique_id=1223955067 instance=ExtResource("2_6g5l5")]
+transform = Transform3D(1.15, 0, 0, 0, 1.15, 0, 0, 0, 1.15, 0, 0, 0)
+
+[node name="Ring" type="MeshInstance3D" parent="." unique_id=1242477147]
+transform = Transform3D(1, 0, 0, 0, 0.25, 0, 0, 0, 1, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("3_8y8qe")

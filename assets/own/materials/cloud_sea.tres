@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bct781ktexvao"]
+
+[ext_resource type="Shader" uid="uid://cttlywkat85w2" path="res://shaders/cloud_sea.gdshader" id="1_pmdp2"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_pmdp2")
+shader_parameter/light_color = Color(1, 0.95, 0.95, 1)
+shader_parameter/shade_color = Color(0.8, 0.72, 0.9, 1)
+shader_parameter/deep_color = Color(0.7, 0.66, 0.9, 1)
+shader_parameter/far_color = Color(0.95, 0.8, 0.86, 1)
+shader_parameter/scale = 0.032

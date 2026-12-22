@@ -1,0 +1,9 @@
+[gd_resource type="FontVariation" format=3 uid="uid://raqqbsaffoqq"]
+
+[ext_resource type="FontFile" uid="uid://bpsol0kbsq76f" path="res://assets/fonts/Fredoka.ttf" id="1_5vhb6"]
+
+[resource]
+base_font = ExtResource("1_5vhb6")
+variation_opentype = {
+2003265652: 700
+}

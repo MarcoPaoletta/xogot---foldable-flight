@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cm7vk5tfknhaw"]
+
+[ext_resource type="Script" uid="uid://dcpf6hhvkvqc2" path="res://tests/test_fold_reference.gd" id="1_ot6aq"]
+
+[node name="TestFoldReference" type="Node" unique_id=1413686841]
+script = ExtResource("1_ot6aq")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bl8yg1gpgt4fh"]
+
+[ext_resource type="Script" uid="uid://dxww6xe8c15u2" path="res://scripts/actors/specialist.gd" id="1_fws33"]
+[ext_resource type="PackedScene" uid="uid://bul554fahya3" path="res://assets/packs/gobkit-character-pack-vol20/CraneOperator.glb" id="2_j34rr"]
+[ext_resource type="PackedScene" uid="uid://bformic78hek4" path="res://scenes/flight/paper_plane.tscn" id="3_epn3q"]
+
+[node name="Rivet" type="Node3D" unique_id=1033256923]
+script = ExtResource("1_fws33")
+
+[node name="Model" parent="." unique_id=1182778219 instance=ExtResource("2_j34rr")]
+transform = Transform3D(13.4, 0, 0, 0, 13.4, 0, 0, 0, 13.4, 0, 0, 0)
+
+[node name="Hologram" parent="." unique_id=284679209 instance=ExtResource("3_epn3q")]
+transform = Transform3D(0.55, 0, 0, 0, 0.55, 0, 0, 0, 0.55, 0, 2.9, 0)
+hologram = true

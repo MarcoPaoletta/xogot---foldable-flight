@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://g18mqsfmoc7c"]
+
+[ext_resource type="Script" uid="uid://cpovsvefefgoe" path="res://scripts/world/obstacle.gd" id="1_q3wfw"]
+[ext_resource type="PackedScene" uid="uid://dueemilloraou" path="res://scenes/fx/feathers.tscn" id="2_yg00a"]
+[ext_resource type="PackedScene" uid="uid://dt7so853hkkmv" path="res://assets/own/birds/bird_pink.glb" id="3_dmu64"]
+
+[node name="Flock" type="Node3D" unique_id=1160637295]
+script = ExtResource("1_q3wfw")
+radius = 1.5
+sweep = 9
+sweep_speed = 0.6
+burst = ExtResource("2_yg00a")
+sound = "chirp"
+
+[node name="B0" type="Node3D" parent="." unique_id=1004968487]
+
+[node name="Model" parent="B0" unique_id=980711349 instance=ExtResource("3_dmu64")]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, 0)
+
+[node name="B1" type="Node3D" parent="." unique_id=1286420266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0.5, 0.9)
+
+[node name="Model" parent="B1" unique_id=1015355555 instance=ExtResource("3_dmu64")]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, 0)
+
+[node name="B2" type="Node3D" parent="." unique_id=1302644994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, -0.3, 1.1)
+
+[node name="Model" parent="B2" unique_id=1174465641 instance=ExtResource("3_dmu64")]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, 0)

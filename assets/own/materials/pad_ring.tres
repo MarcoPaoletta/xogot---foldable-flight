@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d02g0typl75xa"]
+
+[ext_resource type="Shader" uid="uid://cc10471u42axp" path="res://shaders/pad_ring.gdshader" id="1_ghkj0"]
+
+[resource]
+render_priority = 1
+shader = ExtResource("1_ghkj0")
+shader_parameter/fill = 0.0
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/track = Color(0.3, 0.22, 0.45, 0.35)

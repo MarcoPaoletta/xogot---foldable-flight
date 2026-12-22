@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PadData" format=3 uid="uid://d1k5c1sirvry7"]
+
+[ext_resource type="Script" uid="uid://dejajob2h73k2" path="res://scripts/data/pad_data.gd" id="1_kqyki"]
+
+[resource]
+script = ExtResource("1_kqyki")
+kind = "bp1"
+color = Color(0.7254902, 0.627451, 0.93333334, 1)
+caption = "Glider plan"

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dpikcg4txy127"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xb8kq"]
+albedo_color = Color(0.9843, 0.9137, 0.7686, 1)
+roughness = 0.9
+emission_enabled = true
+emission = Color(0.2275, 0.1725, 0.1333, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kaeye"]
+size = Vector3(0.72, 0.72, 0.06)
+
+[node name="Item" type="Node3D" unique_id=1154177526]
+
+[node name="Board" type="MeshInstance3D" parent="." unique_id=1831746242]
+transform = Transform3D(0.92833686, -0.15729044, 0.33682406, 0.10294044, 0.97941285, 0.17364818, -0.35720304, -0.12653118, 0.9254165, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_xb8kq")
+mesh = SubResource("BoxMesh_kaeye")

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bformic78hek4"]
+
+[ext_resource type="Script" uid="uid://48tulgh0hi7k" path="res://scripts/flight/paper_plane.gd" id="1_sbnsc"]
+[ext_resource type="Material" uid="uid://bq1mbhxfm0yv7" path="res://assets/own/materials/paper_white.tres" id="2_myfjs"]
+[ext_resource type="Material" uid="uid://b6thdy2gjmwg1" path="res://assets/own/materials/paper_card.tres" id="3_bags2"]
+[ext_resource type="Material" uid="uid://3nhik73gehi" path="res://assets/own/materials/paper_cardboard.tres" id="4_ewi3g"]
+[ext_resource type="Material" uid="uid://d3uk3nb3vvd4y" path="res://assets/own/materials/paper_lines.tres" id="5_jo5fm"]
+[ext_resource type="Material" uid="uid://bf2g42bls634t" path="res://assets/own/materials/hologram.tres" id="6_r4pff"]
+[ext_resource type="ArrayMesh" uid="uid://c5yfc4wtbp8oy" path="res://assets/own/fx/meshes/plane_preview.res" id="7_121e8"]
+
+[node name="PaperPlane" type="Node3D" unique_id=284679209]
+script = ExtResource("1_sbnsc")
+paper_material = ExtResource("2_myfjs")
+card_material = ExtResource("3_bags2")
+cardboard_material = ExtResource("4_ewi3g")
+line_material = ExtResource("5_jo5fm")
+hologram_material = ExtResource("6_r4pff")
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=563311583]
+mesh = ExtResource("7_121e8")

@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://drx0po1h66cid"]
+
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="1_k5h4s"]
+[ext_resource type="Script" uid="uid://diaxq6ad81i72" path="res://scripts/ui/rotate_card.gd" id="2_bgysn"]
+[ext_resource type="Script" uid="uid://bhnpym4fi1a6a" path="res://scripts/ui/icon.gd" id="3_n3dix"]
+
+[node name="Rotate" type="Control" unique_id=197111576]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_k5h4s")
+script = ExtResource("2_bgysn")
+
+[node name="Back" type="ColorRect" parent="." unique_id=2051431866]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.8039, 0.7412, 0.949, 1)
+
+[node name="Icon" type="Control" parent="." unique_id=1607913415]
+anchors_preset = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -320.0
+offset_right = 200.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3_n3dix")
+kind = "rotate"
+accent = Color(0.2627, 0.2196, 0.4196, 1)
+
+[node name="Text" type="Label" parent="." unique_id=1250429352]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -460.0
+offset_top = 140.0
+offset_right = 460.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"Float"
+theme_override_font_sizes/font_size = 64
+text = "Turn your phone sideways"
+horizontal_alignment = 1
+vertical_alignment = 1

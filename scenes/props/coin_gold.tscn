@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://36m8s4tnhm8w"]
+
+[ext_resource type="PackedScene" uid="uid://n3uoqyxajcbj" path="res://assets/own/coin/coin_gold.glb" id="1_v25ve"]
+
+[node name="CoinGold" type="Node3D" unique_id=1469306391]
+
+[node name="Model" parent="." unique_id=666438386 instance=ExtResource("1_v25ve")]

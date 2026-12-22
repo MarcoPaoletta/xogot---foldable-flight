@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://doju2o8qe4hcv"]
+
+[ext_resource type="Script" uid="uid://dxww6xe8c15u2" path="res://scripts/actors/specialist.gd" id="1_yj5sl"]
+[ext_resource type="PackedScene" uid="uid://chaivd0mty6qx" path="res://assets/packs/gobkit-character-pack-vol20/LandSurveyor.glb" id="2_7lg5q"]
+[ext_resource type="PackedScene" uid="uid://bformic78hek4" path="res://scenes/flight/paper_plane.tscn" id="3_c0rhr"]
+
+[node name="Ruler" type="Node3D" unique_id=325249084]
+script = ExtResource("1_yj5sl")
+index = 1
+
+[node name="Model" parent="." unique_id=1470906171 instance=ExtResource("2_7lg5q")]
+transform = Transform3D(13.4, 0, 0, 0, 13.4, 0, 0, 0, 13.4, 0, 0, 0)
+
+[node name="Hologram" parent="." unique_id=284679209 instance=ExtResource("3_c0rhr")]
+transform = Transform3D(0.55, 0, 0, 0, 0.55, 0, 0, 0, 0.55, 0, 2.9, 0)
+hologram = true

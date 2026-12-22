@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PadData" format=3 uid="uid://chmfobu1phiyh"]
+
+[ext_resource type="Script" uid="uid://dejajob2h73k2" path="res://scripts/data/pad_data.gd" id="1_hmqg2"]
+
+[resource]
+script = ExtResource("1_hmqg2")
+kind = "hard"
+color = Color(1, 0.83137256, 0.36862746, 1)
+caption = "Card"

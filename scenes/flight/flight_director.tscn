@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://c5r1ibo46d6r7"]
+
+[ext_resource type="Script" uid="uid://c2uirydg6o7xv" path="res://scripts/flight/flight_director.gd" id="1_53l7h"]
+[ext_resource type="PackedScene" uid="uid://dkwtpadixfo7f" path="res://scenes/fx/pop_number.tscn" id="2_s5rs2"]
+[ext_resource type="PackedScene" uid="uid://cjr5ljlatme47" path="res://scenes/fx/coin_burst.tscn" id="3_vmehm"]
+[ext_resource type="PackedScene" uid="uid://cyamicjbl3o6f" path="res://scenes/fx/cloud_poof.tscn" id="4_eipbw"]
+[ext_resource type="PackedScene" uid="uid://bformic78hek4" path="res://scenes/flight/paper_plane.tscn" id="5_rufo8"]
+[ext_resource type="PackedScene" uid="uid://bolatgs68ffuj" path="res://scenes/actors/rabbit_biscuit.tscn" id="6_dh0rd"]
+[ext_resource type="ArrayMesh" uid="uid://dru2a3243u6ea" path="res://assets/own/fx/meshes/streak.res" id="7_mfho3"]
+
+[node name="Flight" type="Node3D" unique_id=290175192]
+script = ExtResource("1_53l7h")
+pop_scene = ExtResource("2_s5rs2")
+sparkle_scene = ExtResource("3_vmehm")
+poof_scene = ExtResource("4_eipbw")
+
+[node name="Flyer" type="Node3D" parent="." unique_id=341007844]
+visible = false
+
+[node name="Bank" type="Node3D" parent="Flyer" unique_id=307808714]
+
+[node name="Plane" parent="Flyer/Bank" unique_id=284679209 instance=ExtResource("5_rufo8")]
+
+[node name="Rider" parent="Flyer/Bank" unique_id=388056665 instance=ExtResource("6_dh0rd")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.3, 0.2)
+start_clip = "Sitting_Idle"
+
+[node name="Streaks" type="CPUParticles3D" parent="Flyer/Bank" unique_id=78664297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, -3)
+emitting = false
+amount = 26
+lifetime = 0.5
+mesh = ExtResource("7_mfho3")
+emission_shape = 3
+emission_box_extents = Vector3(3.2, 1.8, 1)
+particle_flag_align_y = true
+direction = Vector3(0, 0, 1)
+spread = 2.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 9.0
+initial_velocity_max = 14.0
+scale_amount_min = 0.6
+scale_amount_max = 1.4
+color = Color(1, 1, 1, 0.7)

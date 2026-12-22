@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PadData" format=3 uid="uid://4jd5xlhpvsyg"]
+
+[ext_resource type="Script" uid="uid://dejajob2h73k2" path="res://scripts/data/pad_data.gd" id="1_i41ar"]
+
+[resource]
+script = ExtResource("1_i41ar")
+kind = "fan"
+color = Color(1, 0.56078434, 0.46666667, 1)
+caption = "Fan L1"

@@ -40,7 +40,67 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"materials": {
+"BirchTree_Bark": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/BirchTree_Bark.tres"
+},
+"BirchTree_Leaves": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/BirchTree_Leaves.tres"
+},
+"Bush_Leaves": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/Bush_Leaves.tres"
+},
+"Flowers": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/Flowers.tres"
+},
+"Grass": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/Grass.tres"
+},
+"MapleTree_Bark": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/MapleTree_Bark.tres"
+},
+"MapleTree_Leaves": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/MapleTree_Leaves.tres"
+},
+"NormalTree_Bark": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/own/materials/NormalTree_Bark.tres",
+"use_external/path": "uid://cs3a5fpujyl8v"
+},
+"NormalTree_Leaves": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/NormalTree_Leaves.tres"
+},
+"PalmTree_Leaves": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/PalmTree_Leaves.tres"
+},
+"PalmTree_Trunk": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/PalmTree_Trunk.tres"
+},
+"PineTree_Bark": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/PineTree_Bark.tres"
+},
+"PineTree_Leaves": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/PineTree_Leaves.tres"
+},
+"Rock": {
+"use_external/enabled": true,
+"use_external/path": "res://assets/own/materials/Rock.tres"
+}
+}
+}
 fbx/importer=0
 fbx/allow_geometry_helper_nodes=false
 fbx/embedded_image_handling=1

@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://i5v4gr7r6c5c"]
+
+[ext_resource type="Texture2D" uid="uid://bs4hsjmhfgfb4" path="res://assets/own/wardrobe/mochi_atlas.png" id="1_f04le"]
+
+[resource]
+resource_name = "AtlasMaterial"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_f04le")
+metallic = 0.4
+metadata/extras = {
+"fromFBX": {
+"isTruePBR": false,
+"shadingModel": "Phong"
+}
+}
+metadata/_gltf_primary_texture_coord = 0

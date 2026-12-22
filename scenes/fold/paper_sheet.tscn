@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://dnprrtltvfj50"]
+
+[ext_resource type="Script" uid="uid://cf0aosm3f7ehp" path="res://scripts/fold/paper_sheet.gd" id="1_g2olq"]
+[ext_resource type="Material" uid="uid://8f4amyy6q84j" path="res://assets/own/materials/paper_preview.tres" id="2_l2n6j"]
+[ext_resource type="Material" uid="uid://bq1mbhxfm0yv7" path="res://assets/own/materials/paper_white.tres" id="3_2uddg"]
+[ext_resource type="ArrayMesh" uid="uid://car3h7emhb60p" path="res://assets/own/fx/meshes/sheet_preview.res" id="3_734s2"]
+[ext_resource type="Material" uid="uid://drgrxgx76dmqp" path="res://assets/own/materials/paper_overlay.tres" id="4_2uddg"]
+[ext_resource type="Material" uid="uid://d3uk3nb3vvd4y" path="res://assets/own/materials/paper_lines.tres" id="4_esxc5"]
+[ext_resource type="ArrayMesh" uid="uid://dlxa1ppwmjp58" path="res://assets/own/fx/meshes/spark.res" id="5_esxc5"]
+[ext_resource type="BoxMesh" uid="uid://dgpnxq8lr1k83" path="res://assets/own/fx/meshes/fibre.res" id="6_j13v7"]
+
+[node name="Sheet" type="Node3D" unique_id=704567377]
+script = ExtResource("1_g2olq")
+preview_material = ExtResource("2_l2n6j")
+paper_material = ExtResource("3_2uddg")
+line_material = ExtResource("4_esxc5")
+
+[node name="Paper" type="MeshInstance3D" parent="." unique_id=916338909]
+mesh = ExtResource("3_734s2")
+
+[node name="Pivot" type="Node3D" parent="." unique_id=1726370016]
+
+[node name="Flap" type="MeshInstance3D" parent="Pivot" unique_id=158116389]
+
+[node name="Preview" type="MeshInstance3D" parent="." unique_id=80343587]
+cast_shadow = 0
+
+[node name="Crease" type="MeshInstance3D" parent="." unique_id=453344709]
+material_override = ExtResource("4_2uddg")
+cast_shadow = 0
+
+[node name="GhostOutline" type="MeshInstance3D" parent="." unique_id=626877803]
+material_override = ExtResource("4_2uddg")
+cast_shadow = 0
+
+[node name="GhostLine" type="MeshInstance3D" parent="." unique_id=1663251317]
+material_override = ExtResource("4_2uddg")
+cast_shadow = 0
+
+[node name="Sparkle" type="CPUParticles3D" parent="." unique_id=1044342152]
+emitting = false
+amount = 22
+lifetime = 0.6
+one_shot = true
+explosiveness = 0.95
+mesh = ExtResource("5_esxc5")
+particle_flag_align_y = true
+direction = Vector3(0, 0, 1)
+spread = 180.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 0.4
+initial_velocity_max = 1.1
+damping_min = 1.0
+damping_max = 1.0
+scale_amount_min = 0.6
+scale_amount_max = 1.3
+color = Color(0.7843, 1, 0.9412, 1)
+
+[node name="Dust" type="CPUParticles3D" parent="." unique_id=1057034295]
+emitting = false
+amount = 26
+lifetime = 0.6
+one_shot = true
+explosiveness = 0.95
+mesh = ExtResource("6_j13v7")
+particle_flag_rotate_y = true
+direction = Vector3(0, 0, 1)
+spread = 75.0
+gravity = Vector3(0, -1.2, 0)
+initial_velocity_min = 0.3
+initial_velocity_max = 0.9
+angular_velocity_min = -300.0
+angular_velocity_max = 300.0
+angle_min = -180.0
+angle_max = 180.0
+scale_amount_min = 0.6
+scale_amount_max = 1.4

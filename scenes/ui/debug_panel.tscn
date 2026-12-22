@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://doyy4ghi5p884"]
+
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="1_osiar"]
+[ext_resource type="Script" uid="uid://dboih7w53qg1g" path="res://scripts/debug/debug_panel.gd" id="2_e7ebm"]
+
+[node name="Debug" type="PanelContainer" unique_id=549225529]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -700.0
+offset_top = -380.0
+offset_right = 700.0
+offset_bottom = 380.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_osiar")
+script = ExtResource("2_e7ebm")
+
+[node name="Grid" type="GridContainer" parent="." unique_id=1634420915]
+layout_mode = 2
+theme_override_constants/h_separation = 14
+theme_override_constants/v_separation = 14
+columns = 4
+
+[node name="Coins100" type="Button" parent="Grid" unique_id=2039248585]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "+100 coins"
+
+[node name="Coins1000" type="Button" parent="Grid" unique_id=144284803]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "+1000 coins"
+
+[node name="BuyFan" type="Button" parent="Grid" unique_id=692559207]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Buy next fan"
+
+[node name="BuySize" type="Button" parent="Grid" unique_id=1297482643]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Buy next size"
+
+[node name="BuyHard" type="Button" parent="Grid" unique_id=626431857]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Buy next card"
+
+[node name="Fan0" type="Button" parent="Grid" unique_id=13094356]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Fan L0"
+
+[node name="Fan1" type="Button" parent="Grid" unique_id=1552329854]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Fan L1"
+
+[node name="Fan2" type="Button" parent="Grid" unique_id=1677845991]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Fan L2"
+
+[node name="Fan3" type="Button" parent="Grid" unique_id=1915924881]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Fan L3"
+
+[node name="Blueprints" type="Button" parent="Grid" unique_id=2080093856]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "All blueprints"
+
+[node name="AutoFold" type="Button" parent="Grid" unique_id=2135087270]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Auto fold"
+
+[node name="Launch" type="Button" parent="Grid" unique_id=922918472]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Launch now"
+
+[node name="Ending" type="Button" parent="Grid" unique_id=740772116]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Jump to ending"
+
+[node name="Cinematic" type="Button" parent="Grid" unique_id=1685197604]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Replay intro"
+
+[node name="Speed" type="Button" parent="Grid" unique_id=669065022]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Time 1x 2x 4x"
+
+[node name="Erase" type="Button" parent="Grid" unique_id=608005343]
+custom_minimum_size = Vector2(320, 120)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"SmallButton"
+text = "Erase all"

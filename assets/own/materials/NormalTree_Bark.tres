@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cs3a5fpujyl8v"]
+
+[ext_resource type="Texture2D" uid="uid://bwgm5n1i1eipj" path="res://assets/packs/quaternius-ultimate-stylized-nature/Textures/NormalTree_Bark.jpg" id="1_ahqps"]
+
+[resource]
+resource_name = "NormalTree_Bark"
+albedo_texture = ExtResource("1_ahqps")
+metallic_specular = 0.15

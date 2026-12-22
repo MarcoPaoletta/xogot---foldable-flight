@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dorhm5eq3hjrl"]
+
+[ext_resource type="Texture2D" uid="uid://c7slxn3qfpjjm" path="res://assets/packs/quaternius-ultimate-stylized-nature/Textures/NormalTree_Leaves.png" id="1_kvakv"]
+
+[resource]
+resource_name = "NormalTree_Leaves"
+transparency = 2
+alpha_scissor_threshold = 0.4
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_texture = ExtResource("1_kvakv")
+metallic_specular = 0.15
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.16
+emission_operator = 1
+emission_texture = ExtResource("1_kvakv")

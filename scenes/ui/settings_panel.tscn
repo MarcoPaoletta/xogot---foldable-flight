@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://bgsd7flbm7l8p"]
+
+[ext_resource type="Theme" uid="uid://bfe4ws81jn3ld" path="res://assets/own/ui/theme.tres" id="1_i3lpr"]
+[ext_resource type="Script" uid="uid://dgepw4cridyac" path="res://scripts/ui/options_panel.gd" id="2_5qqek"]
+[ext_resource type="Script" uid="uid://c4r6uhhstex0a" path="res://scripts/ui/juice_button.gd" id="3_bbxxw"]
+
+[node name="Settings" type="Control" unique_id=2108220275]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_i3lpr")
+script = ExtResource("2_5qqek")
+slide = Vector2(0, 90)
+
+[node name="Dim" type="ColorRect" parent="." unique_id=1025578653]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.1647, 0.1216, 0.2902, 0.45)
+
+[node name="Card" type="PanelContainer" parent="." unique_id=1579635190]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -505.0
+offset_right = 400.0
+offset_bottom = 505.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Body" type="VBoxContainer" parent="Card" unique_id=377756531]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="Heading" type="Label" parent="Card/Body" unique_id=2115877860]
+layout_mode = 2
+theme_type_variation = &"Heading"
+theme_override_font_sizes/font_size = 70
+text = "Settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="sound_on" type="Button" parent="Card/Body" unique_id=1959069530]
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 50
+toggle_mode = true
+text = "Sound: On"
+script = ExtResource("3_bbxxw")
+
+[node name="music_on" type="Button" parent="Card/Body" unique_id=1154167261]
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 50
+toggle_mode = true
+text = "Music: On"
+script = ExtResource("3_bbxxw")
+
+[node name="vibration_on" type="Button" parent="Card/Body" unique_id=1489129312]
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 50
+toggle_mode = true
+text = "Vibration: On"
+script = ExtResource("3_bbxxw")
+
+[node name="mirror_default" type="Button" parent="Card/Body" unique_id=3170332]
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_type_variation = &"CreamButton"
+theme_override_font_sizes/font_size = 50
+toggle_mode = true
+text = "Mirror folds: On"
+script = ExtResource("3_bbxxw")
+
+[node name="Credits" type="Button" parent="Card/Body" unique_id=416576679]
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_type_variation = &"LilacButton"
+theme_override_font_sizes/font_size = 50
+text = "Credits"
+script = ExtResource("3_bbxxw")
+
+[node name="Close" type="Button" parent="Card/Body" unique_id=1479758702]
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_type_variation = &"Button"
+theme_override_font_sizes/font_size = 50
+text = "Close"
+script = ExtResource("3_bbxxw")

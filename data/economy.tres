@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EconomyData" format=3 uid="uid://dd6ejqmaep8cp"]
+
+[ext_resource type="Script" uid="uid://rgfgsisiovkj" path="res://scripts/data/economy_data.gd" id="1_gcryl"]
+
+[resource]
+script = ExtResource("1_gcryl")
+fan_range = PackedFloat32Array(90, 140, 200, 250)
+fan_prices = PackedInt32Array(60, 200, 520)
+fan_scale = PackedFloat32Array(1, 1.2, 1.45, 1.75)
+size_factor = PackedFloat32Array(1, 1.25, 1.5, 2)
+size_bonus = PackedFloat32Array(0, 0.03, 0.06, 0.1)
+size_radius = PackedFloat32Array(1, 1.2, 1.4, 1.7)
+size_prices = PackedInt32Array(40, 110, 260)
+hard_bonus = PackedFloat32Array(0, 0.02, 0.05)
+hard_stability = PackedFloat32Array(0, 10, 20)
+hard_prices = PackedInt32Array(90, 240)
+specialist_prices = PackedInt32Array(35, 150, 380)
+band_ends = PackedFloat32Array(80, 160, 240)
+band_values = PackedInt32Array(1, 3, 5)

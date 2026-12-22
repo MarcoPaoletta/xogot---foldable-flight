@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dkwtpadixfo7f"]
+
+[ext_resource type="Script" uid="uid://cbgbmhjuyfw07" path="res://scripts/fx/pop_number.gd" id="1_d4e8u"]
+[ext_resource type="FontVariation" uid="uid://raqqbsaffoqq" path="res://assets/own/ui/font_heavy.tres" id="2_wbw4w"]
+
+[node name="PopNumber" type="Node3D" unique_id=2085886769]
+script = ExtResource("1_d4e8u")
+
+[node name="Label" type="Label3D" parent="." unique_id=1816532960]
+pixel_size = 0.008
+billboard = 1
+no_depth_test = true
+render_priority = 3
+outline_render_priority = 2
+outline_modulate = Color(0.2902, 0.2275, 0.4706, 1)
+text = "+1"
+font = ExtResource("2_wbw4w")
+font_size = 96
+outline_size = 28

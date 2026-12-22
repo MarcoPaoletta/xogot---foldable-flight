@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dg6oa7ok1g7cc"]
+
+[ext_resource type="Script" uid="uid://cv0aydmjiixsm" path="res://scripts/fx/fx_once.gd" id="1_60t5u"]
+[ext_resource type="ArrayMesh" uid="uid://iynw1dvplnfo" path="res://assets/own/fx/meshes/petal.res" id="2_phsu7"]
+
+[sub_resource type="Gradient" id="Gradient_45ovd"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.333, 0.667)
+colors = PackedColorArray(1, 0.561, 0.69, 1, 1, 0.831, 0.369, 1, 0.78, 0.651, 1, 1)
+
+[node name="PetalsBurst" type="Node3D" unique_id=909661222]
+script = ExtResource("1_60t5u")
+life = 1.6
+
+[node name="Bits" type="CPUParticles3D" parent="." unique_id=18105678]
+emitting = false
+amount = 24
+lifetime = 1.2
+one_shot = true
+explosiveness = 1.0
+mesh = ExtResource("2_phsu7")
+particle_flag_rotate_y = true
+direction = Vector3(0, 1, 0)
+spread = 180.0
+gravity = Vector3(0, -2, 0)
+initial_velocity_min = 1.5
+initial_velocity_max = 3.5
+angular_velocity_min = -300.0
+angular_velocity_max = 300.0
+damping_min = 2.0
+damping_max = 2.0
+angle_min = -180.0
+angle_max = 180.0
+scale_amount_max = 1.6
+color_initial_ramp = SubResource("Gradient_45ovd")

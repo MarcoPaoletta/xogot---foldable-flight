@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cyamicjbl3o6f"]
+
+[ext_resource type="Script" uid="uid://cv0aydmjiixsm" path="res://scripts/fx/fx_once.gd" id="1_ue0pd"]
+[ext_resource type="SphereMesh" uid="uid://cfsosamrmt7jh" path="res://assets/own/fx/meshes/puff.res" id="2_mo64s"]
+
+[node name="CloudPoof" type="Node3D" unique_id=2053644031]
+script = ExtResource("1_ue0pd")
+life = 2
+
+[node name="Puffs" type="CPUParticles3D" parent="." unique_id=383186887]
+emitting = false
+amount = 26
+lifetime = 1.4
+one_shot = true
+explosiveness = 0.95
+mesh = ExtResource("2_mo64s")
+direction = Vector3(0, 1, 0)
+spread = 90.0
+gravity = Vector3(0, -1, 0)
+initial_velocity_min = 2.0
+initial_velocity_max = 5.0
+damping_min = 3.0
+damping_max = 3.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color = Color(1, 0.9647, 0.9843, 0.85)

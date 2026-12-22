@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://h5q8aswbww0c"]
+
+[ext_resource type="Script" uid="uid://cnyf0eqrjxsk6" path="res://scripts/pads/shop_pad.gd" id="1_u5hjj"]
+[ext_resource type="Resource" uid="uid://pkn1r4yhm3l4" path="res://data/pads/size_1.tres" id="2_4jkyq"]
+[ext_resource type="PackedScene" uid="uid://36m8s4tnhm8w" path="res://scenes/props/coin_gold.tscn" id="3_5o6nd"]
+[ext_resource type="PackedScene" uid="uid://bsbyfxkd0ckok" path="res://scenes/fx/dust_ring.tscn" id="4_4mevk"]
+[ext_resource type="PackedScene" uid="uid://e5ms0d4wun11" path="res://scenes/fx/confetti.tscn" id="5_p5ues"]
+[ext_resource type="ArrayMesh" uid="uid://dxplp42v6yfpq" path="res://assets/own/fx/meshes/pad_red.res" id="6_5d82d"]
+[ext_resource type="Material" uid="uid://d02g0typl75xa" path="res://assets/own/materials/pad_ring.tres" id="7_g4uko"]
+[ext_resource type="FontVariation" uid="uid://raqqbsaffoqq" path="res://assets/own/ui/font_heavy.tres" id="8_i0tog"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_u5hjj"]
+size = Vector2(1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4jkyq"]
+shading_mode = 0
+
+[sub_resource type="BoxMesh" id="BoxMesh_5o6nd"]
+size = Vector3(0.15, 0.07, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4mevk"]
+shading_mode = 0
+
+[sub_resource type="BoxMesh" id="BoxMesh_p5ues"]
+size = Vector3(0.15, 0.07, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5d82d"]
+size = Vector3(1.5, 2, 1.5)
+
+[node name="Pad" type="Node3D" unique_id=88068574]
+script = ExtResource("1_u5hjj")
+data = ExtResource("2_4jkyq")
+coin_scene = ExtResource("3_5o6nd")
+dust_scene = ExtResource("4_4mevk")
+confetti_scene = ExtResource("5_p5ues")
+
+[node name="Body" type="Node3D" parent="." unique_id=2067474256]
+
+[node name="Top" type="MeshInstance3D" parent="Body" unique_id=2074338228]
+transform = Transform3D(0.9, 0, 0, 0, 0.3, 0, 0, 0, 0.9, 0, -0.12, 0)
+mesh = ExtResource("6_5d82d")
+
+[node name="Ring" type="MeshInstance3D" parent="Body" unique_id=1001698198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19, 0)
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_u5hjj")
+surface_material_override/0 = ExtResource("7_g4uko")
+
+[node name="Price" type="Label3D" parent="Body" unique_id=730518835]
+transform = Transform3D(0.95105654, 0.309017, 1.3507562e-08, 0, -4.371139e-08, 1, 0.309017, -0.95105654, -4.1572e-08, 0.12, 0.22, 0.08)
+pixel_size = 0.0072
+render_priority = 4
+outline_render_priority = 3
+outline_modulate = Color(0.2902, 0.2275, 0.4706, 1)
+text = "60"
+font = ExtResource("8_i0tog")
+font_size = 96
+outline_size = 30
+
+[node name="CoinIcon" parent="Body" unique_id=1469306391 instance=ExtResource("3_5o6nd")]
+transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, -0.5, 0.5, 0.32)
+
+[node name="Check" type="Node3D" parent="Body" unique_id=1764293577]
+transform = Transform3D(0.95105654, 0, -0.309017, 0, 1, 0, 0.309017, 0, 0.95105654, 0, 0.24, 0)
+visible = false
+
+[node name="A" type="MeshInstance3D" parent="Body/Check" unique_id=873691857]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -0.25, 0, 0.1)
+material_override = SubResource("StandardMaterial3D_4jkyq")
+mesh = SubResource("BoxMesh_5o6nd")
+
+[node name="B" type="MeshInstance3D" parent="Body/Check" unique_id=544597270]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0.12, 0, -0.03)
+material_override = SubResource("StandardMaterial3D_4mevk")
+mesh = SubResource("BoxMesh_p5ues")
+
+[node name="Caption" type="Label3D" parent="." unique_id=1942645320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 1.3)
+pixel_size = 0.0052
+billboard = 1
+render_priority = 4
+outline_render_priority = 3
+outline_modulate = Color(0.2902, 0.2275, 0.4706, 1)
+text = "Paper x1.25"
+font = ExtResource("8_i0tog")
+font_size = 80
+outline_size = 26
+
+[node name="Area" type="Area3D" parent="." unique_id=1055298610]
+collision_layer = 4
+collision_mask = 2
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="Area" unique_id=1294180157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_5d82d")

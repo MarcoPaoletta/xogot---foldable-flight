@@ -1,0 +1,30 @@
+# Usage log
+
+How much of the plan this build uses, measured, in the order that matters.
+
+1. Sponsor tool credits: measured per call in `CREDITS_LEDGER.md` (the real, attributable cost of the art or assets).
+2. Plan quota: Marco's /usage readings, shared with every other session of this Claude account running at the same
+   time, so a percentage difference between two snapshots is an upper bound for this build.
+3. Exact tokens per agent, read from the transcripts by `tools/usage_snapshot.py`: the part attributable to this build.
+
+The flat plan fee is not a project cost and no API list price is quoted here as one.
+
+## start
+Snapshot at 2026-12-21 23:28 UTC (20:28 -0300 local). Sessions counted from 2026-12-21T20:20.
+
+PLAN LIMITS NOT READABLE by this tool and no reading given: log it as not provided and keep building. Never stop for this.
+
+| Agent | Messages | Input | Cache write | Cache read | Output | First | Last |
+| :-- | --: | --: | --: | --: | --: | :-- | :-- |
+| lead session 130781bc | 6 | 14 | 193,430 | 708,807 | 5,878 | 2026-12-21T23:26 | 2026-12-21T23:28 |
+| **All agents** | 6 | 14 | 193,430 | 708,807 | 5,878 | | |
+
+## step-1
+Snapshot at 2026-12-22 00:56 UTC (21:56 -0300 local). Sessions counted from 2026-12-21T20:20.
+
+PLAN LIMITS NOT READABLE by this tool and no reading given: log it as not provided and keep building. Never stop for this.
+
+| Agent | Messages | Input | Cache write | Cache read | Output | First | Last |
+| :-- | --: | --: | --: | --: | --: | :-- | :-- |
+| lead session 130781bc | 274 | 550 | 1,161,363 | 68,050,245 | 412,458 | 2026-12-21T23:26 | 2026-12-22T00:56 |
+| **All agents** | 274 | 550 | 1,161,363 | 68,050,245 | 412,458 | | |

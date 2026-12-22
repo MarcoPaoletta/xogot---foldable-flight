@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bhb4m8h3pog2b"]
+
+[ext_resource type="Script" uid="uid://d2iegdb71kof2" path="res://scripts/actors/biscuit.gd" id="1_vjwxd"]
+[ext_resource type="PackedScene" uid="uid://bolatgs68ffuj" path="res://scenes/actors/rabbit_biscuit.tscn" id="2_axgq3"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wjpga"]
+radius = 0.45
+height = 1.6
+
+[node name="Biscuit" type="CharacterBody3D" unique_id=849503133]
+collision_layer = 2
+script = ExtResource("1_vjwxd")
+walk_area = PackedVector2Array(-2.6, -3.4, 1.5, -2.8, 5, -2.6, 7.6, -1.8, 8, 0.6, 7.7, 3.2, 6.5, 6.2, 6, 10, 1.8, 12.6, -5, 14.2, -11.6, 12.7, -15.8, 8.6, -17.6, 3, -16.7, -3.6, -12.6, -7.9, -8, -8, -4.6, -6.2)
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1971921198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("CapsuleShape3D_wjpga")
+
+[node name="Rabbit" parent="." unique_id=388056665 instance=ExtResource("2_axgq3")]
